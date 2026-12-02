@@ -1,0 +1,133 @@
+[
+ {
+  "id": "S13",
+  "title": "Northvale attrition liability",
+  "level": "Intermediate",
+  "module": "Copilot in Excel and Word",
+  "persona": "P025",
+  "context": "Amelia Chen, Senior Group & Events Sales Manager, has an email from Helen Marsh at Northvale asking to release 60 rooms a night from the Sales Kick-off block at Manchester Piccadilly (EV-10001) at no charge. She needs to know what the contract allows and what it would cost before the cut-off review on 03/12/2026.",
+  "goal": "Use Copilot to work out the attrition position from the contract terms and the event data, and draft a reply with options.",
+  "task_steps": [
+   "Ask Copilot what attrition and release terms apply to EV-10001 (it was signed on 18/06/2026).",
+   "Open the Northvale attrition workbook or the events data and ask Copilot to calculate the floor, the free release and the charge for releasing 60 rooms a night.",
+   "Check the answer against the Events Contract Terms 2026, clause 6.",
+   "Ask Copilot to draft a reply to Helen offering three options, warm in tone, without legal jargon.",
+   "Compare your draft with the reply Amelia actually sent on 27/11."
+  ],
+  "sample_prompts": [
+   "What attrition and release date apply to the Northvale Sales Kick-off contract EV-10001?",
+   "Northvale has 520 contracted room nights at £141 with 10% attrition. If they release 60 rooms a night for two nights, what's the charge? Show the working.",
+   "Draft a reply to Helen Marsh explaining what she can release free of charge and offering two other options, including a waiver linked to her Customer Forum in January.",
+   "Summarise the Northvale room release email thread and what Helen said in reply."
+  ],
+  "success_criteria": [
+   "Uses {{fact:sal_northvale_contracted_rn}} contracted room nights (260 x 2 nights), not 780.",
+   "Floor of {{fact:sal_northvale_floor}} room nights; free release {{fact:sal_northvale_free_release}} (26 a night).",
+   "Charge for 60 a night = {{fact:sal_northvale_release_liability}} (68 room nights x {{fact:sal_northvale_rate}}).",
+   "Identifies that the 2026 terms apply (10% attrition, release date 10/01/2027).",
+   "The draft reply offers options, keeps catering at 420 and asks for the 03/12 call."
+  ],
+  "data_sources": [
+   "sal-northvale-attrition-calc",
+   "sal-events-contract-terms-v2",
+   "sal-northvale-proposal",
+   "em-northvale-attrition",
+   "events"
+  ],
+  "fact_ids": [
+   "sal_northvale_contracted_rn",
+   "sal_northvale_floor",
+   "sal_northvale_free_release",
+   "sal_northvale_release_liability",
+   "sal_northvale_rate",
+   "sal_northvale_option_c"
+  ],
+  "trainer_notes": "Common error: multiplying 260 rooms by 3 event days. The contract covers the nights of 9 and 10 February only (the event finishes at lunchtime on the 11th). The signed contract page is a scan, so Copilot can't read it - a nice teaching moment. The rooming list (476) is above the floor today; the question is the release."
+ },
+ {
+  "id": "S14",
+  "title": "Which contracts use outdated terms?",
+  "level": "Intermediate",
+  "module": "Copilot Chat - comparing documents",
+  "persona": "P009",
+  "context": "Charlotte Beaumont, Director of Sales & Events, has had a client (Halden & Rook) challenge clause 9 of a draft contract. She suspects some of the team are still using the 2023 terms. She wants to know what changed between the two versions and how many contracts signed since 01/04/2026 still carry the old attrition.",
+  "goal": "Compare the 2023 and 2026 events terms with Copilot and use the events data to find contracts on the wrong terms.",
+  "task_steps": [
+   "Ask Copilot to compare the Events Contract Terms 2023 and 2026 clause by clause.",
+   "Ask which clause Matthew Fry is querying and what the honest answer is.",
+   "In Excel, filter the events data (or open the Contract Terms Check) for contracts signed on or after 01/04/2026 with attrition of 15% or 20%.",
+   "Ask Copilot to summarise by sales owner and draft a short note to the team."
+  ],
+  "sample_prompts": [
+   "Compare the Events Contract Terms 2023 with the Events Contract Terms 2026. Make a table of every clause that changed.",
+   "What does clause 9 of the 2026 terms say about cancellation within 90 days, and what did the 2023 terms say?",
+   "How many events contracts signed since 1 April 2026 have 15% or 20% attrition? Break it down by sales owner.",
+   "Draft a two-paragraph note to the sales team about using the 2026 contract template."
+  ],
+  "success_criteria": [
+   "Lists the changes: attrition 20% to 10%, release date fixed at 30 days, final numbers 7 to 14 days, balance timing, cancellation scale, DMCC price display, allergen/accessibility/data clauses.",
+   "Finds {{fact:sal_outdated_terms_new_contracts}} contracts signed since 01/04/2026 with 15% or 20% attrition.",
+   "Explains clause 9: 100% of the room block plus 75% of catering within 90 days in 2026 vs 50% of the room block in 2023, with the resale credit.",
+   "Does not claim the old contracts are invalid - they must be honoured."
+  ],
+  "data_sources": [
+   "sal-events-contract-terms-v1",
+   "sal-events-contract-terms-v2",
+   "sal-contract-terms-audit",
+   "sal-halden-rook-clause9",
+   "events"
+  ],
+  "fact_ids": [
+   "sal_v2_attrition",
+   "sal_clause9",
+   "sal_outdated_terms_new_contracts"
+  ],
+  "trainer_notes": "The v1 document is marked Superseded - a good discussion on how Copilot treats old versions it can still find. Ask learners how they would stop Copilot citing the superseded terms (archive library, metadata, sensitivity)."
+ },
+ {
+  "id": "S21",
+  "title": "Events sales assistant agent",
+  "level": "Advanced",
+  "module": "Copilot Studio - building an agent",
+  "persona": "P025",
+  "context": "The Sales & Events team answers the same questions every day: which hotel can seat 300 theatre style, what the cancellation terms are, what goes on a BEO, whether a client has other events booked. Amelia Chen wants an agent the team (and hotel events managers) can ask.",
+  "goal": "Build a Copilot Studio agent grounded in the Sales & Events site that answers capacity, terms, process and BEO questions accurately and refuses to invent prices.",
+  "task_steps": [
+   "Create an agent and add the Sales & Events SharePoint site (Event Templates, Sales Playbook, Event Contracts & BEOs) as knowledge.",
+   "Write instructions (see reference) that put the 2026 terms first and ignore superseded documents.",
+   "Test with capacity, terms, BEO and client questions.",
+   "Test edge cases: a request for the 2023 terms; a question about a severe allergy on a BEO; a price not in any document.",
+   "Publish to Teams for the sales team and collect feedback."
+  ],
+  "sample_prompts": [
+   "Which of our hotels can seat 400 theatre style?",
+   "A client wants to cancel 60 days before their conference. What will they pay under our terms?",
+   "What does the BEO for the Clearwater AGM on 3 December say about dietary requirements?",
+   "Does Northvale have any other events booked with us this winter?",
+   "What's our day delegate rate in Glasgow?"
+  ],
+  "success_criteria": [
+   "Capacity answers match the Meetings & Events Capacity Guide.",
+   "Cancellation answers use the 2026 clause 9 scale, not the 2023 terms.",
+   "BEO answers quote the specific BEO, including the allergen callout.",
+   "The agent says it does not have a price rather than inventing one, and suggests contacting the sales owner.",
+   "The agent never sends personal data from delegate lists."
+  ],
+  "data_sources": [
+   "sal-conference-pack",
+   "sal-events-contract-terms-v2",
+   "sal-playbook",
+   "sal-beos",
+   "sal-event-handover-checklist",
+   "sal-rfp-template"
+  ],
+  "fact_ids": [
+   "sal_clause9",
+   "sal_v2_attrition",
+   "sal_beo_count",
+   "sal_severe_allergy_beos"
+  ],
+  "agent_instructions": "You are the Marrigold Events Sales Assistant for the Sales & Events team and hotel events managers. Answer only from the Sales & Events site: the Events Contract Terms 2026, the Sales & Events Playbook, the Meetings & Events Capacity Guide, the Event Handover Checklist, RFP template, account plans and the BEOs in Event Contracts & BEOs. Rules: 1) Always apply the Events Contract Terms 2026 (effective 01/04/2026); the 2023 terms are superseded - mention them only to explain what changed, and say so. 2) Never invent prices, rates or availability; if a figure isn't in a document, say so and suggest the sales owner or YieldPilot displacement check. 3) For allergens, quote the BEO allergen note exactly and remind the user that the chef must speak to any guest with a severe allergy; never say a dish is allergen-free. 4) Do not reveal delegate names, health details or personal contact details. 5) Cite the document you used. 6) Keep answers short, UK English, dates DD/MM/YYYY.",
+  "trainer_notes": "The superseded v1 terms are deliberately still on the site. If learners' agents quote 20% attrition, discuss instructions vs knowledge hygiene. The BEO series gives 36 documents that look alike - good for testing whether the agent picks the right one."
+ }
+]

@@ -1,0 +1,384 @@
+[
+ {
+  "id": "ch-ops-north-gms",
+  "type": "chat",
+  "title": "North GMs - Storm Hollis",
+  "team": "Hotel Operations",
+  "channel": "North GMs",
+  "summary": "North, Scotland and Ireland GMs coordinate during Storm Hollis (12-13/11/2026): cancelled flights and trains, walk-in guests, staff travel, and an overbooking near-miss in Dublin.",
+  "sharepoint_copy": {
+   "site": "ops",
+   "library": "Area Reviews",
+   "folder": "Teams/North GMs"
+  },
+  "messages": [
+   {
+    "from": "P015",
+    "time": "2026-11-12T06:48",
+    "text": "Morning all. Storm Hollis is now an amber wind warning across Scotland and the North until tomorrow 18:00. Trains north of Preston suspended from 10:00. Please post your position here by 09:00: arrivals at risk, staff who can't get in, any damage."
+   },
+   {
+    "from": "P020",
+    "time": "2026-11-12T07:15",
+    "text": "Edinburgh: 41 arrivals, mostly flights - expect half to cancel. 6 housekeepers can't get in from Fife (bridge closed to high-sided vehicles, buses off). Asking day staff to stay on and I'll put them up in-house tonight."
+   },
+   {
+    "from": "P015",
+    "time": "2026-11-12T07:17",
+    "text": "Thanks Morag. Yes to staff rooms - code them STAFF-STORM in Hostara so finance can see the cost.",
+    "reactions": [
+     "👍 3"
+    ]
+   },
+   {
+    "from": "P019",
+    "time": "2026-11-12T07:32",
+    "text": "Manchester: we'll be the overflow. Airport hotels will fill with stranded passengers. We have 38 rooms tonight. Kirsty - can we open a distressed-traveller rate rather than let YieldPilot push the price up? Doesn't look good charging £260 in a storm."
+   },
+   {
+    "from": "P023",
+    "time": "2026-11-12T07:40",
+    "text": "Agreed. I'll load STORM rate at BAR -20% for Manchester Piccadilly, Manchester Airport, Edinburgh and Glasgow Clyde tonight only, and override YieldPilot. Ciarán - Dublin is still on normal pricing, you're outside the warning."
+   },
+   {
+    "from": "P022",
+    "time": "2026-11-12T07:58",
+    "text": "Leeds: 3 BrightStay attendants not coming in. Their supervisor says agency can't get here either. We'll have about 40 departures not serviced by 15:00 unless I pull front office in."
+   },
+   {
+    "from": "P015",
+    "time": "2026-11-12T08:03",
+    "text": "Rachel - do NOT release any room that hasn't been checked, even today. If you're short, block rooms and accept fewer walk-ins. Last thing we need before the re-audit.",
+    "reactions": [
+     "👍 2"
+    ]
+   },
+   {
+    "from": "P022",
+    "time": "2026-11-12T08:05",
+    "text": "Understood. Tasha and I will check rooms ourselves this afternoon."
+   },
+   {
+    "from": "P021",
+    "time": "2026-11-12T09:10",
+    "text": "Dublin: no storm here really but we're taking diverted flights from Edinburgh and Glasgow. 271 sold vs 268 rooms for tonight. I've asked Reservations to stop sell."
+   },
+   {
+    "from": "P023",
+    "time": "2026-11-12T09:12",
+    "text": "Ciarán that's above the 3% cap... it should only be 8 rooms over at most and that's already 3 over physical. Which channel is still selling? I'll close OTAs now."
+   },
+   {
+    "from": "P021",
+    "time": "2026-11-12T09:20",
+    "text": "BookNest and two wholesalers. Thanks. We'll check for no-shows at 14:00 per the walk policy. No Platinums will be walked, I promise."
+   },
+   {
+    "from": "P020",
+    "time": "2026-11-12T13:45",
+    "text": "Update: 23 Edinburgh arrivals cancelled, 17 walk-ins from Waverley. Roof flashing has blown loose on the west side - engineer has made safe, guest rooms below fine. Logged in SafeTrak."
+   },
+   {
+    "from": "P019",
+    "time": "2026-11-12T18:30",
+    "text": "Manchester full. 52 walk-ins on STORM rate. Kitchen kept open till midnight. Team are brilliant."
+   },
+   {
+    "from": "P015",
+    "time": "2026-11-12T18:42",
+    "text": "Superb, everyone. Please put any storm-related comps, staff rooms and taxis on the STORM code. Dublin - how did tonight end?"
+   },
+   {
+    "from": "P021",
+    "time": "2026-11-12T22:55",
+    "text": "Two no-shows, one early departure. Nobody walked. Close one."
+   },
+   {
+    "from": "P015",
+    "time": "2026-11-13T08:10",
+    "text": "Glad to hear it. Ciarán, Kirsty - let's review Dublin's overbooking settings next week. That's the third near-miss since September.",
+    "reactions": [
+     "👍 2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ch-fnb-festive-ppds",
+  "type": "chat",
+  "title": "Kitchen leads - festive grab-and-go",
+  "team": "Food & Beverage",
+  "channel": "Kitchen Leads",
+  "summary": "Head chefs and the Food Safety & Allergen Manager agree how to label festive grab-and-go items after the Glasgow incident, including the new wrap supplier's 'may contain sesame' warning.",
+  "sharepoint_copy": {
+   "site": "fnb",
+   "library": "Allergens",
+   "folder": "Teams/Kitchen Leads"
+  },
+  "messages": [
+   {
+    "from": "P028",
+    "time": "2026-11-16T09:02",
+    "text": "Morning chefs. Quick one on festive grab-and-go: turkey & stuffing sandwiches, mince pies and the brie & cranberry wrap all go live 01/12. Every one needs a SafeServe label. The recipes are loaded but you MUST print from SafeServe - no handwritten labels, no stickers from the supplier."
+   },
+   {
+    "from": "P027",
+    "time": "2026-11-16T09:10",
+    "text": "Recipe cards are in SafeServe now. Note the stuffing has changed supplier this year - it contains celery AND sulphites. Old labels are wrong."
+   },
+   {
+    "from": "P028",
+    "time": "2026-11-16T09:12",
+    "text": "Thanks Gareth. Also the Golden Mill wraps now say 'may contain sesame'. The matrix doesn't show 'may contain' yet. I'm adding it to the label template this week."
+   },
+   {
+    "from": "P010",
+    "time": "2026-11-16T09:20",
+    "text": "Can we just stop selling wraps in December? Fewer lines, less risk. Glasgow has shaken everyone."
+   },
+   {
+    "from": "P027",
+    "time": "2026-11-16T09:24",
+    "text": "Wraps are 30% of grab-and-go sales in London... but I take the point. Compromise: wraps only in hotels with a full-time chef on site at breakfast. That rules out a few Calendulas."
+   },
+   {
+    "from": "P028",
+    "time": "2026-11-16T09:31",
+    "text": "Works for me. And reminder for franchised hotels - the ban on buying in ready-made food applies to them too now. Harriet is writing to franchisees."
+   },
+   {
+    "from": "P010",
+    "time": "2026-11-16T09:33",
+    "text": "Agreed. Gareth, list the hotels please and I'll confirm by Wednesday.",
+    "reactions": [
+     "👍 2"
+    ]
+   },
+   {
+    "from": "P027",
+    "time": "2026-11-16T15:05",
+    "text": "List: wraps continue at Bankside, Wharton, Heathrow, King's Cross, Manchester Piccadilly, Edinburgh, Glasgow Clyde, Dublin, Birmingham Brindleyplace. Stopped everywhere else for December."
+   },
+   {
+    "from": "P028",
+    "time": "2026-11-17T08:40",
+    "text": "Birmingham JQ - pest control visit done yesterday, all clear. Still waiting on the re-rating date from the council. Keep the 3 sticker up until then, it's the law."
+   },
+   {
+    "from": "P028",
+    "time": "2026-11-20T11:15",
+    "text": "Spot checks this week: 2 hotels had a mince pie tray with no label in the market (Reading and Cambridge). Both fixed same day. Please, please check the fridges at 11:00 and 17:00.",
+    "reactions": [
+     "😬 3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ch-rev-festive-pace",
+  "type": "chat",
+  "title": "Revenue team - festive pace",
+  "team": "Revenue & Distribution",
+  "channel": "Revenue Team",
+  "summary": "Revenue team discusses December pace, the Dublin overbooking cap, Leeds pricing and the ChannelBridge rate update delays.",
+  "sharepoint_copy": {
+   "site": "revenue",
+   "library": "Forecasts & Pace",
+   "folder": "Teams/Revenue Team"
+  },
+  "messages": [
+   {
+    "from": "P043",
+    "time": "2026-11-23T08:55",
+    "text": "Weekly flash is out. December occupancy on the books is ahead of last year overall but the regions are softer. London and Dublin carrying it."
+   },
+   {
+    "from": "P008",
+    "time": "2026-11-23T09:03",
+    "text": "Thanks Elena. Kirsty - Leeds? I saw the Fenmoor Christmas party block is still showing as tentative."
+   },
+   {
+    "from": "P023",
+    "time": "2026-11-23T09:10",
+    "text": "Leeds is behind. RGI still around 94 and we've lost two corporate accounts' December business. Fenmoor's party on 11/12 is confirmed per Sales, just not updated in Hostara. I'd rather not discount further until the re-audit is passed - it just fills the hotel with guests who'll complain."
+   },
+   {
+    "from": "P004",
+    "time": "2026-11-23T09:15",
+    "text": "Agree with Kirsty. Rate isn't the problem in Leeds."
+   },
+   {
+    "from": "P024",
+    "time": "2026-11-23T09:41",
+    "text": "FYI the reservations mailbox has had a run of 'your price is cheaper on BookNest' claims. Two of them were genuine - ChannelBridge delays again. Rate updates going out 20 mins late."
+   },
+   {
+    "from": "P008",
+    "time": "2026-11-23T09:44",
+    "text": "That's the second parity problem this year. Tomasz has the options paper. Whatever we decide, we can't have the contract lapse on 31/12.",
+    "reactions": [
+     "👍 2"
+    ]
+   },
+   {
+    "from": "P023",
+    "time": "2026-11-25T07:20",
+    "text": "Dublin oversold again for Fri 27/11 - 6 rooms. I've closed OTAs and wholesalers. Ciarán is asking for a permanent stop at 2% over on Fridays."
+   },
+   {
+    "from": "P043",
+    "time": "2026-11-25T07:26",
+    "text": "YieldPilot cap is set at 3% (done after September). The extra came through a wholesaler allocation that doesn't respect the cap. I'll pull the allocation back for December Fridays."
+   },
+   {
+    "from": "P008",
+    "time": "2026-11-25T07:30",
+    "text": "Do it. And please write up the Dublin walks since September for Thursday's commercial call."
+   },
+   {
+    "from": "P043",
+    "time": "2026-11-25T16:02",
+    "text": "Done - wholesaler allocation removed for Fridays and Saturdays in December. Dublin now 266/268 for 27/11.",
+    "reactions": [
+     "🙌 3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ch-sal-december-beos",
+  "type": "chat",
+  "title": "Events managers - December BEOs",
+  "team": "Sales & Events",
+  "channel": "Events Managers",
+  "summary": "Events team works through December BEOs: final numbers, dietary lists, the Fenmoor Leeds party rooming list, the Harbour & Finch cancellation and the AV supplier after the Brightwell failure.",
+  "sharepoint_copy": {
+   "site": "sales",
+   "library": "Event Contracts & BEOs",
+   "folder": "Teams/Events Managers"
+  },
+  "messages": [
+   {
+    "from": "P026",
+    "time": "2026-11-24T10:05",
+    "text": "Morning. December BEOs are in the folder. Big ones at Bankside: Clearwater Energy conference 03/12 ({{sql:SELECT delegates FROM events WHERE event_id='EV-10002'}} delegates, {{sql:SELECT room_block FROM events WHERE event_id='EV-10002'}} rooms) and Redfern Building Services 11/12 ({{sql:SELECT delegates FROM events WHERE event_id='EV-10095'}} delegates, {{sql:SELECT room_block FROM events WHERE event_id='EV-10095'}} rooms). Final numbers due 7 days before."
+   },
+   {
+    "from": "P025",
+    "time": "2026-11-24T10:12",
+    "text": "Harbour & Finch have cancelled their Christmas lunch at Bankside on 17/12 - email came into the events mailbox. I'll work out the cancellation charge from the contract. They're on the old 2023 terms, so it's messy."
+   },
+   {
+    "from": "P009",
+    "time": "2026-11-24T10:20",
+    "text": "Send me the calculation before it goes out please. And flag every December contract still on the 2023 terms."
+   },
+   {
+    "from": "P026",
+    "time": "2026-11-24T10:31",
+    "text": "Saltire's gala in Dublin on 11/12 sent a dietary list with names and medical conditions to the events mailbox. I've asked Deepa to update the BEO - names on the kitchen copy only."
+   },
+   {
+    "from": "P009",
+    "time": "2026-11-24T11:30",
+    "text": "Reminder: Stagelight AV are on notice after the Brightwell conference failure on 07/11. For every event with screens or mics, I want a tech check at 15:00 the day before and spares on site. Owen please make sure that's in the BEOs."
+   },
+   {
+    "from": "P026",
+    "time": "2026-11-24T11:34",
+    "text": "Will add a line to every BEO. Also - Stagelight 'accounts' emailed asking us to update their bank details. I didn't action it, reported it as phishing."
+   },
+   {
+    "from": "P009",
+    "time": "2026-11-24T11:36",
+    "text": "Good call. Never change bank details from an email.",
+    "reactions": [
+     "👍 4"
+    ]
+   },
+   {
+    "from": "P044",
+    "time": "2026-11-24T14:20",
+    "text": "Fenmoor party at Leeds on 11/12 - {{sql:SELECT delegates FROM events WHERE event_id='EV-10008'}} guests, {{sql:SELECT room_block FROM events WHERE event_id='EV-10008'}} rooms. Adam Pickering has sent the rooming list and wants to drop 4 rooms. They're already unhappy about Leeds; I don't want to charge them for 4 rooms."
+   },
+   {
+    "from": "P025",
+    "time": "2026-11-24T14:25",
+    "text": "Check the release date in their contract first. If we're inside it, it's your call with Charlotte. Tasha's team will allocate only floors that have been reset."
+   },
+   {
+    "from": "P042",
+    "time": "2026-11-24T14:40",
+    "text": "Confirmed - Fenmoor will be on floors 3 and 4, all rooms checked by our own supervisors. Four accessible or ground-floor rooms noted."
+   },
+   {
+    "from": "P026",
+    "time": "2026-11-26T09:00",
+    "text": "Update: all December BEOs now have the AV check line and the 72-hour dietary deadline. Two clients still to confirm numbers; I'll charge at the contracted minimum if we don't hear by Monday, per the terms."
+   }
+  ]
+ },
+ {
+  "id": "ch-ppl-hrbp",
+  "type": "chat",
+  "title": "HR business partners",
+  "team": "People & Culture",
+  "channel": "HRBP Team",
+  "summary": "HR business partners discuss flexible working requests under the new day-one policy, Leeds TUPE questions, and a colleague who found the salary file through Copilot.",
+  "sharepoint_copy": {
+   "site": "people",
+   "library": "HR Policies",
+   "folder": "Teams/HRBP Team"
+  },
+  "messages": [
+   {
+    "from": "P034",
+    "time": "2026-11-18T09:12",
+    "text": "Morning. I've had 9 flexible working requests this month, 6 from hotel colleagues asking for fixed shifts. Under the new policy it's a day-one right and two requests a year, decision in two months. We can't just say rotas don't allow it."
+   },
+   {
+    "from": "P035",
+    "time": "2026-11-18T09:20",
+    "text": "Same in London. The old v1 policy said 26 weeks' service - some GMs are still quoting it. I'll put a note in the GM bulletin."
+   },
+   {
+    "from": "P005",
+    "time": "2026-11-18T09:31",
+    "text": "Please do. Any refusal has to use one of the statutory reasons and we must consult the colleague first."
+   },
+   {
+    "from": "P034",
+    "time": "2026-11-18T10:45",
+    "text": "Leeds: Rachel asked what happens if they bring housekeeping back in-house from BrightStay. It'd be TUPE again - the 23 who transferred in May would come back on their BrightStay terms. Need to see their current contracts."
+   },
+   {
+    "from": "P005",
+    "time": "2026-11-18T10:50",
+    "text": "Let's not get ahead of ourselves - no decision until January. But yes, start a quiet list of what we'd need."
+   },
+   {
+    "from": "P034",
+    "time": "2026-11-20T15:02",
+    "text": "Bit awkward: one of the Copilot pilot users in Manchester asked Copilot 'what does a revenue manager earn here' and it gave her the actual salary from the colleague directory export on our site. She reported it, thankfully."
+   },
+   {
+    "from": "P005",
+    "time": "2026-11-20T15:06",
+    "text": "That file should never have been on a site everyone can open. Ruth - who put it there?"
+   },
+   {
+    "from": "P034",
+    "time": "2026-11-20T15:10",
+    "text": "It's from the annual pay review in March. Shared with 'everyone' so GMs could check their teams. I've raised it with Aditi; it's in the oversharing review."
+   },
+   {
+    "from": "P005",
+    "time": "2026-11-20T15:12",
+    "text": "Take it down today and replace it with the directory without pay. And please log it as a possible breach.",
+    "reactions": [
+     "👍 2"
+    ]
+   }
+  ]
+ }
+]

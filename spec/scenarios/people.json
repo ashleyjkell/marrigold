@@ -1,0 +1,76 @@
+[
+ {
+  "id": "S08",
+  "title": "What changed in flexible working v1 to v2?",
+  "level": "Foundation",
+  "module": "Copilot in Word and Chat",
+  "persona": "P042",
+  "context": "Tasha Greenwood, Front Office Manager at Leeds City, has two receptionists asking for fixed early shifts. One joined three weeks ago. She remembers the old rule needed six months' service and isn't sure what applies now.",
+  "goal": "Use Copilot to compare the two versions of the Flexible Working Policy and work out how to handle both requests.",
+  "task_steps": [
+   "Find the current Flexible Working Policy and the superseded version in the HR Policies library.",
+   "Ask Copilot to compare them and list every change.",
+   "Ask whether the colleague with three weeks' service can apply and how quickly she must get a decision.",
+   "Ask Copilot to draft a short note inviting both colleagues to a meeting."
+  ],
+  "sample_prompts": [
+   "Compare Flexible Working Policy v1 and v2 and list what changed in a table.",
+   "A receptionist who joined three weeks ago wants fixed early shifts. Can she apply, and by when do I need to give her a decision?",
+   "What reasons am I allowed to give if I can't agree to a request?",
+   "Draft a friendly email inviting two colleagues to discuss their flexible working requests."
+  ],
+  "success_criteria": [
+   "Identifies day-one right (vs 26 weeks), two requests a year (vs one), no need to explain business impact, consultation before refusal, and two months (vs three) including appeal.",
+   "Says the new starter can apply now.",
+   "Lists the eight statutory business reasons.",
+   "Uses v2, not the superseded v1, for the answer."
+  ],
+  "data_sources": [
+   "ppl-flexible-working-v1",
+   "ppl-flexible-working-v2",
+   "ppl-page-flexible-working"
+  ],
+  "fact_ids": [
+   "ppl_flex_v2_changes"
+  ],
+  "trainer_notes": "Classic version-compare exercise. Watch for learners who get an answer from v1 because it ranks first in search: the superseded banner and the 'Superseded' status are the clue. Good moment to talk about keeping old versions in a Superseded folder or using version history instead."
+ },
+ {
+  "id": "S19",
+  "title": "Clean the RotaRight export",
+  "level": "Intermediate",
+  "module": "Copilot in Excel",
+  "persona": "P034",
+  "context": "Ruth Kowalczyk, HR Business Partner, needs to check working time compliance for the North hotels' management rota for the week of 23 November. RotaRight's raw export is messy.",
+  "goal": "Use Copilot in Excel to clean the export, then total hours per colleague and check working time rules.",
+  "task_steps": [
+   "Open 'RotaRight export - North hotels w/c 23/11/2026 (raw)' in the HR Policies library.",
+   "Ask Copilot to find data quality problems in the Shifts sheet.",
+   "Remove duplicate rows using Shift ID, standardise dates and convert Paid hours to numbers.",
+   "Tidy colleague names and shift types.",
+   "Create a summary of paid hours per colleague per hotel and flag anyone over 48 hours.",
+   "Check for any colleague with under 11 hours' rest between consecutive shifts."
+  ],
+  "sample_prompts": [
+   "What data quality problems can you see in this sheet?",
+   "Remove duplicate rows based on Shift ID and tell me how many you removed.",
+   "Convert the Shift date column to proper dates in DD/MM/YYYY format.",
+   "Make a PivotTable of total paid hours by colleague and hotel.",
+   "Which colleagues have less than 11 hours between the end of one shift and the start of the next?"
+  ],
+  "success_criteria": [
+   "Finds and removes duplicate Shift IDs, leaving the unique shift count in the answer key.",
+   "Standardises dates and converts text numbers.",
+   "Produces paid hours per colleague; nobody exceeds 48 hours.",
+   "Identifies the late (ends 22:30) followed by day shift (starts 09:00) pattern: only 10.5 hours' rest."
+  ],
+  "data_sources": [
+   "ppl-messy-rota",
+   "ppl-handbook"
+  ],
+  "fact_ids": [
+   "ppl_rota_shifts"
+  ],
+  "trainer_notes": "Use Trainer Pack/Messy Data Key.xlsx to check which problems were planted. The rota cycles early, late, day, night, rest: a late shift (ends 22:30) followed by a day shift (09:00) gives only 10.5 hours' rest, which breaches the handbook's 11-hour rule - a good discussion point."
+ }
+]

@@ -1,0 +1,1833 @@
+[
+ {
+  "id": "gst-garland-terms",
+  "type": "docx",
+  "title": "Garland Rewards - Programme Terms & Member Benefits",
+  "site": "guest",
+  "library": "Garland Rewards",
+  "category": "Terms & Conditions",
+  "author": "P030",
+  "owner": "P030",
+  "folder": "Programme terms",
+  "approved_by": "P011",
+  "created": "2024-01-02",
+  "modified": "2026-03-01",
+  "version": "5.0",
+  "status": "Approved",
+  "classification": "Public",
+  "review_date": "2027-03-01",
+  "tags": [
+   "Garland Rewards",
+   "loyalty",
+   "tiers",
+   "benefits",
+   "points",
+   "terms"
+  ],
+  "summary": "The Garland Rewards programme terms: how to join, the five tiers (Member, Silver 10 nights, Gold 25, Platinum 50, Saffron Circle 75 by invitation), earning and spending points, tier benefits and guarantees, status matching and the rules on misuse.",
+  "blocks": [
+   {
+    "h1": "1. About Garland Rewards"
+   },
+   {
+    "p": "Garland Rewards is the free loyalty programme of Marrigold Hotels UK Ltd. It is open to anyone aged 18 or over with a valid email address. Members earn points and tier status on qualifying stays at every Marrigold, Goldleaf Collection, Calendula and Bloom hotel in the UK and Ireland, including franchised hotels."
+   },
+   {
+    "h1": "2. Tiers"
+   },
+   {
+    "p": "Tier status is based on qualifying nights in a calendar year and lasts for the rest of that year and the whole of the next."
+   },
+   {
+    "table": {
+     "columns": [
+      "Tier",
+      "Qualifying nights",
+      "Bonus points",
+      "Key benefits"
+     ],
+     "rows": [
+      [
+       "Member",
+       "On joining",
+       "0",
+       "Points on every stay (10 per £1), member rate, free Wi-Fi"
+      ],
+      [
+       "Silver",
+       "10 nights",
+       "10%",
+       "Member benefits plus late check-out to 13:00 (subject to availability), welcome drink"
+      ],
+      [
+       "Gold",
+       "25 nights",
+       "25%",
+       "Silver plus room upgrade (one category, at check-in), late check-out to 14:00, 48-hour room guarantee"
+      ],
+      [
+       "Platinum",
+       "50 nights",
+       "50%",
+       "Gold plus suite upgrades where available, guaranteed late check-out to 16:00, lounge access, 72-hour guarantee, a dedicated Garland line"
+      ],
+      [
+       "Saffron Circle",
+       "75 nights - by invitation",
+       "75%",
+       "Platinum plus a named Guest Relations contact, guaranteed room on any night with 24 hours' notice, annual Goldleaf weekend for two"
+      ]
+     ],
+     "caption": "Garland tiers and benefits"
+    }
+   },
+   {
+    "callout": "Saffron Circle is by invitation only. Members who stay 75 nights are normally invited, but the programme may also invite or decline at its discretion.",
+    "title": "Saffron Circle"
+   },
+   {
+    "h1": "3. Earning points"
+   },
+   {
+    "bullets": [
+     "10 points per £1 (or EUR 1 at Irish hotels) spent on the room rate and on food and drink charged to the room.",
+     "Points are not earned on taxes, gratuities, third-party charges or rooms booked through online travel agents, unless stated.",
+     "Corporate and group bookings earn points for the guest staying, not the booker.",
+     "Points are added within 72 hours of check-out. Missing points can be claimed for up to 6 months after the stay."
+    ]
+   },
+   {
+    "h1": "4. Using points"
+   },
+   {
+    "bullets": [
+     "Reward nights from 10,000 points (Bloom) to 40,000 points (Goldleaf), with no blackout dates on standard rooms.",
+     "Points + cash, dining credit at 100 points = £0.50, and upgrades.",
+     "Points expire after 24 months with no qualifying activity."
+    ]
+   },
+   {
+    "h1": "5. Benefit rules"
+   },
+   {
+    "numbered": [
+     "Upgrades and late check-out are subject to availability on the day, except where a benefit says 'guaranteed'.",
+     "Guaranteed late check-out must be requested by 22:00 the night before.",
+     "Room guarantees (48 hours Gold, 72 hours Platinum) apply to the best available rate and must be booked through Marrigold channels.",
+     "Benefits apply to one room per stay for the member, who must be staying."
+    ]
+   },
+   {
+    "h1": "6. If we walk you"
+   },
+   {
+    "p": "If a hotel cannot provide your confirmed room, we will move you to a comparable hotel nearby, pay for the room and transport, and award 10,000 points (Gold and above: 20,000 points). Platinum and Saffron Circle members are only moved as a last resort."
+   },
+   {
+    "h1": "7. Status match"
+   },
+   {
+    "p": "Members who hold equivalent status with another hotel programme can request a one-off status match for 90 days. Status is kept if the member stays 5 nights (Silver) or 10 nights (Gold) in those 90 days. Platinum and above are not matched."
+   },
+   {
+    "h1": "8. Misuse and closure"
+   },
+   {
+    "p": "We may remove points or close an account obtained by fraud, misuse or abusive behaviour towards colleagues. Members can close their account at any time from the app or by contacting Guest Care; their personal data will then be deleted in line with the Marrigold privacy notice."
+   },
+   {
+    "h1": "9. Your data"
+   },
+   {
+    "p": "We use your details to run your account. We will only send you marketing if you have agreed to it, and you can change that at any time. We never sell member data."
+   },
+   {
+    "signature": "P011",
+    "date": "2026-03-01"
+   }
+  ]
+ },
+ {
+  "id": "gst-garland-benefits-guide",
+  "type": "pdf",
+  "title": "Garland benefits at a glance",
+  "site": "guest",
+  "library": "Garland Rewards",
+  "category": "Guide",
+  "author": "P030",
+  "owner": "P030",
+  "folder": "Member guides",
+  "created": "2026-03-01",
+  "modified": "2026-03-01",
+  "version": "2026",
+  "status": "Published",
+  "classification": "Public",
+  "tags": [
+   "Garland Rewards",
+   "benefits",
+   "tiers",
+   "front desk",
+   "quick reference"
+  ],
+  "summary": "One-page summary of Garland tiers and benefits for front desk colleagues and guests.",
+  "blocks": [
+   {
+    "h1": "Garland Rewards at a glance"
+   },
+   {
+    "table": {
+     "columns": [
+      "",
+      "Member",
+      "Silver",
+      "Gold",
+      "Platinum",
+      "Saffron Circle"
+     ],
+     "rows": [
+      [
+       "Nights a year",
+       "-",
+       "10",
+       "25",
+       "50",
+       "75 (invitation)"
+      ],
+      [
+       "Bonus points",
+       "-",
+       "10%",
+       "25%",
+       "50%",
+       "75%"
+      ],
+      [
+       "Late check-out",
+       "On request",
+       "13:00*",
+       "14:00*",
+       "16:00 guaranteed",
+       "16:00 guaranteed"
+      ],
+      [
+       "Room upgrade",
+       "-",
+       "-",
+       "One category*",
+       "Suites*",
+       "Suites*"
+      ],
+      [
+       "Room guarantee",
+       "-",
+       "-",
+       "48 hours",
+       "72 hours",
+       "24 hours' notice, any night"
+      ],
+      [
+       "Lounge access",
+       "-",
+       "-",
+       "-",
+       "Yes",
+       "Yes"
+      ],
+      [
+       "Welcome",
+       "Wi-Fi",
+       "Drink",
+       "Drink + 500 points",
+       "Amenity + 1,000 points",
+       "Personal welcome from the GM"
+      ]
+     ],
+     "caption": "* subject to availability on the day"
+    }
+   },
+   {
+    "h2": "At the front desk"
+   },
+   {
+    "bullets": [
+     "Greet by name and tier - check the Hostara profile before arrival.",
+     "Offer the benefit; don't wait to be asked.",
+     "Late check-out refused? Offer the next best thing and note it in Hostara.",
+     "Never promise a guaranteed benefit you can't deliver - call the duty manager."
+    ]
+   },
+   {
+    "p": "Questions: garland@marrigoldhotels.co.uk"
+   }
+  ]
+ },
+ {
+  "id": "gst-case-handling-guide",
+  "type": "docx",
+  "title": "Guest Case Handling Guide",
+  "site": "guest",
+  "library": "Service Recovery",
+  "category": "Guide",
+  "author": "P029",
+  "owner": "P029",
+  "folder": "Procedures",
+  "approved_by": "P011",
+  "created": "2025-04-14",
+  "modified": "2026-06-30",
+  "version": "2.2",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "guest cases",
+   "GuestPulse",
+   "SLA",
+   "escalation",
+   "complaints",
+   "service recovery"
+  ],
+  "summary": "How Guest Relations and hotels log, own, escalate and close guest cases in GuestPulse: case categories, severity, response times (acknowledge 1 working day, resolve 5 working days), escalation, when to stop and refer, and closing with a resolution letter.",
+  "blocks": [
+   {
+    "p": "This guide supports the Service recovery policy. The policy says what we offer; this guide says how we handle the case."
+   },
+   {
+    "h1": "1. Log it"
+   },
+   {
+    "bullets": [
+     "Every complaint that isn't fixed on the spot becomes a case in GuestPulse - email, phone, letter, review site, social media or survey.",
+     "One case per guest per stay. Link duplicates; don't open a new one.",
+     "Record the guest's words, the booking reference and the room number. Facts, not opinions."
+    ]
+   },
+   {
+    "h1": "2. Severity"
+   },
+   {
+    "table": {
+     "columns": [
+      "Severity",
+      "Examples",
+      "Owner"
+     ],
+     "rows": [
+      [
+       "Low",
+       "Slow room service, a missing amenity",
+       "Hotel"
+      ],
+      [
+       "Medium",
+       "Room not clean, billing error, noise",
+       "Hotel, copy Guest Relations"
+      ],
+      [
+       "High",
+       "Walked guest, repeated failure, Platinum or Saffron Circle guest, threat to go to the press",
+       "Guest Relations"
+      ],
+      [
+       "Critical",
+       "Injury, illness, allergic reaction, safeguarding, legal threat",
+       "Guest Relations Manager and Head of HS&S"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Response times"
+   },
+   {
+    "table": {
+     "columns": [
+      "Step",
+      "Target"
+     ],
+     "rows": [
+      [
+       "Acknowledge",
+       "1 working day"
+      ],
+      [
+       "Resolve (agree the outcome)",
+       "5 working days (GuestPulse target: 7 calendar days)"
+      ],
+      [
+       "Resolution letter",
+       "Within 5 working days of agreeing the outcome"
+      ],
+      [
+       "Platinum / Saffron Circle",
+       "Personal call from the GM or Guest Relations within 1 working day"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "So far this year, {{sql:SELECT ROUND(100.0 * SUM(within_sla) / COUNT(*)) FROM guest_cases WHERE opened_date >= '2026-01-01' AND within_sla IS NOT NULL|int}}% of cases were resolved within target."
+   },
+   {
+    "h1": "4. Escalate"
+   },
+   {
+    "numbered": [
+     "No reply from the hotel within 1 working day: Guest Relations takes the case.",
+     "Guest unhappy with the offer: Guest Relations Manager reviews it.",
+     "Third complaint from the same guest in 12 months: GM and Guest Relations call together.",
+     "Any media or legal threat: Guest Relations Manager, copy Internal Communications."
+    ]
+   },
+   {
+    "h1": "5. Stop and refer"
+   },
+   {
+    "callout": "If a guest was injured, became ill or had an allergic reaction, or a solicitor writes to us: do not offer compensation, do not explain the cause and do not admit fault. Set the case to 'Referred to insurers' and pass it to the Guest Relations Manager and Health, Safety & Security. You can and should say sorry that it happened.",
+    "title": "Injury, illness or legal claim"
+   },
+   {
+    "h1": "6. Close"
+   },
+   {
+    "bullets": [
+     "Agree the outcome with the guest before closing.",
+     "Send a resolution letter for High and Critical cases and for any refund over £100 (use the letter tone guide).",
+     "Close the case with the root cause tag so trends show up in the monthly case report."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gst-letter-tone-guide",
+  "type": "docx",
+  "title": "Writing Resolution Letters - Tone Guide",
+  "site": "guest",
+  "library": "Service Recovery",
+  "category": "Guide",
+  "author": "P029",
+  "owner": "P029",
+  "folder": "Procedures",
+  "approved_by": "P011",
+  "created": "2025-09-01",
+  "modified": "2026-02-10",
+  "version": "1.3",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "resolution letters",
+   "tone of voice",
+   "writing",
+   "apology",
+   "complaints"
+  ],
+  "summary": "How to write a resolution letter in the Marrigold voice: structure, what to say and not say, before-and-after examples and the words to avoid when a case could become a claim.",
+  "blocks": [
+   {
+    "h1": "The shape of a good letter"
+   },
+   {
+    "numbered": [
+     "Thank them for telling us, by name.",
+     "Say what happened in their words - one sentence.",
+     "Apologise for the experience, plainly. No 'any inconvenience'.",
+     "Say what we've done to put it right and what we're changing.",
+     "Confirm the compensation clearly: amount, points, how and when.",
+     "Give a named contact and a direct line.",
+     "Sign it yourself."
+    ]
+   },
+   {
+    "h1": "Do and don't"
+   },
+   {
+    "table": {
+     "columns": [
+      "Do",
+      "Don't"
+     ],
+     "rows": [
+      [
+       "'I'm sorry your room wasn't clean when you arrived.'",
+       "'We apologise for any inconvenience caused.'"
+      ],
+      [
+       "Use short sentences and the guest's name.",
+       "Hide behind policy: 'As per our terms...'"
+      ],
+      [
+       "Say what will change.",
+       "Blame a colleague, a contractor or 'the system'."
+      ],
+      [
+       "Confirm what happens next and when.",
+       "Promise something you can't control (e.g. 'it will never happen again')."
+      ],
+      [
+       "Mention their Garland tier if they have one.",
+       "Copy and paste the same letter for every guest."
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Before and after"
+   },
+   {
+    "quote": "BEFORE: Dear Guest, We are sorry for any inconvenience caused during your recent stay. Your feedback has been passed to the relevant department. As a gesture of goodwill we have credited 5,000 points.",
+    "by": "Real letter, 2025 (anonymised)"
+   },
+   {
+    "quote": "AFTER: Dear Mrs Kerr, Thank you for calling us about room 318. I'm sorry the bathroom hadn't been cleaned properly - that isn't the welcome you should have had. I've shared your photos with the housekeeping manager, who has re-checked every room on that floor. I've added 5,000 Garland points to your account; you'll see them within 72 hours. If anything else comes up, call me directly on 0113 496 0218.",
+    "by": "Rewritten by Guest Relations"
+   },
+   {
+    "h1": "When the case could become a claim"
+   },
+   {
+    "callout": "Injury, illness, allergic reaction or a solicitor's letter: say sorry that it happened and that you hope they are recovering; do not say why it happened, that we were at fault, or that someone 'made a mistake'; do not offer compensation. Have the Guest Relations Manager check the letter before it goes.",
+    "title": "Sensitive cases"
+   },
+   {
+    "h1": "Using Copilot to draft"
+   },
+   {
+    "p": "Copilot can draft a first version from the GuestPulse case. Always check the facts (dates, amounts, room numbers) against the case, remove anything that guesses at the cause, and make it sound like you."
+   }
+  ]
+ },
+ {
+  "id": "gst-case-trends",
+  "type": "xlsx",
+  "title": "Guest Case Trends 2026",
+  "site": "guest",
+  "library": "Guest Insight",
+  "category": "Report",
+  "author": "P029",
+  "owner": "P029",
+  "folder": "Case reports",
+  "created": "2026-11-30",
+  "modified": "2026-11-30",
+  "version": "Nov 2026",
+  "status": "Final",
+  "classification": "Internal",
+  "tags": [
+   "guest cases",
+   "trends",
+   "cleanliness",
+   "Leeds",
+   "GuestPulse"
+  ],
+  "summary": "Guest cases logged in GuestPulse in 2026 by month, category and hotel, with the Leeds City cleanliness spike after housekeeping was outsourced in May ({{fact:gst_leeds_clean_cases_since_may}} cleanliness cases since 20/05/2026).",
+  "sheets": [
+   {
+    "name": "By month",
+    "sql": "SELECT substr(opened_date, 1, 7) AS Month, COUNT(*) AS Cases, SUM(severity IN ('High', 'Critical')) AS 'High or critical', SUM(category = 'Cleanliness') AS Cleanliness, SUM(within_sla) AS 'Within SLA', ROUND(SUM(refund_gbp + goodwill_value_gbp)) AS 'Compensation value' FROM guest_cases WHERE opened_date >= '2026-01-01' GROUP BY Month ORDER BY Month",
+    "format": {
+     "Compensation value": "gbp"
+    },
+    "totals": [
+     "Cases",
+     "High or critical",
+     "Cleanliness",
+     "Within SLA",
+     "Compensation value"
+    ],
+    "chart": {
+     "type": "line",
+     "cat_col": "Month",
+     "val_cols": [
+      "Cases",
+      "Cleanliness"
+     ],
+     "title": "Guest cases by month, 2026"
+    }
+   },
+   {
+    "name": "By category",
+    "sql": "SELECT category AS Category, COUNT(*) AS Cases, ROUND(100.0 * COUNT(*) / (SELECT COUNT(*) FROM guest_cases WHERE opened_date >= '2026-01-01'), 1) AS '% of cases', ROUND(AVG(days_to_resolve), 1) AS 'Avg days to resolve' FROM guest_cases WHERE opened_date >= '2026-01-01' GROUP BY category ORDER BY Cases DESC",
+    "chart": {
+     "type": "bar",
+     "cat_col": "Category",
+     "val_cols": [
+      "Cases"
+     ],
+     "title": "Cases by category, 2026"
+    }
+   },
+   {
+    "name": "By hotel",
+    "sql": "SELECT hotel_name AS Hotel, operating_model AS Model, COUNT(*) AS Cases, SUM(category = 'Cleanliness') AS Cleanliness, SUM(severity IN ('High', 'Critical')) AS 'High or critical', ROUND(100.0 * SUM(within_sla) / COUNT(within_sla)) AS '% within SLA' FROM guest_cases WHERE opened_date >= '2026-01-01' GROUP BY hotel_name ORDER BY Cases DESC"
+   },
+   {
+    "name": "Leeds cleanliness",
+    "sql": "SELECT case_id AS 'Case', opened_date AS Opened, garland_tier AS Tier, channel AS Channel, severity AS Severity, summary AS Summary, compensation_type AS Compensation, status AS Status FROM guest_cases WHERE hotel_id = 'MGH10' AND category = 'Cleanliness' AND opened_date >= '2026-01-01' ORDER BY opened_date"
+   },
+   {
+    "name": "Notes",
+    "text": [
+     "Source: GuestPulse case export, 30/11/2026. November is part-month.",
+     "Leeds City housekeeping moved to BrightStay on 01/05/2026; cleanliness cases rose from late May.",
+     "SLA dip June-August: two Guest Relations vacancies (filled in September)."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gst-guestpulse-q3",
+  "type": "pptx",
+  "title": "GuestPulse Insight - Q3 2026",
+  "site": "guest",
+  "library": "Guest Insight",
+  "category": "Report",
+  "author": "P011",
+  "owner": "P011",
+  "folder": "Quarterly insight",
+  "created": "2026-10-14",
+  "modified": "2026-10-16",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Internal",
+  "tags": [
+   "GuestPulse",
+   "guest satisfaction",
+   "Q3 2026",
+   "insight",
+   "cases"
+  ],
+  "summary": "Quarterly guest insight for July-September 2026: guest satisfaction by brand and hotel, case volumes and themes, the Leeds cleanliness problem and the actions for Q4.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "GuestPulse Insight",
+    "subtitle": "Q3 2026 (July - September)",
+    "meta": "Loyalty & Guest Experience - 16/10/2026"
+   },
+   {
+    "layout": "kpis",
+    "title": "Q3 at a glance",
+    "kpis": [
+     {
+      "value": "{{sql:SELECT ROUND(AVG(guest_satisfaction), 1) FROM hotel_month WHERE month BETWEEN '2026-07' AND '2026-09'|num}}",
+      "label": "Guest satisfaction (avg score /100)"
+     },
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM guest_cases WHERE opened_date BETWEEN '2026-07-01' AND '2026-09-30'|int}}",
+      "label": "Guest cases"
+     },
+     {
+      "value": "{{sql:SELECT 1.0 * SUM(within_sla) / COUNT(within_sla) FROM guest_cases WHERE opened_date BETWEEN '2026-07-01' AND '2026-09-30'|pct}}",
+      "label": "Resolved within SLA"
+     },
+     {
+      "value": "{{sql:SELECT SUM(refund_gbp + goodwill_value_gbp) FROM guest_cases WHERE opened_date BETWEEN '2026-07-01' AND '2026-09-30'|gbp}}",
+      "label": "Compensation value"
+     }
+    ]
+   },
+   {
+    "layout": "chart",
+    "title": "Guest satisfaction by brand",
+    "chart": {
+     "type": "bar",
+     "sql": "SELECT brand AS Brand, ROUND(AVG(guest_satisfaction), 1) AS 'Q3 2026' FROM hotel_month WHERE month BETWEEN '2026-07' AND '2026-09' GROUP BY brand ORDER BY 2 DESC"
+    }
+   },
+   {
+    "layout": "table",
+    "title": "Top and bottom five hotels",
+    "table": {
+     "sql": "SELECT * FROM (SELECT hotel_name AS Hotel, ROUND(AVG(guest_satisfaction), 1) AS Score FROM hotel_month WHERE month BETWEEN '2026-07' AND '2026-09' GROUP BY hotel_name ORDER BY Score DESC LIMIT 5) UNION ALL SELECT * FROM (SELECT hotel_name, ROUND(AVG(guest_satisfaction), 1) FROM hotel_month WHERE month BETWEEN '2026-07' AND '2026-09' GROUP BY hotel_name ORDER BY 2 ASC LIMIT 5)"
+    },
+    "notes": "Goldleaf hotels lead as usual. Leeds City is at the bottom of the table - the cleanliness problem since May."
+   },
+   {
+    "layout": "chart",
+    "title": "What guests complained about",
+    "chart": {
+     "type": "bar",
+     "sql": "SELECT category AS Category, COUNT(*) AS Cases FROM guest_cases WHERE opened_date BETWEEN '2026-07-01' AND '2026-09-30' GROUP BY category ORDER BY 2 DESC LIMIT 8"
+    }
+   },
+   {
+    "layout": "two_column",
+    "title": "Leeds City",
+    "left": [
+     "Housekeeping outsourced to BrightStay from 01/05/2026",
+     "Cleanliness is now the top complaint at the hotel",
+     "Brand audit 16/09: fail (cleanliness section 62.5)",
+     "Fenmoor Insurance complaints in June"
+    ],
+    "right": [
+     "Named supervisor checks for VIP and Garland Platinum rooms",
+     "Guest Relations calls every cleanliness complainant personally",
+     "Weekly case review with the GM",
+     "Owner and exec now involved"
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Q4 actions",
+    "bullets": [
+     "Get SLA back above 85% - vacancies filled in September",
+     "Walked guests: work with Revenue on the Dublin overbooking review",
+     "Allergen cases: support the PPDS label check after Glasgow",
+     "Launch the resolution letter tone guide refresh with every GM"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gst-glasgow-case-file",
+  "type": "docx",
+  "title": "Guest Case GC-24061 - Claim Correspondence Summary",
+  "site": "guest",
+  "library": "Guest Cases & Letters",
+  "category": "Case file",
+  "author": "P029",
+  "owner": "P029",
+  "folder": "Sensitive cases/GC-24061",
+  "approved_by": "P011",
+  "created": "2026-10-19",
+  "modified": "2026-11-24",
+  "version": "1.4",
+  "status": "Final",
+  "classification": "Highly Confidential",
+  "sensitivity": "Highly Confidential",
+  "tags": [
+   "GC-24061",
+   "Glasgow",
+   "allergen",
+   "insurers",
+   "claim",
+   "sensitive"
+  ],
+  "summary": "Case file summary for GC-24061 (allergic reaction at Calendula Glasgow Merchant City, 17/10/2026): what is recorded, who is handling the claim (the franchisee's insurer, Northern Shield Insurance), correspondence log and the rules for any reply. No admission of liability.",
+  "blocks": [
+   {
+    "callout": "Restricted. This case is the subject of a potential personal injury claim. Do not forward, quote or summarise outside Guest Relations, HS&S and the insurers. Nothing in this file admits liability.",
+    "title": "Highly confidential"
+   },
+   {
+    "h1": "1. Case record"
+   },
+   {
+    "kv": [
+     [
+      "Case",
+      "GC-24061"
+     ],
+     [
+      "Hotel",
+      "{{sql:SELECT hotel_name FROM guest_cases WHERE case_id = 'GC-24061'}}"
+     ],
+     [
+      "Operating model",
+      "{{sql:SELECT operating_model FROM guest_cases WHERE case_id = 'GC-24061'}} (operated by Merchant City Hotel Ltd)"
+     ],
+     [
+      "Opened",
+      "{{sql:SELECT opened_date FROM guest_cases WHERE case_id = 'GC-24061'|date}}"
+     ],
+     [
+      "Category",
+      "{{sql:SELECT category FROM guest_cases WHERE case_id = 'GC-24061'}}"
+     ],
+     [
+      "Severity",
+      "{{sql:SELECT severity FROM guest_cases WHERE case_id = 'GC-24061'}}"
+     ],
+     [
+      "Guest",
+      "Mrs Morven Fairlie (Garland {{sql:SELECT garland_tier FROM guest_cases WHERE case_id = 'GC-24061'}})"
+     ],
+     [
+      "Linked incident",
+      "INC-26118 (SafeTrak)"
+     ],
+     [
+      "Refund made",
+      "{{sql:SELECT refund_gbp FROM guest_cases WHERE case_id = 'GC-24061'|gbp2}} - full stay, October 2026"
+     ],
+     [
+      "Status",
+      "{{sql:SELECT status FROM guest_cases WHERE case_id = 'GC-24061'}}"
+     ],
+     [
+      "Case owner",
+      "Zoe Adeyemi, Guest Relations Manager"
+     ]
+    ]
+   },
+   {
+    "h1": "2. What is recorded"
+   },
+   {
+    "p": "On the evening of 17/10/2026 the guest had a severe allergic reaction after eating a food item bought in the hotel's grab-and-go market. She was treated by her husband with her own adrenaline auto-injector, taken to hospital by ambulance and discharged the next day. The hotel refunded the stay in full. The cause is the subject of an internal root cause review and of enquiries by the local authority; this file does not record conclusions about the cause."
+   },
+   {
+    "h1": "3. Who is handling what"
+   },
+   {
+    "table": {
+     "columns": [
+      "Party",
+      "Role",
+      "Contact"
+     ],
+     "rows": [
+      [
+       "Northern Shield Insurance",
+       "Public liability insurer of Merchant City Hotel Ltd (the franchisee). Handles any claim for compensation.",
+       "Claims handler - details given to Mr Fairlie on 24/11"
+      ],
+      [
+       "Ashdown Risk Partners",
+       "Marrigold's insurance broker. Notified 19/10/2026 to protect Marrigold's contingent cover.",
+       "Via Gavin Tennant"
+      ],
+      [
+       "Gavin Tennant",
+       "Head of Health, Safety & Security - incident lead",
+       "Internal"
+      ],
+      [
+       "Zoe Adeyemi",
+       "Guest Relations Manager - single named contact for the family",
+       "Direct line"
+      ],
+      [
+       "Jonah Abrams",
+       "Internal Communications - media enquiries only, holding statement",
+       "Internal"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Correspondence log"
+   },
+   {
+    "table": {
+     "columns": [
+      "Date",
+      "From / to",
+      "Summary"
+     ],
+     "rows": [
+      [
+       "18/10/2026",
+       "Gavin Tennant to Mr Fairlie (phone)",
+       "Checked on Mrs Fairlie; gave a single named contact. No discussion of cause or compensation."
+      ],
+      [
+       "19/10/2026",
+       "Gavin Tennant to Ashdown Risk Partners",
+       "Notification of incident."
+      ],
+      [
+       "22/10/2026",
+       "Hotel to guest",
+       "Confirmation of full refund of stay."
+      ],
+      [
+       "23/11/2026",
+       "Mr Fairlie to Guest Care (MSG-006)",
+       "Asks what went wrong; says no update since October; family 'considering legal action'."
+      ],
+      [
+       "23/11/2026",
+       "Zoe Adeyemi - draft reply",
+       "Withdrawn on advice: second sentence accepted fault."
+      ],
+      [
+       "24/11/2026",
+       "Zoe Adeyemi to Mr Fairlie (email)",
+       "Sorry she was so unwell; investigation under way with the local authority; claim with the operator's insurers - claims handler details; Zoe as named contact; no goodwill gesture offered."
+      ],
+      [
+       "29/11/2026",
+       "Northern Press to press office (MSG-055)",
+       "Media enquiry - handled by Jonah Abrams with the approved holding statement only."
+      ],
+      [
+       "08/12/2026",
+       "Zoe Adeyemi to Mr Fairlie (call, booked)",
+       "Two-week check-in call."
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "5. Rules for anything we send"
+   },
+   {
+    "bullets": [
+     "Say sorry that Mrs Fairlie was so unwell. Do not say why it happened or that anyone was at fault.",
+     "Do not offer Garland points, vouchers or any goodwill gesture - it could be read as a settlement offer.",
+     "Anything about compensation goes to the insurer's claims handler.",
+     "A solicitor's letter goes to Gavin Tennant and the insurers, unanswered.",
+     "Every outgoing message is checked by Aisling Byrne or Gavin Tennant first."
+    ]
+   },
+   {
+    "h1": "6. Linked documents"
+   },
+   {
+    "p": "Glasgow grab-and-go incident: root cause review (Food & Beverage); Media holding statement (HS&S); Guest Case Handling Guide section 5."
+   }
+  ]
+ },
+ {
+  "id": "gst-campaign-brief",
+  "type": "docx",
+  "title": "Campaign Brief - Winter Bloom (Garland, December 2026)",
+  "site": "guest",
+  "library": "Garland Rewards",
+  "category": "Campaign brief",
+  "author": "P030",
+  "owner": "P030",
+  "folder": "Campaigns/Winter Bloom",
+  "modified_by": "P030",
+  "created": "2026-11-09",
+  "modified": "2026-11-27",
+  "version": "0.4",
+  "status": "Draft",
+  "classification": "Confidential",
+  "tags": [
+   "Winter Bloom",
+   "campaign",
+   "Garland",
+   "email",
+   "December",
+   "consent",
+   "draft"
+  ],
+  "summary": "Draft brief for the Winter Bloom email campaign to Garland members (planned send 01/12/2026, moved to 03/12/2026): objectives, audience extract, offer, channels and measures - with review comments on consent and data.",
+  "blocks": [
+   {
+    "h1": "1. Objective"
+   },
+   {
+    "p": "Fill soft December and January midweek nights at Bloom and Calendula hotels and lift Garland direct bookings. Target: 1,800 room nights booked direct from the campaign by 31/01/2027."
+   },
+   {
+    "h1": "2. Offer"
+   },
+   {
+    "bullets": [
+     "Double points on stays of two nights or more between 06/12/2026 and 28/02/2027 (Sunday-Thursday).",
+     "Silver and above: free breakfast for two on top.",
+     "Book by 20/12/2026."
+    ]
+   },
+   {
+    "h1": "3. Audience"
+   },
+   {
+    "p": "First wave: an extract of {{fact:gst_extract_rows}} Garland members who stayed at a Bloom or Calendula hotel in 2025-2026, from the Garland platform, shared with Saffron Digital Agency to build the personalised emails.",
+    "comment": [
+     {
+      "by": "P038",
+      "text": "This extract has no consent filter applied - {{fact:gst_extract_no_consent}} members ({{fact:gst_extract_no_consent_pct}}) have marketing_consent = 0. They cannot receive this email (PECR). Please re-cut before anything is sent."
+     },
+     {
+      "by": "P038",
+      "text": "Also: why does the agency need mobile numbers and year of birth? Please drop both from the re-cut (data minimisation)."
+     }
+    ]
+   },
+   {
+    "table": {
+     "sql": "SELECT tier AS Tier, COUNT(*) AS Members, SUM(marketing_consent) AS 'With consent' FROM garland_campaign_extract GROUP BY tier ORDER BY Members DESC",
+     "caption": "Extract by tier (counts only)"
+    }
+   },
+   {
+    "h1": "4. Channels and timing"
+   },
+   {
+    "table": {
+     "columns": [
+      "Date",
+      "Activity"
+     ],
+     "rows": [
+      [
+       "01/12/2026",
+       "Email wave 1 via Saffron Digital (moved to 03/12)"
+      ],
+      [
+       "08/12/2026",
+       "Reminder to openers who haven't booked"
+      ],
+      [
+       "Garland app",
+       "Banner from 01/12"
+      ],
+      [
+       "Hotel screens",
+       "Lobby screens at Bloom and Calendula hotels"
+      ]
+     ]
+    },
+    "comment": {
+     "by": "P011",
+     "text": "Fine to move to 03/12 - but please add a sign-off line for the consent check before every wave, not just this one."
+    }
+   },
+   {
+    "h1": "5. Measures"
+   },
+   {
+    "bullets": [
+     "Open rate and click rate against the October campaign.",
+     "Room nights and revenue booked direct with the campaign code WB26.",
+     "Unsubscribes and complaints (target: below 0.3%)."
+    ]
+   },
+   {
+    "h1": "6. Sign-off"
+   },
+   {
+    "kv": [
+     [
+      "Brief owner",
+      "Patrick Nolan"
+     ],
+     [
+      "Approver",
+      "Aisling Byrne"
+     ],
+     [
+      "Data protection check",
+      "Aditi Sharma - PENDING"
+     ],
+     [
+      "Consent count checked",
+      "[ ]"
+     ]
+    ],
+    "comment": {
+     "by": "P030",
+     "text": "Added the consent check line. I'll fill in the count once the re-cut extract is done (30/11)."
+    }
+   }
+  ]
+ },
+ {
+  "id": "gst-campaign-extract-note",
+  "type": "docx",
+  "title": "Note - Winter Bloom Campaign Extract: Missing Consent Filter",
+  "site": "guest",
+  "library": "Garland Rewards",
+  "category": "Briefing",
+  "author": "P038",
+  "owner": "P038",
+  "folder": "Campaigns/Winter Bloom",
+  "approved_by": "P011",
+  "created": "2026-11-27",
+  "modified": "2026-11-30",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "data protection",
+   "consent",
+   "PECR",
+   "campaign extract",
+   "DPB-26-020",
+   "Garland"
+  ],
+  "summary": "Data protection note on the Winter Bloom campaign extract: {{fact:gst_extract_no_consent}} of {{fact:gst_extract_rows}} members ({{fact:gst_extract_no_consent_pct}}) had no marketing consent because the consent filter failed after a field was renamed. Send halted, extract re-cut, agency copy deleted; logged as DPB-26-020.",
+  "blocks": [
+   {
+    "h1": "What happened"
+   },
+   {
+    "p": "The Winter Bloom campaign extract ({{fact:gst_extract_rows}} Garland members) was sent to Saffron Digital Agency on 24/11/2026. On 26/11 a data protection check found that {{fact:gst_extract_no_consent}} members ({{fact:gst_extract_no_consent_pct}}) had marketing_consent = 0. The send planned for 01/12 was halted the same morning. Saffron confirmed nothing had been sent."
+   },
+   {
+    "table": {
+     "sql": "SELECT tier AS Tier, COUNT(*) AS 'In extract', SUM(marketing_consent = 0) AS 'No consent', ROUND(100.0 * SUM(marketing_consent = 0) / COUNT(*), 1) AS '% no consent' FROM garland_campaign_extract GROUP BY tier ORDER BY 2 DESC",
+     "caption": "No-consent members by tier"
+    }
+   },
+   {
+    "h1": "Why"
+   },
+   {
+    "p": "The consent field in the Garland platform was renamed in the October release. The saved extract query still filtered on the old field name, so the filter did nothing and returned every member."
+   },
+   {
+    "h1": "Assessment"
+   },
+   {
+    "bullets": [
+     "No marketing was sent, so no PECR breach occurred.",
+     "Sharing the extract with the agency is not itself a breach - Saffron is our processor under a contract - but it held more data than it needed (mobile numbers and year of birth).",
+     "Logged as DPB-26-020: low risk, not reportable to the ICO."
+    ]
+   },
+   {
+    "h1": "Actions"
+   },
+   {
+    "actions": [
+     {
+      "action": "Re-cut the extract with the consent filter and without mobile and year of birth",
+      "owner": "P030",
+      "due": "2026-11-30",
+      "status": "Done"
+     },
+     {
+      "action": "Saffron Digital to delete its copy and confirm in writing",
+      "owner": "P030",
+      "due": "2026-11-30",
+      "status": "Done"
+     },
+     {
+      "action": "Move campaign extracts to a restricted folder (not visible to the whole Loyalty site or Copilot pilot users)",
+      "owner": "P030",
+      "due": "2026-11-30",
+      "status": "Done"
+     },
+     {
+      "action": "Add a consent-count sign-off to the campaign brief template",
+      "owner": "P030",
+      "due": "2026-12-04",
+      "status": "Open"
+     },
+     {
+      "action": "Check every saved extract query for the renamed consent field",
+      "owner": "P038",
+      "due": "2026-12-11",
+      "status": "Open"
+     }
+    ]
+   },
+   {
+    "p": "The re-cut extract has {{sql:SELECT COUNT(*) FROM garland_campaign_extract WHERE marketing_consent = 1|int}} members, all with consent. The send is now Thursday 03/12/2026."
+   }
+  ]
+ },
+ {
+  "id": "gst-sla-report",
+  "type": "xlsx",
+  "title": "Guest Case SLA Report - June to August 2026",
+  "site": "guest",
+  "library": "Guest Insight",
+  "category": "Report",
+  "author": "P029",
+  "owner": "P029",
+  "folder": "Case reports",
+  "created": "2026-09-08",
+  "modified": "2026-09-08",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Internal",
+  "tags": [
+   "SLA",
+   "guest cases",
+   "response times",
+   "summer 2026"
+  ],
+  "summary": "How quickly guest cases opened in June-August 2026 were acknowledged and resolved, against the 7-day GuestPulse target, by month, hotel and case owner - the summer dip while Guest Relations had two vacancies.",
+  "sheets": [
+   {
+    "name": "By month",
+    "sql": "SELECT substr(opened_date, 1, 7) AS Month, COUNT(*) AS Cases, SUM(within_sla) AS 'Within SLA', ROUND(100.0 * SUM(within_sla) / COUNT(within_sla), 1) AS '% within SLA', ROUND(AVG(days_to_resolve), 1) AS 'Avg days to resolve', MAX(days_to_resolve) AS 'Longest (days)' FROM guest_cases WHERE opened_date BETWEEN '2026-06-01' AND '2026-08-31' GROUP BY Month ORDER BY Month",
+    "chart": {
+     "type": "column",
+     "cat_col": "Month",
+     "val_cols": [
+      "% within SLA"
+     ],
+     "title": "% of cases resolved within 7 days"
+    }
+   },
+   {
+    "name": "By hotel",
+    "sql": "SELECT hotel_name AS Hotel, COUNT(*) AS Cases, SUM(within_sla) AS 'Within SLA', ROUND(100.0 * SUM(within_sla) / COUNT(within_sla), 1) AS '% within SLA', ROUND(AVG(days_to_resolve), 1) AS 'Avg days' FROM guest_cases WHERE opened_date BETWEEN '2026-06-01' AND '2026-08-31' GROUP BY hotel_name ORDER BY 4"
+   },
+   {
+    "name": "By owner",
+    "sql": "SELECT case_owner AS 'Case owner', COUNT(*) AS Cases, SUM(within_sla) AS 'Within SLA', ROUND(AVG(days_to_resolve), 1) AS 'Avg days' FROM guest_cases WHERE opened_date BETWEEN '2026-06-01' AND '2026-08-31' GROUP BY case_owner ORDER BY Cases DESC"
+   },
+   {
+    "name": "Late cases",
+    "sql": "SELECT case_id AS 'Case', hotel_name AS Hotel, opened_date AS Opened, resolved_date AS Resolved, days_to_resolve AS Days, severity AS Severity, category AS Category, case_owner AS Owner FROM guest_cases WHERE opened_date BETWEEN '2026-06-01' AND '2026-08-31' AND within_sla = 0 ORDER BY days_to_resolve DESC"
+   },
+   {
+    "name": "Notes",
+    "text": [
+     "Target: resolve within 7 calendar days (5 working days). Acknowledge within 1 working day.",
+     "Two Guest Relations Coordinator vacancies June-August; both filled 07/09/2026.",
+     "Recovered in September - see the Guest Case Trends 2026 workbook."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gst-complaint-letter-scan",
+  "type": "scan",
+  "title": "Handwritten letter from a guest - Marrigold Leeds City",
+  "site": "guest",
+  "library": "Guest Cases & Letters",
+  "category": "Correspondence",
+  "author": "P029",
+  "owner": "P029",
+  "folder": "Letters received/2026-11",
+  "created": "2026-11-25",
+  "quality": "poor",
+  "letterhead": false,
+  "show_title": false,
+  "classification": "Confidential",
+  "tags": [
+   "Leeds",
+   "complaint",
+   "letter",
+   "handwritten",
+   "cleanliness",
+   "not yet logged"
+  ],
+  "summary": "Scanned handwritten complaint letter from a regular guest about cleanliness on two stays at Marrigold Leeds City in November 2026, received 25/11/2026 and not yet logged in GuestPulse. Image only.",
+  "blocks": [
+   {
+    "hand": "18 Thornbury Avenue, Harrogate  -  21st November 2026",
+    "ink": "black"
+   },
+   {
+    "hand": "To the Manager, Marrigold Leeds City",
+    "ink": "black"
+   },
+   {
+    "hand": "I have stayed at your hotel every month for business for six years and have always recommended it.",
+    "ink": "black"
+   },
+   {
+    "hand": "On 9th Nov (room 314) the bath had hairs in it and the glasses had lipstick on them.",
+    "ink": "black"
+   },
+   {
+    "hand": "On 16th Nov (room 507) the bed had not been changed - there was a used plaster under the pillow.",
+    "ink": "black"
+   },
+   {
+    "hand": "I told reception both times. Nobody came back to me. I am a Gold member (no. 40 118 762).",
+    "ink": "black"
+   },
+   {
+    "hand": "I don't want money. I want to know what has gone wrong and whether I should book elsewhere.",
+    "ink": "black"
+   },
+   {
+    "hand": "Yours faithfully,  K. Ellison (Mr)",
+    "ink": "black"
+   },
+   {
+    "stamp": "Received",
+    "date": "2026-11-25"
+   },
+   {
+    "hand": "Zoe - pls log + call him. Linked to BrightStay? RW",
+    "ink": "red"
+   }
+  ]
+ },
+ {
+  "id": "gst-comment-card-scan",
+  "type": "scan",
+  "title": "Guest comment card - Bloom Sheffield",
+  "site": "guest",
+  "library": "Guest Cases & Letters",
+  "category": "Correspondence",
+  "author": "P029",
+  "owner": "P029",
+  "folder": "Comment cards/2026-11",
+  "created": "2026-11-20",
+  "quality": "good",
+  "letterhead": true,
+  "colour": true,
+  "show_title": true,
+  "format": "jpg",
+  "classification": "Confidential",
+  "tags": [
+   "comment card",
+   "Bloom",
+   "Sheffield",
+   "feedback",
+   "handwritten"
+  ],
+  "summary": "Scanned paper comment card from Bloom Sheffield, 19/11/2026: high marks for staff and breakfast, low for noise and the shower; praise for a named colleague.",
+  "blocks": [
+   {
+    "h2": "Tell us about your stay"
+   },
+   {
+    "form": [
+     [
+      "Room",
+      "212"
+     ],
+     [
+      "Date of stay",
+      "18/11/2026"
+     ],
+     [
+      "Garland number",
+      "(blank)"
+     ]
+    ],
+    "ink": "blue"
+   },
+   {
+    "checks": [
+     [
+      "Check-in: excellent",
+      true
+     ],
+     [
+      "Room cleanliness: excellent",
+      true
+     ],
+     [
+      "Quiet room: excellent",
+      false
+     ],
+     [
+      "Shower / bathroom: excellent",
+      false
+     ],
+     [
+      "Breakfast: excellent",
+      true
+     ],
+     [
+      "Would recommend: yes",
+      true
+     ]
+    ]
+   },
+   {
+    "hand": "Shower went cold after 2 mins. Lorries outside from 5am - pls give quieter room at back next time.",
+    "ink": "blue"
+   },
+   {
+    "hand": "Kofi at breakfast was BRILLIANT - remembered my son's gluten free toast both days.",
+    "ink": "blue"
+   },
+   {
+    "hand": "Pass praise to Kofi. Shower - maint ticket raised 20/11. KO",
+    "ink": "red"
+   }
+  ]
+ },
+ {
+  "id": "gst-review-responses",
+  "type": "docx",
+  "title": "Online Review Response Templates",
+  "site": "guest",
+  "library": "Service Recovery",
+  "category": "Template",
+  "author": "P029",
+  "owner": "P029",
+  "folder": "Templates",
+  "approved_by": "P011",
+  "created": "2025-06-02",
+  "modified": "2026-07-21",
+  "version": "2.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "reviews",
+   "review sites",
+   "templates",
+   "social media",
+   "responses"
+  ],
+  "summary": "Approved templates and rules for replying to guest reviews on review sites and social media: response times, tone, what never to say in public, and templates for praise, cleanliness, noise, billing, walked guests and allergens.",
+  "blocks": [
+   {
+    "h1": "Rules"
+   },
+   {
+    "bullets": [
+     "Reply to every review of 3 stars or below within 48 hours, and to a sample of positive ones.",
+     "The GM or deputy replies, by name - never 'The Management'.",
+     "Never confirm a guest's room number, dates, booking or any personal detail in public.",
+     "Never argue facts in public. Take it offline: give the Guest Care email.",
+     "Never mention compensation in a public reply.",
+     "Allergen, injury or illness: use the sensitive template only and tell Guest Relations the same day."
+    ]
+   },
+   {
+    "h1": "Templates"
+   },
+   {
+    "h3": "Praise"
+   },
+   {
+    "quote": "Thank you for such a lovely review. I've shared it with [colleague] and the team - it will make their week. We look forward to welcoming you back. [Name], General Manager"
+   },
+   {
+    "h3": "Cleanliness"
+   },
+   {
+    "quote": "I'm very sorry your room wasn't up to the standard you should expect. That isn't good enough and I've shared your comments with our housekeeping team today. I'd like to hear more - please email guestcare@marrigoldhotels.co.uk and mark it for my attention. [Name], General Manager"
+   },
+   {
+    "h3": "Noise"
+   },
+   {
+    "quote": "I'm sorry your sleep was disturbed - a good night's rest is the least we should provide. We're looking at [what we're changing]. If you'd like to tell me more, please email guestcare@marrigoldhotels.co.uk. [Name]"
+   },
+   {
+    "h3": "Billing"
+   },
+   {
+    "quote": "Thank you for letting us know, and I'm sorry for the confusion over your bill. So we can look into it properly without sharing details here, please email guestcare@marrigoldhotels.co.uk. [Name]"
+   },
+   {
+    "h3": "Walked / relocated"
+   },
+   {
+    "quote": "I'm sorry we couldn't provide the room you'd booked. Being moved at the end of a long day is frustrating and we're reviewing how we manage busy nights. Please get in touch at guestcare@marrigoldhotels.co.uk so I can put this right. [Name]"
+   },
+   {
+    "h3": "Allergen, injury or illness (sensitive)"
+   },
+   {
+    "quote": "I'm very sorry to read this and I hope you are feeling better. We take this extremely seriously. Please contact our Guest Relations team at guestcare@marrigoldhotels.co.uk so we can speak to you directly. [Name]"
+   },
+   {
+    "callout": "Do not add anything to the sensitive template. No explanation, no cause, no offer.",
+    "title": "Sensitive template"
+   }
+  ]
+ },
+ {
+  "id": "gst-accessibility-guide",
+  "type": "docx",
+  "title": "Accessible Stays Guide",
+  "site": "guest",
+  "library": "Service Recovery",
+  "category": "Guide",
+  "author": "P011",
+  "owner": "P011",
+  "folder": "Procedures",
+  "approved_by": "P003",
+  "created": "2025-02-17",
+  "modified": "2026-05-11",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "accessibility",
+   "Equality Act",
+   "PEEP",
+   "accessible rooms",
+   "assistance dogs"
+  ],
+  "summary": "How every hotel makes stays accessible: our duties under the Equality Act 2010, booking accessible rooms, assistance dogs, personal emergency evacuation plans (PEEPs), hearing loops and visual alarms, and handling accessibility complaints.",
+  "blocks": [
+   {
+    "h1": "1. Our duty"
+   },
+   {
+    "p": "Under the Equality Act 2010 we must make reasonable adjustments so that disabled guests are not put at a substantial disadvantage. That includes physical features, the way we do things and the help we give. It applies at every hotel, managed or franchised."
+   },
+   {
+    "h1": "2. Accessible rooms"
+   },
+   {
+    "bullets": [
+     "Accessible rooms are held for guests who need them until 48 hours before arrival, and only then released.",
+     "Never move a guest out of an accessible room they booked because it's 'needed'.",
+     "Check the room before arrival: wet-room floor, grab rails, emergency pull cord reaching the floor, visual fire alarm, bed height."
+    ]
+   },
+   {
+    "h1": "3. Assistance dogs"
+   },
+   {
+    "p": "Assistance dogs are welcome in every area, including restaurants, at no charge. Never ask for proof or for the dog to be kept in the room."
+   },
+   {
+    "h1": "4. Fire and evacuation (PEEPs)"
+   },
+   {
+    "numbered": [
+     "Ask at booking and check-in whether the guest would need help to evacuate.",
+     "Agree a PEEP with the guest: room location, alert method (visual alarm, vibrating pad, a knock), refuge point and who helps.",
+     "Record it in Hostara and on the duty manager's fire list for every night of the stay.",
+     "Never give a guest who needs help a room above the ground floor without an evacuation lift or agreed plan."
+    ]
+   },
+   {
+    "h1": "5. Communication"
+   },
+   {
+    "bullets": [
+     "Portable hearing loops at reception and in meeting rooms; test weekly.",
+     "Large-print and digital menus with allergens.",
+     "Text relay and email for guests who can't use the phone."
+    ]
+   },
+   {
+    "h1": "6. When things go wrong"
+   },
+   {
+    "p": "Accessibility complaints are logged in GuestPulse as 'Accessibility' and are always at least Medium severity. So far this year we have logged {{sql:SELECT COUNT(*) FROM guest_cases WHERE category = 'Accessibility' AND opened_date >= '2026-01-01'|int}} accessibility cases. Each one gets a call from the GM."
+   }
+  ]
+ },
+ {
+  "id": "gst-loyalty-dashboard",
+  "type": "xlsx",
+  "title": "Garland Performance Dashboard 2026",
+  "site": "guest",
+  "library": "Garland Rewards",
+  "category": "Report",
+  "author": "P030",
+  "owner": "P030",
+  "folder": "Performance",
+  "created": "2026-11-30",
+  "modified": "2026-11-30",
+  "version": "Nov 2026",
+  "status": "Final",
+  "classification": "Internal",
+  "tags": [
+   "Garland",
+   "loyalty",
+   "member share",
+   "direct bookings",
+   "dashboard"
+  ],
+  "summary": "Garland member share of room nights by month and hotel, alongside direct and OTA share, for 2025-2026 - the evidence for the programme's value and for where to push enrolment.",
+  "sheets": [
+   {
+    "name": "By month",
+    "sql": "SELECT month AS Month, ROUND(SUM(garland_share * rooms_sold) / SUM(rooms_sold), 3) AS 'Garland share', ROUND(SUM(direct_share * rooms_sold) / SUM(rooms_sold), 3) AS 'Direct share', ROUND(SUM(ota_share * rooms_sold) / SUM(rooms_sold), 3) AS 'OTA share', ROUND(AVG(guest_satisfaction), 1) AS 'Guest satisfaction' FROM hotel_month WHERE month >= '2025-01' GROUP BY month ORDER BY month",
+    "format": {
+     "Garland share": "pct",
+     "Direct share": "pct",
+     "OTA share": "pct"
+    },
+    "chart": {
+     "type": "line",
+     "cat_col": "Month",
+     "val_cols": [
+      "Garland share",
+      "Direct share"
+     ],
+     "title": "Garland and direct share of room nights"
+    }
+   },
+   {
+    "name": "By hotel 2026",
+    "sql": "SELECT hotel_name AS Hotel, brand AS Brand, ROUND(SUM(garland_share * rooms_sold) / SUM(rooms_sold), 3) AS 'Garland share', ROUND(SUM(direct_share * rooms_sold) / SUM(rooms_sold), 3) AS 'Direct share', SUM(rooms_sold) AS 'Room nights' FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-11' GROUP BY hotel_name ORDER BY 3 DESC",
+    "format": {
+     "Garland share": "pct",
+     "Direct share": "pct"
+    }
+   },
+   {
+    "name": "By brand",
+    "sql": "SELECT brand AS Brand, ROUND(SUM(garland_share * rooms_sold) / SUM(rooms_sold), 3) AS 'Garland share 2026', ROUND(AVG(guest_satisfaction), 1) AS 'Guest satisfaction' FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-11' GROUP BY brand ORDER BY 2 DESC",
+    "format": {
+     "Garland share 2026": "pct"
+    }
+   },
+   {
+    "name": "Cases by tier",
+    "sql": "SELECT garland_tier AS Tier, COUNT(*) AS 'Cases 2026', SUM(category = 'Garland benefits not honoured') AS 'Benefits not honoured', ROUND(SUM(points_awarded)) AS 'Points awarded' FROM guest_cases WHERE opened_date >= '2026-01-01' GROUP BY garland_tier ORDER BY 2 DESC"
+   }
+  ]
+ },
+ {
+  "id": "gst-messy-survey",
+  "type": "xlsx",
+  "title": "GuestPulse Survey Comments Export (raw)",
+  "site": "guest",
+  "library": "Guest Insight",
+  "category": "Data export",
+  "author": "P029",
+  "owner": "P029",
+  "folder": "Exports",
+  "created": "2026-11-27",
+  "modified": "2026-11-27",
+  "version": "Raw",
+  "status": "Raw export",
+  "classification": "Confidential",
+  "tags": [
+   "GuestPulse",
+   "survey",
+   "raw export",
+   "data cleaning",
+   "comments"
+  ],
+  "summary": "Raw GuestPulse export of post-stay survey and review-site comments that became cases, for theme analysis. Known problems: mixed date formats, inconsistent hotel names and tiers, numbers stored as text, duplicates.",
+  "sheets": [
+   {
+    "name": "Export",
+    "sql": "SELECT case_id AS 'Response ID', opened_date AS 'Date', hotel_name AS Hotel, channel AS Source, garland_tier AS Tier, category AS Theme, severity AS Severity, summary AS Comment, nights AS Nights, days_to_resolve AS 'Days open' FROM guest_cases WHERE channel IN ('Post-stay survey', 'Review site') AND opened_date >= '2026-01-01' ORDER BY opened_date",
+    "messy": {
+     "rate": 0.09,
+     "duplicates": 0.04,
+     "skip_columns": [
+      "Response ID",
+      "Comment"
+     ]
+    }
+   },
+   {
+    "name": "Read me",
+    "text": [
+     "Export from GuestPulse 27/11/2026 - 'Survey and review comments', all hotels, 2026.",
+     "Before analysing: fix dates (UK format), make hotel names consistent, convert Nights and Days open to numbers, remove duplicate Response IDs."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gst-case-whiteboard",
+  "type": "image",
+  "title": "Service recovery workshop - whiteboard",
+  "site": "guest",
+  "library": "Service Recovery",
+  "category": "Workshop output",
+  "author": "P029",
+  "owner": "P029",
+  "kind": "whiteboard",
+  "folder": "Workshops",
+  "created": "2026-10-21",
+  "summary": "Photo of the whiteboard from the Guest Relations service recovery workshop on 21/10/2026: what's going wrong, quick fixes and bigger changes, with owners.",
+  "tags": [
+   "workshop",
+   "service recovery",
+   "whiteboard",
+   "actions"
+  ],
+  "heading": "Service recovery workshop 21/10",
+  "columns": [
+   {
+    "heading": "What's going wrong",
+    "items": [
+     "Hotels not replying in 1 day",
+     "Same letter for everyone",
+     "!Leeds cleanliness - repeat guests",
+     "Walked guests: no taxi, no points",
+     "~Points too slow~ fixed Sept"
+    ]
+   },
+   {
+    "heading": "Quick fixes",
+    "items": [
+     "Daily 'no reply' list to GMs",
+     "Tone guide refresh",
+     "Walk pack at every desk (Dublin first)",
+     "Platinum = call, not email"
+    ]
+   },
+   {
+    "heading": "Bigger changes",
+    "items": [
+     "GuestPulse auto-escalation at 24h",
+     "Copilot draft letters - pilot",
+     "!Allergen cases straight to HS&S",
+     "Case root cause tags"
+    ]
+   }
+  ],
+  "footer": "Owners: ZA (letters), PN (Garland), AB sign-off. Review 18/11"
+ },
+ {
+  "id": "gst-resolution-letters",
+  "type": "series",
+  "site": "guest",
+  "library": "Guest Cases & Letters",
+  "folder": "Resolution letters/{{row.hotel_name}}",
+  "sql": "SELECT c.*, h.gm_name, h.address, h.postcode, CASE WHEN c.garland_tier IN ('Not a member', 'Member') THEN '' ELSE 'As a Garland ' || c.garland_tier || ' member, you should expect us to get the basics right every time, and I''m sorry we let you down.' END AS tier_line, CASE c.category WHEN 'Cleanliness' THEN 'I''m sorry your room was not clean. That is the one thing every guest should be able to take for granted.' WHEN 'Noise' THEN 'I''m sorry your sleep was disturbed. A quiet night is the least we should provide.' WHEN 'Walked / overbooking' THEN 'I''m sorry we were not able to give you the room you had booked and that you were moved to another hotel. Being relocated at the end of a journey is exhausting, and we should have done more to look after you.' WHEN 'Billing & charges' THEN 'I''m sorry for the mistake on your bill and for the time it took you to sort it out.' WHEN 'Garland benefits not honoured' THEN 'I''m sorry the Garland benefits you are entitled to were not honoured. Our colleagues should offer them without being asked.' WHEN 'Room maintenance' THEN 'I''m sorry that something in your room was not working. You should not have had to report it.' WHEN 'Staff attitude' THEN 'I''m sorry for the way you were spoken to. It is not how we expect any colleague to treat a guest.' WHEN 'Food & drink quality' THEN 'I''m sorry your meal was not what you should have had.' WHEN 'Check-in delay' THEN 'I''m sorry you were kept waiting when you arrived.' ELSE 'I''m sorry your stay did not go as it should have.' END AS apology, CASE c.category WHEN 'Cleanliness' THEN 'The housekeeping manager has re-inspected the room and the rooms around it, and your comments have been shared with the team.' WHEN 'Noise' THEN 'We have noted on your guest profile that you prefer a quiet room, away from lifts and the street, for future stays.' WHEN 'Walked / overbooking' THEN 'We are reviewing how many rooms we sell on our busiest nights, and every front desk now has a walk pack so that taxis and the receiving hotel are arranged before a guest is told.' WHEN 'Billing & charges' THEN 'The charge has been corrected and the front office team have been reminded to check folios before check-out.' WHEN 'Garland benefits not honoured' THEN 'The front office team have been briefed again on Garland benefits, and your profile now shows your tier on arrival.' WHEN 'Room maintenance' THEN 'The fault has been repaired and the room checked by our maintenance team.' WHEN 'Staff attitude' THEN 'The General Manager has spoken to the team about what happened.' ELSE 'Your feedback has been shared with the General Manager and the team.' END AS change_line, CASE c.compensation_type WHEN 'Garland points' THEN 'I have added ' || printf('%,d', c.points_awarded) || ' Garland points to your account. You will see them within 72 hours.' WHEN 'Partial refund' THEN 'I have refunded ' || printf('£%.2f', c.refund_gbp) || ' to the card you paid with. It should reach your account within 5 working days.' WHEN 'Refund of one night' THEN 'I have refunded one night of your stay, ' || printf('£%.2f', c.refund_gbp) || ', to the card you paid with. It should reach your account within 5 working days.' WHEN 'F&B credit' THEN 'I have added a food and drink credit of ' || printf('£%.2f', c.goodwill_value_gbp) || ' to your guest profile, to use on your next stay with us.' ELSE 'I hope this letter goes some way to putting things right.' END AS comp_line, CASE WHEN c.case_owner = 'Zoe Adeyemi' THEN 'P029' WHEN c.hotel_id = 'MGH01' THEN 'P017' WHEN c.hotel_id = 'MGH02' THEN 'P018' WHEN c.hotel_id = 'MGH06' THEN 'P019' WHEN c.hotel_id = 'MGH12' THEN 'P020' WHEN c.hotel_id = 'MGH18' THEN 'P021' WHEN c.hotel_id = 'MGH10' THEN 'P022' ELSE 'P029' END AS author_id, CASE WHEN c.case_owner = h.gm_name THEN 'General Manager, ' || c.hotel_name ELSE 'Guest Relations, Marrigold Hotels' END AS owner_role FROM guest_cases c JOIN hotels h USING (hotel_id) WHERE c.resolution_letter = 1 AND c.resolved_date BETWEEN '2026-09-01' AND '2026-11-30' ORDER BY c.resolved_date, c.case_id",
+  "filename": "Resolution letter {{row.case_id}} {{row.guest_name}}",
+  "author": "{{row.author_id}}",
+  "classification": "Confidential",
+  "category": "Resolution letter",
+  "doc_type_label": "Letter",
+  "tags": [
+   "resolution letter",
+   "guest case",
+   "{{row.category}}",
+   "{{row.hotel_name}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Resolution letter - {{row.case_id}}",
+   "created": "{{row.resolved_date}}",
+   "modified": "{{row.resolved_date}}",
+   "status": "Sent",
+   "doc_control": false,
+   "summary": "Resolution letter to {{row.guest_name}} for case {{row.case_id}} ({{row.category}}, {{row.hotel_name}}): {{row.compensation_type}}.",
+   "blocks": [
+    {
+     "p": "{{row.resolved_date|date}}"
+    },
+    {
+     "p": "{{row.guest_name}}\nBy email: {{row.guest_email}}"
+    },
+    {
+     "p": "Our reference: {{row.case_id}}  |  Booking: {{row.booking_ref}}  |  {{row.hotel_name}}, arriving {{row.arrival_date|date}} ({{row.nights}} night(s))"
+    },
+    {
+     "p": "Dear {{row.guest_name}},"
+    },
+    {
+     "p": "Thank you for contacting us about your stay at {{row.hotel_name}}. Our record of what you told us reads: \"{{row.summary}}\""
+    },
+    {
+     "p": "{{row.apology}} {{row.tier_line}}"
+    },
+    {
+     "p": "{{row.change_line}}"
+    },
+    {
+     "p": "{{row.comp_line}}"
+    },
+    {
+     "table": {
+      "sql": "SELECT 'You contacted us' AS Step, opened_date AS Date FROM guest_cases WHERE case_id = '{{row.case_id}}' UNION ALL SELECT 'We acknowledged your complaint', acknowledged_date FROM guest_cases WHERE case_id = '{{row.case_id}}' UNION ALL SELECT 'Case resolved', resolved_date FROM guest_cases WHERE case_id = '{{row.case_id}}'",
+      "caption": "Your case"
+     }
+    },
+    {
+     "p": "If there is anything else, please reply to this letter or email guestcare@marrigoldhotels.co.uk quoting {{row.case_id}}, and it will come straight to me. {{row.gm_name}}, our General Manager at {{row.hotel_name}}, has also read your comments."
+    },
+    {
+     "p": "We would be glad to welcome you back."
+    },
+    {
+     "p": "Yours sincerely,"
+    },
+    {
+     "p": "{{row.case_owner}}\n{{row.owner_role}}"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gst-page-garland-tiers",
+  "type": "page",
+  "site": "guest",
+  "news": false,
+  "title": "Garland tiers explained",
+  "author": "P030",
+  "created": "2026-03-02",
+  "summary": "A quick guide for colleagues: the five Garland tiers, what each one gets and how to handle the questions guests ask most.",
+  "blocks": [
+   {
+    "p": "Garland Rewards has five tiers. Status is based on nights stayed in a calendar year and lasts for the rest of that year and all of the next."
+   },
+   {
+    "table": {
+     "columns": [
+      "Tier",
+      "Qualifying nights",
+      "Bonus points",
+      "Headline benefits"
+     ],
+     "rows": [
+      [
+       "Member",
+       "On joining",
+       "0",
+       "Points on every stay (10 per £1), member rate, free Wi-Fi"
+      ],
+      [
+       "Silver",
+       "10 nights",
+       "10%",
+       "Member benefits plus late check-out to 13:00 (subject to availability), welcome drink"
+      ],
+      [
+       "Gold",
+       "25 nights",
+       "25%",
+       "Silver plus room upgrade (one category, at check-in), late check-out to 14:00, 48-hour room guarantee"
+      ],
+      [
+       "Platinum",
+       "50 nights",
+       "50%",
+       "Gold plus suite upgrades where available, guaranteed late check-out to 16:00, lounge access, 72-hour guarantee, a dedicated Garland line"
+      ],
+      [
+       "Saffron Circle",
+       "75 nights - by invitation",
+       "75%",
+       "Platinum plus a named Guest Relations contact, guaranteed room on any night with 24 hours' notice, annual Goldleaf weekend for two"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Questions guests ask"
+   },
+   {
+    "bullets": [
+     "'Is late check-out guaranteed?' Only for Platinum and Saffron Circle (16:00, request by 22:00 the night before). For Silver and Gold it depends on availability - offer it if you can.",
+     "'Can I get Saffron Circle?' It's by invitation. Members who reach 75 nights are normally invited.",
+     "'Do I earn points on Booking.com?' No - points are earned on bookings made with Marrigold directly or through a corporate rate.",
+     "'I have Gold with another chain.' A 90-day status match is possible up to Gold. Pass the request to garland@marrigoldhotels.co.uk.",
+     "'My points are missing.' Points arrive within 72 hours of check-out. After that, members can claim up to 6 months after the stay."
+    ]
+   },
+   {
+    "h2": "Why it matters"
+   },
+   {
+    "p": "Garland members made up {{sql:SELECT 1.0 * SUM(garland_share * rooms_sold) / SUM(rooms_sold) FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-10'|pct}} of all room nights so far this year. They book direct, stay longer and come back. Getting their benefits right is the easiest win we have."
+   },
+   {
+    "p": "Full terms: Garland Rewards - Programme Terms & Member Benefits."
+   }
+  ]
+ },
+ {
+  "id": "gst-news-guestpulse-winners",
+  "type": "page",
+  "site": "guest",
+  "news": true,
+  "title": "GuestPulse Q3 winners: our highest-rated hotels",
+  "author": "P011",
+  "created": "2026-10-19",
+  "summary": "Congratulations to the hotels with the highest guest satisfaction scores in July to September - and to the most improved.",
+  "blocks": [
+   {
+    "p": "Every quarter we celebrate the hotels our guests rate most highly in GuestPulse. Here are the top five for Q3 2026."
+   },
+   {
+    "table": {
+     "sql": "SELECT hotel_name AS Hotel, ROUND(AVG(guest_satisfaction), 1) AS 'Q3 score' FROM hotel_month WHERE month BETWEEN '2026-07' AND '2026-09' GROUP BY hotel_name ORDER BY 2 DESC LIMIT 5"
+    }
+   },
+   {
+    "p": "Our Goldleaf hotels lead again, and it's lovely to see Marrigold Suites in the top five. The group average for the quarter was {{sql:SELECT ROUND(AVG(guest_satisfaction), 1) FROM hotel_month WHERE month BETWEEN '2026-07' AND '2026-09'|num}}."
+   },
+   {
+    "h2": "What guests said"
+   },
+   {
+    "bullets": [
+     "'The team remembered our anniversary from last year.'",
+     "'Breakfast was the best I've had in a hotel.'",
+     "'Spotless room, and the quietest night's sleep I've had on a work trip.'"
+    ]
+   },
+   {
+    "quote": "Scores like these don't happen by accident. They come from hundreds of small things done well, every day. Thank you.",
+    "by": "Aisling Byrne, Director of Loyalty & Guest Experience"
+   },
+   {
+    "p": "The full GuestPulse Insight Q3 2026 deck is in the Guest Insight library."
+   }
+  ]
+ }
+]

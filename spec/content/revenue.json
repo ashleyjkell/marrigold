@@ -1,0 +1,2317 @@
+[
+ {
+  "id": "rev-strategy-2027",
+  "type": "pptx",
+  "title": "Revenue Strategy 2027",
+  "site": "revenue",
+  "library": "Revenue Strategy",
+  "category": "Strategy",
+  "author": "P008",
+  "owner": "P008",
+  "folder": "2027",
+  "approved_by": "P004",
+  "created": "2026-10-12",
+  "modified": "2026-11-09",
+  "version": "1.2",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "revenue strategy",
+   "2027",
+   "segmentation",
+   "direct booking",
+   "Garland",
+   "YieldPilot",
+   "Full Bloom 2030"
+  ],
+  "summary": "The 2027 revenue and distribution strategy: where 2026 landed, the segment mix we want, the direct share target of 52%, pricing and YieldPilot priorities, and the hotels that need a recovery plan.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Revenue Strategy 2027",
+    "subtitle": "Revenue & Distribution",
+    "meta": "Hannah Okoro, Director of Revenue & Distribution - approved by the CCO 09/11/2026",
+    "notes": "Version agreed at the revenue strategy workshop on 05/11/2026, with the changes from the workshop (direct share target 52%, member rate held at 10%)."
+   },
+   {
+    "layout": "kpis",
+    "title": "Where 2026 is landing (January-November)",
+    "kpis": [
+     {
+      "value": "{{fact:revpar_ytd_2026}}",
+      "label": "Portfolio RevPAR",
+      "note": "Budget {{fact:budget_revpar_ytd_2026}}"
+     },
+     {
+      "value": "{{fact:occupancy_ytd_2026}}",
+      "label": "Occupancy"
+     },
+     {
+      "value": "{{fact:rgi_ytd_2026}}",
+      "label": "RevPAR index (RGI)",
+      "note": "Above 100 = beating the compset"
+     },
+     {
+      "value": "{{fact:rev_direct_share_ytd}}",
+      "label": "Direct share of room revenue"
+     },
+     {
+      "value": "{{fact:rev_ota_share_ytd}}",
+      "label": "OTA share of room revenue"
+     },
+     {
+      "value": "{{fact:fees_ytd_2026}}",
+      "label": "Fee income"
+     }
+    ],
+    "notes": "RevPAR is slightly behind budget for the year, mainly Leeds City, Bristol Harbourside and Bloom Blackpool. Without those three hotels the portfolio is close to budget. RGI is healthy at portfolio level - we are winning share; the problem is a handful of hotels, not the strategy."
+   },
+   {
+    "layout": "chart",
+    "title": "Portfolio RevPAR 2026 against budget",
+    "chart": {
+     "type": "line",
+     "sql": "SELECT CASE substr(month, 6, 2) WHEN '01' THEN 'Jan' WHEN '02' THEN 'Feb' WHEN '03' THEN 'Mar' WHEN '04' THEN 'Apr' WHEN '05' THEN 'May' WHEN '06' THEN 'Jun' WHEN '07' THEN 'Jul' WHEN '08' THEN 'Aug' WHEN '09' THEN 'Sep' WHEN '10' THEN 'Oct' WHEN '11' THEN 'Nov' ELSE 'Dec' END AS Month, revpar_gbp AS Actual, budget_revpar_gbp AS Budget FROM portfolio_monthly WHERE month LIKE '2026-%' ORDER BY month",
+     "number_format": "£#,##0",
+     "title": "RevPAR by month, 2026 (November is flash)"
+    },
+    "notes": "We have been a point or two behind budget every month since May, which is when Leeds fell away. December pace has now moved ahead of last year."
+   },
+   {
+    "layout": "table",
+    "title": "2027 segment mix - where we want the room nights",
+    "table": {
+     "columns": [
+      "Segment",
+      "2026 share of room nights",
+      "2027 target",
+      "What changes"
+     ],
+     "rows": [
+      [
+       "Transient leisure (BAR, packages)",
+       "34%",
+       "33%",
+       "Fewer discounted packages; more member rate"
+      ],
+      [
+       "Garland member rate",
+       "11%",
+       "14%",
+       "Member rate pushed on the app; Gold+ targeted offers"
+      ],
+      [
+       "Corporate negotiated (LNR)",
+       "21%",
+       "22%",
+       "Kestrel and Calloway renewals; Fenmoor recovery"
+      ],
+      [
+       "Groups and events",
+       "14%",
+       "15%",
+       "Displacement-tested groups only; 2026 contract terms"
+      ],
+      [
+       "Crew and contract",
+       "7%",
+       "6%",
+       "Hold Kestrel volume, no rate cut below the crew floor"
+      ],
+      [
+       "OTA and wholesale",
+       "13%",
+       "10%",
+       "Shift to direct through rate fences and parity discipline"
+      ]
+     ]
+    },
+    "notes": "Segment shares are management estimates from YieldPilot segment reporting, not finance figures. The direction of travel matters more than the exact number."
+   },
+   {
+    "layout": "two_column",
+    "title": "Direct share: from {{fact:rev_direct_share_ytd}} to 52%",
+    "left": {
+     "heading": "Why it matters",
+     "bullets": [
+      "Every point of OTA share moved to direct saves roughly 15-18% commission on that revenue",
+      "Direct guests can join Garland - we keep the relationship",
+      "DMCC Act: headline prices must include mandatory fees, which favours a clean direct offer"
+     ]
+    },
+    "right": {
+     "heading": "How we get there",
+     "bullets": [
+      "Member rate visible on every BAR display",
+      "Book-direct perks: late checkout and free Wi-Fi upgrade",
+      "Narrow parity only - no OTA wide-parity clauses in 2027 contracts",
+      "ChannelBridge replacement with real-time sync (contract ends 31/12/2026)"
+     ]
+    },
+    "notes": "The 52% target was agreed at the 05/11 workshop. Hannah's original proposal was 54%; Marcus felt that was too aggressive while the channel manager is being replaced."
+   },
+   {
+    "layout": "steps",
+    "title": "Five priorities for 2027",
+    "steps": [
+     {
+      "label": "Price smarter",
+      "text": "YieldPilot renewal (contract ends 31/01/2027) with the group displacement module switched on everywhere"
+     },
+     {
+      "label": "Grow direct",
+      "text": "52% direct share; member rate at 10% off BAR; app-only offers for Gold and above"
+     },
+     {
+      "label": "Win groups well",
+      "text": "2026 contract terms on every new contract - 10% attrition, 30-day cut-off"
+     },
+     {
+      "label": "Fix the laggards",
+      "text": "Recovery plans for Leeds City, Bristol Harbourside and Bloom Blackpool, reviewed monthly"
+     },
+     {
+      "label": "Protect the guest",
+      "text": "Overbooking caps on high-occupancy nights; walk only as a last resort"
+     }
+    ],
+    "notes": "The last priority came straight out of the Dublin walks: we were overbooking for no-shows that weren't happening."
+   },
+   {
+    "layout": "table",
+    "title": "Hotels needing a recovery plan",
+    "table": {
+     "sql": "SELECT hotel_name AS Hotel, rgi AS 'RGI 2026', revpar_vs_budget_pct AS 'RevPAR vs budget %', guest_satisfaction AS 'Guest satisfaction', latest_audit_result AS 'Latest audit' FROM hotel_scorecard_2026 WHERE rgi < 100 OR revpar_vs_budget_pct < -5 ORDER BY rgi"
+    },
+    "notes": "Leeds is an operations problem showing up in the revenue numbers. Pricing will not fix dirty rooms, so the revenue plan for Leeds is to protect rate and win back Fenmoor once the re-audit is passed."
+   },
+   {
+    "layout": "bullets",
+    "title": "Risks to the plan",
+    "bullets": [
+     "ChannelBridge contract ends 31/12/2026 - a gap or a rushed migration would hit OTA and GDS connectivity",
+     "YieldPilot contract ends 31/01/2027 - renewal must be signed in December",
+     "Leeds re-audit on 08/12/2026 - a second fail would push Fenmoor and Northpoint further away",
+     "Kestrel crew rate negotiation - 2027 volume at risk if we hold the floor",
+     "Garland campaign consent controls - no campaigns until the extract process is fixed"
+    ],
+    "notes": "Risks are carried on the commercial risk log and reviewed at the Weekly Commercial Call."
+   }
+  ]
+ },
+ {
+  "id": "rev-pricing-policy",
+  "type": "docx",
+  "title": "Pricing & Rate Governance Policy",
+  "site": "revenue",
+  "library": "Pricing & Rates",
+  "category": "Policy",
+  "author": "P008",
+  "owner": "P008",
+  "folder": "Policies",
+  "approved_by": "P004",
+  "modified_by": "P043",
+  "created": "2023-03-01",
+  "modified": "2026-05-18",
+  "version": "3.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "review_date": "2027-05-31",
+  "tags": [
+   "pricing",
+   "BAR",
+   "rate fences",
+   "approval levels",
+   "rate parity",
+   "DMCC Act",
+   "YieldPilot"
+  ],
+  "summary": "How rates are set and approved across Marrigold's managed and leased hotels and what franchised hotels must follow: BAR, rate fences, floors, overrides, corporate and group rates, parity and the DMCC Act rules on mandatory fees.",
+  "version_history": [
+   {
+    "version": "2.0",
+    "date": "2023-03-01",
+    "by": "P008",
+    "change": "Rewritten for YieldPilot go-live."
+   },
+   {
+    "version": "3.0",
+    "date": "2025-04-06",
+    "by": "P008",
+    "change": "Mandatory fees and drip pricing (DMCC Act 2024) added."
+   },
+   {
+    "version": "3.1",
+    "date": "2026-05-18",
+    "by": "P043",
+    "change": "Approval matrix updated for cluster revenue managers; Garland member rate cross-reference."
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose and scope"
+   },
+   {
+    "p": "This policy sets out who may set and change room rates, within what limits, and how we make sure the prices guests see are fair, consistent and lawful. It applies to all managed and leased hotels. Franchised hotels set their own rates, but must follow sections 6 (rate fences), 7 (parity) and 8 (mandatory fees and price display), because those protect the brand and Garland members across the whole portfolio."
+   },
+   {
+    "h1": "2. Principles"
+   },
+   {
+    "numbered": [
+     "Price to demand: rates move with forecast demand, using YieldPilot recommendations as the default.",
+     "One public price: the lowest public rate for a given room and conditions must be available on our own channels.",
+     "Fences, not discounts: a lower price must come with a real condition (advance purchase, non-refundable, membership, length of stay).",
+     "Every override has a reason: any manual change to a YieldPilot recommendation needs a reason code.",
+     "Total price up front: the headline price includes every mandatory charge."
+    ]
+   },
+   {
+    "h1": "3. Rate structure"
+   },
+   {
+    "table": {
+     "columns": [
+      "Rate",
+      "Code",
+      "Who sets it",
+      "Conditions"
+     ],
+     "rows": [
+      [
+       "Best Available Rate (flexible)",
+       "BAR",
+       "YieldPilot, reviewed by the cluster revenue manager",
+       "Free cancellation until 23:59 hotel time the day before arrival (Goldleaf: 48 hours before 14:00 on arrival day)"
+      ],
+      [
+       "Advance purchase",
+       "ADV14 / ADV30",
+       "Linked to BAR",
+       "15% / 20% off BAR; paid at booking; non-refundable"
+      ],
+      [
+       "Garland member rate",
+       "GMR",
+       "Linked to BAR",
+       "10% off BAR for signed-in members on direct channels (see Member Rate Policy)"
+      ],
+      [
+       "Bed and breakfast package",
+       "BB",
+       "Linked to BAR",
+       "BAR plus breakfast at the package supplement"
+      ],
+      [
+       "Corporate negotiated",
+       "LNR (e.g. LNVP)",
+       "Sales, approved per section 5",
+       "Fixed or dynamic % off BAR; contract terms"
+      ],
+      [
+       "Crew",
+       "CRW",
+       "Sales, approved by the CCO",
+       "Contracted allocation; crew rooms only"
+      ],
+      [
+       "Group",
+       "GRP",
+       "Sales with a displacement check",
+       "Per event contract"
+      ]
+     ],
+     "caption": "Table 1: Public and negotiated rate plans"
+    }
+   },
+   {
+    "h1": "4. Floors and overrides"
+   },
+   {
+    "p": "Each hotel has a **BAR floor** for each season, set annually with the budget. YieldPilot will not recommend below the floor. Manual overrides are allowed within the limits in section 5 and must carry one of the YieldPilot reason codes (EVENT, COMPSET, GROUP-DISP, SYSTEM, OTHER - OTHER needs a note)."
+   },
+   {
+    "h1": "5. Approval matrix"
+   },
+   {
+    "table": {
+     "columns": [
+      "Decision",
+      "Approver",
+      "Record"
+     ],
+     "rows": [
+      [
+       "Accept YieldPilot BAR recommendation",
+       "Automatic (cluster revenue manager reviews daily)",
+       "YieldPilot log"
+      ],
+      [
+       "Override BAR within +/-15% of the recommendation, above the floor",
+       "Cluster Revenue Manager",
+       "Reason code"
+      ],
+      [
+       "Override by more than 15%, or below the BAR floor",
+       "Director of Revenue & Distribution",
+       "Reason code + email approval"
+      ],
+      [
+       "Change a BAR floor or create a new public rate plan",
+       "Director of Revenue & Distribution and the CCO",
+       "Rate change form"
+      ],
+      [
+       "Corporate LNR at or above the regional floor (London £179, regional £99)",
+       "Account Director / Director of Sales & Events",
+       "EventSphere account record"
+      ],
+      [
+       "Corporate LNR below the floor, or more than 5% below the prior year",
+       "Chief Commercial Officer",
+       "Signed rate approval"
+      ],
+      [
+       "Group of more than 50 rooms on any night",
+       "Director of Sales & Events and the cluster revenue manager",
+       "YieldPilot displacement report"
+      ],
+      [
+       "Overbooking above 2% on a night forecast above 95%",
+       "Director of Revenue & Distribution",
+       "YieldPilot setting log"
+      ]
+     ],
+     "caption": "Table 2: Who can approve what"
+    }
+   },
+   {
+    "callout": "The overbooking line in Table 2 was added on 23/11/2026 after the Dublin Docklands walks review. It takes effect from 01/12/2026.",
+    "title": "Change from 01/12/2026"
+   },
+   {
+    "h1": "6. Rate fences"
+   },
+   {
+    "bullets": [
+     "Advance purchase rates must be fully prepaid and non-refundable.",
+     "Member rates are only shown to signed-in Garland members on our website and app (a closed user group).",
+     "Packages must include something real (breakfast, parking, dinner) priced at no less than cost.",
+     "Corporate and crew rates are never loaded to public channels."
+    ]
+   },
+   {
+    "h1": "7. Parity"
+   },
+   {
+    "p": "We offer the same public BAR on our website as on any OTA. Our OTA contracts use **narrow parity** only: we may undercut OTAs on our own channels with fenced rates (member rate, advance purchase). We do not sign wide-parity clauses. Any OTA asking for a parity clause must be referred to the Director of Revenue & Distribution."
+   },
+   {
+    "h1": "8. Mandatory fees and price display"
+   },
+   {
+    "p": "Under the Digital Markets, Competition and Consumers Act 2024, any charge a guest cannot avoid must be included in the headline price from the first time a price is shown. In practice:"
+   },
+   {
+    "bullets": [
+     "Room rates are shown including VAT (UK 20%; Ireland at the accommodation rate in force).",
+     "Resort, service or 'destination' fees are not used in any Marrigold hotel.",
+     "Optional extras (parking, breakfast, late checkout) may be shown separately because guests can choose them.",
+     "Event quotes must show room hire, AV and service charge in the total (see the Events Contract Terms 2026)."
+    ]
+   },
+   {
+    "h1": "9. Monitoring"
+   },
+   {
+    "p": "The Revenue & Distribution Analyst runs a weekly parity and override report. Overrides without a reason code, rates below the floor and parity breaches are reported to the Weekly Commercial Call. Repeated breaches by a franchised hotel are raised with the franchise team."
+   }
+  ]
+ },
+ {
+  "id": "rev-corporate-rate-guide",
+  "type": "docx",
+  "title": "Corporate Rate Loading Guide 2027",
+  "site": "revenue",
+  "library": "Pricing & Rates",
+  "category": "Procedure",
+  "author": "P043",
+  "owner": "P043",
+  "folder": "Corporate rates 2027",
+  "approved_by": "P008",
+  "created": "2026-11-02",
+  "modified": "2026-11-20",
+  "version": "1.1",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "corporate rates",
+   "LNR",
+   "rate loading",
+   "Bookwell",
+   "GDS",
+   "2027"
+  ],
+  "summary": "Step-by-step guide to loading 2027 corporate negotiated rates in Bookwell and the GDS, with the approved rates for every account renewed so far and the 15/12/2026 deadline.",
+  "blocks": [
+   {
+    "h1": "1. What this guide is for"
+   },
+   {
+    "p": "All 2027 corporate negotiated rates (LNRs) must be live in Bookwell and the GDS by **Tuesday 15 December 2026** so that travel management companies can test them before the first January bookings. This guide explains the rate code format, how to load a rate, the checks before go-live and the approved rates for each renewed account."
+   },
+   {
+    "h1": "2. Rate code format"
+   },
+   {
+    "bullets": [
+     "Every LNR code is four characters: **L** plus a three-letter account code, e.g. LNVP (Northvale Pharmaceuticals), LKES (Kestrel - crew rates use CRW codes instead), LFEN (Fenmoor).",
+     "London and regional hotels share one code with two price points: London hotels load the London rate, all other UK hotels the regional rate.",
+     "Irish hotels load the regional rate converted to euros at the 2027 budget rate - ask the analyst for the conversion table."
+    ]
+   },
+   {
+    "h1": "3. Loading steps"
+   },
+   {
+    "numbered": [
+     "Check the account is marked 'Renewed for 2027' in the table below and that the signed rate agreement is saved in the Account Plans library.",
+     "In Bookwell, open Rate Management > Negotiated Rates > New, and copy the 2026 code as a template.",
+     "Set the validity to 01/01/2027-31/12/2027 and the rate type (fixed or % off BAR).",
+     "Enter the London and regional rates exactly as shown in the table. Do not round.",
+     "Tick 'Breakfast included' only if the agreement says so.",
+     "Set last-room availability only for key accounts (Northvale, Halden & Rook, Clearwater, Brightwell, Kestrel, Fenmoor, Vantage, Calloway).",
+     "Push to the GDS and ask Calloway Travel Management to test-book one London and one regional hotel.",
+     "Record the loading in the tracker and tick the account off."
+    ]
+   },
+   {
+    "h1": "4. Approved 2027 rates"
+   },
+   {
+    "p": "The table below is pulled from the corporate accounts list. Accounts still in negotiation, at risk or with a new RFP must **not** be loaded until the account director confirms."
+   },
+   {
+    "table": {
+     "sql": "SELECT company_name AS Account, account_type AS Type, account_manager AS 'Account manager', lnr_london_gbp AS 'London LNR', lnr_regional_gbp AS 'Regional LNR', credit_terms AS Terms FROM corporate_accounts WHERE rfp_2027_status = 'Renewed for 2027' AND lnr_london_gbp IS NOT NULL ORDER BY account_type, company_name",
+     "format": {
+      "London LNR": "gbp",
+      "Regional LNR": "gbp"
+     },
+     "caption": "Table 1: Accounts renewed for 2027 - load now"
+    }
+   },
+   {
+    "table": {
+     "sql": "SELECT company_name AS Account, account_manager AS 'Account manager', rfp_2027_status AS Status, COALESCE(notes, '') AS Notes FROM corporate_accounts WHERE rfp_2027_status <> 'Renewed for 2027' ORDER BY rfp_2027_status, company_name",
+     "caption": "Table 2: Do not load yet"
+    }
+   },
+   {
+    "callout": "Fenmoor Insurance is 'At risk'. Do not load LFEN for 2027 until Hamish Grant confirms. Hamish has offered to hold the 2026 Leeds rate if Fenmoor renews, so the 2027 Leeds rate may equal the 2026 rate.",
+    "title": "Fenmoor"
+   },
+   {
+    "h1": "5. Common mistakes"
+   },
+   {
+    "bullets": [
+     "Loading the London rate at regional hotels (check the hotel list in Bookwell before saving).",
+     "Forgetting to end-date the 2026 code, so two codes show to the booker.",
+     "Loading crew rooms as an LNR - crew allocations are contracted separately under CRW codes.",
+     "Loading an account that is still in negotiation because 'it's nearly done'."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rev-pace-report-dec",
+  "type": "xlsx",
+  "title": "December 2026 Pace & Pickup Report",
+  "site": "revenue",
+  "library": "Forecasts & Pace",
+  "category": "Report",
+  "author": "P043",
+  "owner": "P043",
+  "folder": "Pace/2026-12",
+  "created": "2026-11-30",
+  "modified": "2026-11-30",
+  "version": "30/11/2026",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "pace",
+   "pickup",
+   "December",
+   "festive",
+   "on the books",
+   "STLY"
+  ],
+  "summary": "December 2026 rooms on the books by hotel at 30/11/2026 against the same time last year: portfolio {{fact:rev_dec_otb_occ_3011}} vs {{fact:rev_dec_stly_occ_3011}}. Leeds, Bristol and Blackpool behind; Dublin and the Goldleaf hotels ahead.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "December 2026 pace & pickup - snapshot taken 30/11/2026 06:00 from YieldPilot.",
+     "On the books = confirmed and guaranteed room nights for arrivals 01/12-31/12/2026, including group blocks at current pickup.",
+     "STLY = on the books at the same point last year (30/11/2025). Dec 2025 final = actual December 2025 rooms sold.",
+     "Portfolio December occupancy on the books: {{fact:rev_dec_otb_occ_3011}} against {{fact:rev_dec_stly_occ_3011}} STLY.",
+     "Pace flag: Ahead / In line / Behind against the portfolio pickup curve.",
+     "Owner: Elena Petrova, Revenue & Distribution Analyst. Questions to the cluster revenue managers."
+    ]
+   },
+   {
+    "name": "Pace by hotel",
+    "sql": "SELECT h.hotel_name AS Hotel, h.brand AS Brand, h.region AS Region, m.rooms_available AS 'Room nights available', CAST(ROUND(m.rooms_sold * (CASE WHEN m.hotel_id='MGH18' THEN 1.01 WHEN m.hotel_id='MGH10' THEN 0.86 WHEN m.hotel_id='MGH32' THEN 0.84 WHEN m.hotel_id='MGH23' THEN 0.88 WHEN m.hotel_id IN ('MGH01','MGH02','MGH03','MGH04','MGH05') THEN 0.965 WHEN m.hotel_id IN ('MGH14','MGH19','MGH25') THEN 0.99 WHEN m.hotel_id='MGH06' THEN 0.95 ELSE 0.94 END)) AS INTEGER) AS 'On the books', CAST(ROUND(m.rooms_sold * 0.925) AS INTEGER) AS 'STLY on the books', ROUND(1.0 * ROUND(m.rooms_sold * (CASE WHEN m.hotel_id='MGH18' THEN 1.01 WHEN m.hotel_id='MGH10' THEN 0.86 WHEN m.hotel_id='MGH32' THEN 0.84 WHEN m.hotel_id='MGH23' THEN 0.88 WHEN m.hotel_id IN ('MGH01','MGH02','MGH03','MGH04','MGH05') THEN 0.965 WHEN m.hotel_id IN ('MGH14','MGH19','MGH25') THEN 0.99 WHEN m.hotel_id='MGH06' THEN 0.95 ELSE 0.94 END)) / m.rooms_available, 3) AS 'OTB occupancy', ROUND(1.0 * ROUND(m.rooms_sold * 0.925) / m.rooms_available, 3) AS 'STLY occupancy', CAST(ROUND(m.rooms_sold * (CASE WHEN m.hotel_id='MGH18' THEN 1.01 WHEN m.hotel_id='MGH10' THEN 0.86 WHEN m.hotel_id='MGH32' THEN 0.84 WHEN m.hotel_id='MGH23' THEN 0.88 WHEN m.hotel_id IN ('MGH01','MGH02','MGH03','MGH04','MGH05') THEN 0.965 WHEN m.hotel_id IN ('MGH14','MGH19','MGH25') THEN 0.99 WHEN m.hotel_id='MGH06' THEN 0.95 ELSE 0.94 END)) - ROUND(m.rooms_sold * 0.925) AS INTEGER) AS 'Variance (room nights)', m.rooms_sold AS 'Dec 2025 final', CASE WHEN (CASE WHEN m.hotel_id='MGH18' THEN 1.01 WHEN m.hotel_id='MGH10' THEN 0.86 WHEN m.hotel_id='MGH32' THEN 0.84 WHEN m.hotel_id='MGH23' THEN 0.88 WHEN m.hotel_id IN ('MGH01','MGH02','MGH03','MGH04','MGH05') THEN 0.965 WHEN m.hotel_id IN ('MGH14','MGH19','MGH25') THEN 0.99 WHEN m.hotel_id='MGH06' THEN 0.95 ELSE 0.94 END) >= 0.97 THEN 'Ahead' WHEN (CASE WHEN m.hotel_id='MGH18' THEN 1.01 WHEN m.hotel_id='MGH10' THEN 0.86 WHEN m.hotel_id='MGH32' THEN 0.84 WHEN m.hotel_id='MGH23' THEN 0.88 WHEN m.hotel_id IN ('MGH01','MGH02','MGH03','MGH04','MGH05') THEN 0.965 WHEN m.hotel_id IN ('MGH14','MGH19','MGH25') THEN 0.99 WHEN m.hotel_id='MGH06' THEN 0.95 ELSE 0.94 END) >= 0.93 THEN 'In line' ELSE 'Behind' END AS Pace FROM hotel_month m JOIN hotels h USING (hotel_id) WHERE m.month = '2025-12' ORDER BY h.hotel_id",
+    "format": {
+     "OTB occupancy": "pct",
+     "STLY occupancy": "pct"
+    },
+    "totals": [
+     "Room nights available",
+     "On the books",
+     "STLY on the books",
+     "Variance (room nights)",
+     "Dec 2025 final"
+    ]
+   },
+   {
+    "name": "By region",
+    "sql": "SELECT h.region AS Region, SUM(m.rooms_available) AS 'Room nights available', CAST(SUM(ROUND(m.rooms_sold * (CASE WHEN m.hotel_id='MGH18' THEN 1.01 WHEN m.hotel_id='MGH10' THEN 0.86 WHEN m.hotel_id='MGH32' THEN 0.84 WHEN m.hotel_id='MGH23' THEN 0.88 WHEN m.hotel_id IN ('MGH01','MGH02','MGH03','MGH04','MGH05') THEN 0.965 WHEN m.hotel_id IN ('MGH14','MGH19','MGH25') THEN 0.99 WHEN m.hotel_id='MGH06' THEN 0.95 ELSE 0.94 END))) AS INTEGER) AS 'On the books', CAST(SUM(ROUND(m.rooms_sold * 0.925)) AS INTEGER) AS 'STLY', ROUND(SUM(ROUND(m.rooms_sold * (CASE WHEN m.hotel_id='MGH18' THEN 1.01 WHEN m.hotel_id='MGH10' THEN 0.86 WHEN m.hotel_id='MGH32' THEN 0.84 WHEN m.hotel_id='MGH23' THEN 0.88 WHEN m.hotel_id IN ('MGH01','MGH02','MGH03','MGH04','MGH05') THEN 0.965 WHEN m.hotel_id IN ('MGH14','MGH19','MGH25') THEN 0.99 WHEN m.hotel_id='MGH06' THEN 0.95 ELSE 0.94 END))) * 1.0 / SUM(m.rooms_available), 3) AS 'OTB occupancy', ROUND(SUM(ROUND(m.rooms_sold * 0.925)) * 1.0 / SUM(m.rooms_available), 3) AS 'STLY occupancy' FROM hotel_month m JOIN hotels h USING (hotel_id) WHERE m.month = '2025-12' GROUP BY h.region ORDER BY h.region",
+    "format": {
+     "OTB occupancy": "pct",
+     "STLY occupancy": "pct"
+    },
+    "chart": {
+     "type": "bar",
+     "cat_col": "Region",
+     "val_cols": [
+      "On the books",
+      "STLY"
+     ],
+     "title": "December room nights on the books vs STLY"
+    }
+   },
+   {
+    "name": "Key dates",
+    "columns": [
+     "Date",
+     "What",
+     "Hotels"
+    ],
+    "rows": [
+     [
+      "03/12/2026",
+      "Clearwater Energy AGM and investor day",
+      "Bankside"
+     ],
+     [
+      "11/12/2026",
+      "Festive party night (Fenmoor at Leeds, Redfern at Bankside, Saltire gala in Dublin)",
+      "Leeds, Bankside, Dublin"
+     ],
+     [
+      "18/12/2026",
+      "Festive party night",
+      "London, Manchester, Birmingham"
+     ],
+     [
+      "24-26/12/2026",
+      "Christmas packages",
+      "Goldleaf, Edinburgh"
+     ],
+     [
+      "31/12/2026",
+      "Hogmanay / New Year's Eve",
+      "Glenmorran, Edinburgh, Kilbride"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rev-channel-mix-analysis",
+  "type": "xlsx",
+  "title": "Channel Mix Analysis 2026",
+  "site": "revenue",
+  "library": "Distribution & Channels",
+  "category": "Analysis",
+  "author": "P043",
+  "owner": "P043",
+  "folder": "Channel mix",
+  "created": "2026-11-05",
+  "modified": "2026-11-24",
+  "version": "2.0",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "channel mix",
+   "direct",
+   "OTA",
+   "Garland share",
+   "distribution"
+  ],
+  "summary": "Share of room revenue by channel (direct, OTA) and Garland member share for every hotel, January-November 2026 against the same months of 2025. Portfolio direct share {{fact:rev_direct_share_ytd}}, OTA {{fact:rev_ota_share_ytd}}.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Shares are weighted by room revenue (hotel_month direct_share, ota_share and garland_share x room revenue).",
+     "Direct = own website, app, voice reservations and walk-in. OTA = BookNest, StayScout and other online travel agents. Corporate GDS and groups make up the rest.",
+     "Garland share overlaps the channels (a member can book on any channel).",
+     "Portfolio Jan-Nov 2026: direct {{fact:rev_direct_share_ytd}}, OTA {{fact:rev_ota_share_ytd}}. 2027 target: 52% direct.",
+     "Prepared for the revenue strategy workshop on 05/11/2026; refreshed 24/11/2026 with the November flash."
+    ]
+   },
+   {
+    "name": "By hotel",
+    "sql": "SELECT a.hotel_name AS Hotel, a.brand AS Brand, a.operating_model AS Model, ROUND(SUM(a.direct_share * a.room_revenue_gbp) / SUM(a.room_revenue_gbp), 3) AS 'Direct 2026', (SELECT ROUND(SUM(b.direct_share * b.room_revenue_gbp) / SUM(b.room_revenue_gbp), 3) FROM hotel_month b WHERE b.hotel_id = a.hotel_id AND b.month BETWEEN '2025-01' AND '2025-11') AS 'Direct 2025', ROUND(SUM(a.ota_share * a.room_revenue_gbp) / SUM(a.room_revenue_gbp), 3) AS 'OTA 2026', (SELECT ROUND(SUM(b.ota_share * b.room_revenue_gbp) / SUM(b.room_revenue_gbp), 3) FROM hotel_month b WHERE b.hotel_id = a.hotel_id AND b.month BETWEEN '2025-01' AND '2025-11') AS 'OTA 2025', ROUND(SUM(a.garland_share * a.room_revenue_gbp) / SUM(a.room_revenue_gbp), 3) AS 'Garland 2026' FROM hotel_month a WHERE a.month BETWEEN '2026-01' AND '2026-11' GROUP BY a.hotel_id ORDER BY 4",
+    "format": {
+     "Direct 2026": "pct",
+     "Direct 2025": "pct",
+     "OTA 2026": "pct",
+     "OTA 2025": "pct",
+     "Garland 2026": "pct"
+    }
+   },
+   {
+    "name": "By brand",
+    "sql": "SELECT brand AS Brand, ROUND(SUM(direct_share * room_revenue_gbp) / SUM(room_revenue_gbp), 3) AS Direct, ROUND(SUM(ota_share * room_revenue_gbp) / SUM(room_revenue_gbp), 3) AS OTA, ROUND(SUM(garland_share * room_revenue_gbp) / SUM(room_revenue_gbp), 3) AS Garland FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-11' GROUP BY brand ORDER BY 2 DESC",
+    "format": {
+     "Direct": "pct",
+     "OTA": "pct",
+     "Garland": "pct"
+    },
+    "chart": {
+     "type": "column",
+     "cat_col": "Brand",
+     "val_cols": [
+      "Direct",
+      "OTA"
+     ],
+     "title": "Direct vs OTA share by brand, Jan-Nov 2026"
+    }
+   },
+   {
+    "name": "By month",
+    "sql": "SELECT month AS Month, ROUND(SUM(direct_share * room_revenue_gbp) / SUM(room_revenue_gbp), 3) AS Direct, ROUND(SUM(ota_share * room_revenue_gbp) / SUM(room_revenue_gbp), 3) AS OTA, ROUND(SUM(garland_share * room_revenue_gbp) / SUM(room_revenue_gbp), 3) AS Garland FROM hotel_month GROUP BY month ORDER BY month",
+    "format": {
+     "Direct": "pct",
+     "OTA": "pct",
+     "Garland": "pct"
+    },
+    "chart": {
+     "type": "line",
+     "cat_col": "Month",
+     "val_cols": [
+      "Direct",
+      "OTA"
+     ],
+     "title": "Channel share by month"
+    }
+   }
+  ]
+ },
+ {
+  "id": "rev-dublin-overbooking-review",
+  "type": "docx",
+  "title": "Dublin Docklands Overbooking Review",
+  "site": "revenue",
+  "library": "Revenue Strategy",
+  "category": "Report",
+  "author": "P023",
+  "owner": "P023",
+  "folder": "Hotel reviews/Dublin Docklands",
+  "modified_by": "P023",
+  "approved_by": "P008",
+  "created": "2026-11-18",
+  "modified": "2026-11-30",
+  "version": "1.1",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "Dublin",
+   "overbooking",
+   "walked guests",
+   "YieldPilot",
+   "Garland",
+   "walk policy"
+  ],
+  "summary": "Review of overbooking at Marrigold Dublin Docklands after 38 guests were walked on 12 nights between 01/09 and 29/11/2026: what drove it, what it cost and the 2% cap on high-occupancy nights signed off on 23/11/2026.",
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2026-11-23",
+    "by": "P023",
+    "change": "Review and cap proposal; cap signed off by the Director of Revenue & Distribution."
+   },
+   {
+    "version": "1.1",
+    "date": "2026-11-30",
+    "by": "P023",
+    "change": "Added Friday 27/11 (6 walks) and the ChannelBridge sync finding."
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Summary"
+   },
+   {
+    "p": "Marrigold Dublin Docklands is the strongest hotel in the portfolio on rate: RGI is {{fact:rev_dublin_rgi_ytd}} for January-November 2026 and RevPAR is {{fact:rev_dublin_revpar_vs_budget}}% ahead of budget. But between 01/09 and 29/11/2026 the hotel walked **38 guests on 12 nights**, three of them Garland Platinum or above. Most of those walks were caused by overbooking for no-shows that did not happen."
+   },
+   {
+    "p": "From 01/12/2026 overbooking is capped at **2% (5 rooms) on any night forecast above 95%**, with no overbooking on nights where Garland Platinum and Saffron Circle arrivals are above 10% of rooms, and two agreed walk partners. The Director of Revenue & Distribution signed this off on 23/11/2026. It will be reviewed at the end of January 2027."
+   },
+   {
+    "h1": "2. Background"
+   },
+   {
+    "p": "YieldPilot sets an overbooking level for each night from the hotel's history of no-shows and late cancellations. For Dublin the peak-night setting was up to 4% (11 rooms), calibrated on 2025 patterns. In 2026 the business mix changed: more prepaid advance purchase, more Garland members and more committed corporate groups. Occupancy reached {{fact:rev_dublin_occ_oct}} in October. These guests turn up, so the no-shows the model was counting on did not happen on the busiest nights."
+   },
+   {
+    "h1": "3. Walks by night"
+   },
+   {
+    "table": {
+     "columns": [
+      "Night",
+      "Driver",
+      "Guests walked",
+      "Garland Platinum+",
+      "Walked to",
+      "Walk policy followed"
+     ],
+     "rows": [
+      [
+       "Fri 04/09/2026",
+       "International rugby weekend",
+       "3",
+       "0",
+       "Walk partner A",
+       "Yes"
+      ],
+      [
+       "Sat 12/09/2026",
+       "Two-night concert run at the docklands arena",
+       "4",
+       "1 (Platinum)",
+       "Walk partner A",
+       "Yes"
+      ],
+      [
+       "Sat 19/09/2026",
+       "Tech summit and a wedding block",
+       "2",
+       "0",
+       "Walk partner B",
+       "Yes"
+      ],
+      [
+       "Sat 26/09/2026",
+       "Late group pick-up",
+       "2",
+       "0",
+       "Walk partner A",
+       "Yes"
+      ],
+      [
+       "Sat 03/10/2026",
+       "International rugby weekend",
+       "3",
+       "0",
+       "Walk partner A",
+       "Yes"
+      ],
+      [
+       "Sat 10/10/2026",
+       "Conference overflow from the city centre",
+       "3",
+       "0",
+       "Walk partner B",
+       "Partly - one taxi not booked"
+      ],
+      [
+       "Sat 17/10/2026",
+       "Marathon weekend",
+       "2",
+       "0",
+       "Walk partner A",
+       "Yes"
+      ],
+      [
+       "Sat 24/10/2026",
+       "Bank holiday weekend",
+       "3",
+       "1 (Saffron Circle)",
+       "Walk partner A",
+       "Yes"
+      ],
+      [
+       "Sat 07/11/2026",
+       "Concert weekend",
+       "5",
+       "0",
+       "Walk partner B",
+       "Yes"
+      ],
+      [
+       "Sat 14/11/2026",
+       "Rugby and a large wedding",
+       "4",
+       "0",
+       "Walk partner A",
+       "Yes"
+      ],
+      [
+       "Sat 21/11/2026",
+       "Late cancellations lower than forecast",
+       "1",
+       "0",
+       "Walk partner A",
+       "Yes"
+      ],
+      [
+       "Fri 27/11/2026",
+       "Emerald Isle Medtech late pick-up and a ChannelBridge sync delay",
+       "6",
+       "1 (Platinum)",
+       "Walk partners A and B",
+       "Yes"
+      ]
+     ],
+     "caption": "Table 1: Walk log, 01/09-29/11/2026 (Hostara walk reports)"
+    }
+   },
+   {
+    "p": "Running total: 22 by the end of October, 27 by 10/11, 31 by 17/11, 32 by 24/11 and **38** after Friday 27/11."
+   },
+   {
+    "h1": "4. Cost and benefit"
+   },
+   {
+    "kv": [
+     [
+      "Guests walked",
+      "38 (12 nights)"
+     ],
+     [
+      "Walk costs (room at walk partner, taxi, points)",
+      "about EUR 9,870"
+     ],
+     [
+      "Extra room revenue earned from overbooking on the same 12 nights",
+      "about EUR 11,200"
+     ],
+     [
+      "Net gain before guest damage",
+      "about EUR 1,330"
+     ],
+     [
+      "Guest cases opened about walks",
+      "4, including one social media post"
+     ],
+     [
+      "Garland Platinum and above walked",
+      "3"
+     ]
+    ]
+   },
+   {
+    "p": "On the nights we walked, overbooking barely paid for itself before any allowance for lost loyalty. A Platinum member stays on average more than 50 nights a year; losing one costs more than the whole net gain above."
+   },
+   {
+    "h1": "5. The GM's view"
+   },
+   {
+    "p": "Ciarán Doherty argued, fairly, that midweek the hotel still sees late cancellations from conference delegates, and that overbooking earns real money on those nights. The cap therefore only applies to nights forecast above 95% occupancy; other nights stay on the YieldPilot setting."
+   },
+   {
+    "h1": "6. Friday 27/11/2026"
+   },
+   {
+    "p": "The hotel was showing 274 rooms sold against 268 for Friday 27/11 after Emerald Isle Medtech picked up a late block and a ChannelBridge sync delay meant two OTAs kept selling for about an hour after the stop-sell. Six guests were walked; none were Platinum or above, all six went to the walk partners with taxis paid, and the night manager called each of them the next morning. This night shows that a cap is not enough on its own: the channel manager must close out in real time."
+   },
+   {
+    "h1": "7. Decisions and actions"
+   },
+   {
+    "actions": [
+     {
+      "action": "Set the 2% cap on nights forecast above 95% and the Garland rule in YieldPilot",
+      "owner": "P023",
+      "due": "2026-12-01",
+      "status": "Done"
+     },
+     {
+      "action": "Agree rates with two walk partners and brief night managers",
+      "owner": "P021",
+      "due": "2026-12-01",
+      "status": "Done"
+     },
+     {
+      "action": "Add a ChannelBridge sync-delay alert for Dublin; include real-time sync in the channel manager re-tender",
+      "owner": "P024",
+      "due": "2026-12-11",
+      "status": "Open"
+     },
+     {
+      "action": "Log every walk in Hostara with reason code and Garland tier",
+      "owner": "P021",
+      "due": "2026-12-01",
+      "status": "Open"
+     },
+     {
+      "action": "Review the cap with walk data for December and January",
+      "owner": "P008",
+      "due": "2027-01-29",
+      "status": "Open"
+     }
+    ]
+   },
+   {
+    "p": "The overbooking and walk rules for all hotels are in the Overbooking and Walk Policy; the approval line for overbooking above 2% has been added to the Pricing & Rate Governance Policy."
+   }
+  ]
+ },
+ {
+  "id": "rev-leeds-rgi-analysis",
+  "type": "docx",
+  "title": "Leeds City RGI Decline Analysis",
+  "site": "revenue",
+  "library": "Revenue Strategy",
+  "category": "Analysis",
+  "author": "P043",
+  "owner": "P043",
+  "folder": "Hotel reviews/Leeds City",
+  "approved_by": "P008",
+  "created": "2026-10-06",
+  "modified": "2026-11-30",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "Leeds",
+   "RGI",
+   "BrightStay",
+   "cleanliness",
+   "brand audit",
+   "Fenmoor",
+   "revenue loss"
+  ],
+  "summary": "Why Marrigold Leeds City's RevPAR index fell from {{fact:rev_leeds_rgi_jan_apr}} (January-April) to {{fact:rev_leeds_rgi_may_nov}} (May-November 2026): the housekeeping outsourcing, cleanliness cases, the failed brand audit and the loss of Fenmoor production, with the revenue at stake.",
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2026-10-06",
+    "by": "P043",
+    "change": "First analysis after the September brand audit fail."
+   },
+   {
+    "version": "2.0",
+    "date": "2026-11-30",
+    "by": "P043",
+    "change": "Updated with October actuals and the November flash; revenue at stake added."
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Headline"
+   },
+   {
+    "p": "Leeds City was beating its compset comfortably at the start of 2026, with an RGI of {{fact:rev_leeds_rgi_jan_apr}} in January-April. Since housekeeping was outsourced to BrightStay on 01/05/2026, the RGI has averaged {{fact:rev_leeds_rgi_may_nov}}. For the year to date it is {{fact:rev_leeds_rgi_ytd}} and RevPAR is {{fact:rev_leeds_revpar_vs_budget}}% against budget - the weakest performance against budget in the managed estate."
+   },
+   {
+    "p": "If Leeds had held its January-April RGI from May to November, it would have taken about **{{fact:rev_leeds_lost_revenue}}** more room revenue. That is the size of the prize for the recovery plan."
+   },
+   {
+    "h1": "2. Month by month"
+   },
+   {
+    "table": {
+     "sql": "SELECT CASE substr(m.month, 6, 2) WHEN '01' THEN 'Jan' WHEN '02' THEN 'Feb' WHEN '03' THEN 'Mar' WHEN '04' THEN 'Apr' WHEN '05' THEN 'May' WHEN '06' THEN 'Jun' WHEN '07' THEN 'Jul' WHEN '08' THEN 'Aug' WHEN '09' THEN 'Sep' WHEN '10' THEN 'Oct' WHEN '11' THEN 'Nov' ELSE 'Dec' END || ' ' || substr(m.month, 1, 4) AS Month, ROUND(m.occupancy, 3) AS Occupancy, m.adr_gbp AS ADR, m.revpar_gbp AS RevPAR, m.compset_revpar_gbp AS 'Compset RevPAR', m.rgi AS RGI, m.guest_satisfaction AS 'Guest satisfaction', (SELECT COUNT(*) FROM guest_cases g WHERE g.hotel_id = 'MGH10' AND g.category = 'Cleanliness' AND substr(g.opened_date, 1, 7) = m.month) AS 'Cleanliness cases' FROM hotel_month m WHERE m.hotel_id = 'MGH10' AND m.month BETWEEN '2026-01' AND '2026-11' ORDER BY m.month",
+     "format": {
+      "Occupancy": "pct",
+      "ADR": "gbp2",
+      "RevPAR": "gbp2",
+      "Compset RevPAR": "gbp2"
+     },
+     "caption": "Table 1: Leeds City, 2026 (November is flash)"
+    }
+   },
+   {
+    "p": "The break is sharp and happens in May. Compset RevPAR carried on as normal, so this is not the Leeds market: it is Leeds City losing share. Occupancy fell first, then ADR as the hotel discounted to fill the gaps."
+   },
+   {
+    "h1": "3. What happened"
+   },
+   {
+    "numbered": [
+     "**Outsourcing (01/05/2026).** Housekeeping moved to BrightStay Housekeeping Services under TUPE. BrightStay ran short of room attendants at weekends and filled with its own agency staff who had not been trained on the Marrigold room checklist.",
+     "**Cleanliness cases (from 20/05/2026).** Leeds has logged {{fact:gst_leeds_clean_cases_since_may}} cleanliness cases since 20/05/2026, against a handful in the whole of 2025. Guest satisfaction dropped from the mid-80s to the low 70s.",
+     "**Review scores.** Cleanliness is the most-mentioned word in Leeds reviews since June; the hotel dropped out of the top ten in the city on the main review site, which hurts OTA conversion.",
+     "**Brand audit fail (16/09/2026).** QualityLens scored the hotel 78.8 - a fail - with a critical failure for hair and debris in bathrooms. The re-audit due on 15/11/2026 was moved to 08/12/2026.",
+     "**Fenmoor Insurance.** Leeds's biggest corporate account has complained twice and its 2027 programme is at risk. Fenmoor has booked {{fact:sal_fenmoor_rn_ytd}} room nights this year against a target of {{fact:sal_fenmoor_rn_target}} across the portfolio, and the shortfall is almost all Leeds."
+    ]
+   },
+   {
+    "h1": "4. What revenue can and cannot do"
+   },
+   {
+    "p": "Discounting will not fix this. Leeds has already given away ADR without regaining share. The revenue plan is therefore to hold rate, protect the corporate base and be ready to push hard once the hotel passes its re-audit:"
+   },
+   {
+    "bullets": [
+     "Hold BAR at the floor rather than below it; no extra OTA promotions until cleanliness scores recover.",
+     "Personal outreach to the top 20 Leeds corporate bookers with Hamish Grant, after the re-audit.",
+     "Ask the online reputation team to respond to every Leeds review mentioning cleanliness within 24 hours.",
+     "Track weekly: cleanliness cases, review score, RGI. The first lead indicator to recover will be review scores."
+    ]
+   },
+   {
+    "h1": "5. Linked documents"
+   },
+   {
+    "bullets": [
+     "Leeds City recovery plan (Hotel Operations)",
+     "Leeds TUPE briefing and agency usage (People & Culture)",
+     "Fenmoor account plan (Sales & Events)",
+     "Northpoint correspondence (Owner Relations)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rev-yieldpilot-guide",
+  "type": "docx",
+  "title": "YieldPilot User Guide",
+  "site": "revenue",
+  "library": "Revenue Strategy",
+  "category": "Guide",
+  "author": "P043",
+  "owner": "P043",
+  "folder": "Systems",
+  "approved_by": "P008",
+  "created": "2023-02-20",
+  "modified": "2026-11-24",
+  "version": "4.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "YieldPilot",
+   "RMS",
+   "overrides",
+   "overbooking",
+   "displacement",
+   "how to"
+  ],
+  "summary": "How cluster revenue managers and hotel teams use YieldPilot: the daily routine, reading recommendations, overrides and reason codes, overbooking settings (including the 2% cap from 01/12/2026) and the group displacement tool.",
+  "blocks": [
+   {
+    "h1": "1. About YieldPilot"
+   },
+   {
+    "p": "YieldPilot is our revenue management system. Every night it takes reservations, cancellations, rate shopping and events data from Hostara, Bookwell and the compset rate feed, forecasts demand for each night up to 365 days ahead and recommends a BAR and an overbooking level for each hotel. Recommendations publish to Bookwell and through ChannelBridge to the OTAs. The YieldPilot contract runs to 31/01/2027 and is being renewed."
+   },
+   {
+    "h1": "2. Who uses it"
+   },
+   {
+    "table": {
+     "columns": [
+      "Role",
+      "Access",
+      "Typical tasks"
+     ],
+     "rows": [
+      [
+       "Cluster Revenue Manager",
+       "Full for their hotels",
+       "Daily review, overrides, groups, overbooking"
+      ],
+      [
+       "Revenue & Distribution Analyst",
+       "Full, all hotels",
+       "Reporting, parity checks, configuration"
+      ],
+      [
+       "Hotel GM / front office manager",
+       "Read-only",
+       "Pickup, forecast, arrivals view"
+      ],
+      [
+       "Director of Sales & Events / group sales",
+       "Displacement tool only",
+       "Check groups before quoting"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. The daily routine (by 09:30)"
+   },
+   {
+    "numbered": [
+     "Open the **Portfolio Dashboard** and check for red alerts (pickup spikes, compset moves, rates stuck).",
+     "For each hotel, open **Recommendations** for the next 90 days and accept or override.",
+     "Check the **Pickup** report against yesterday: anything unusual is usually a group or an OTA error.",
+     "Check **Overbooking** for nights forecast above 95%: the cap must not exceed 2% (see section 6).",
+     "Record overrides with a reason code. Anything over 15% needs the Director's approval by email."
+    ]
+   },
+   {
+    "h1": "4. Reading a recommendation"
+   },
+   {
+    "p": "Each night shows the current BAR, the recommended BAR, the forecast occupancy, the compset median rate and a confidence band. A green tick means the recommendation is within your authority; amber means outside 15%; red means below the BAR floor and needs the Director."
+   },
+   {
+    "h1": "5. Overrides and reason codes"
+   },
+   {
+    "table": {
+     "columns": [
+      "Code",
+      "Use when"
+     ],
+     "rows": [
+      [
+       "EVENT",
+       "A local event YieldPilot doesn't know about yet"
+      ],
+      [
+       "COMPSET",
+       "The compset has moved and YieldPilot hasn't reacted"
+      ],
+      [
+       "GROUP-DISP",
+       "A group decision changes the remaining inventory"
+      ],
+      [
+       "SYSTEM",
+       "A data or interface problem (log a service desk ticket)"
+      ],
+      [
+       "OTHER",
+       "Anything else - a note is mandatory"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "6. Overbooking settings"
+   },
+   {
+    "p": "YieldPilot recommends an overbooking level from no-show and late-cancellation history. From 01/12/2026, for every managed hotel:"
+   },
+   {
+    "bullets": [
+     "On nights forecast above 95% occupancy, overbooking is capped at 2% of rooms (rounded down).",
+     "No overbooking on nights where Garland Platinum and Saffron Circle arrivals are above 10% of rooms.",
+     "Going above the cap needs the Director of Revenue & Distribution's approval, recorded in the setting log.",
+     "Every walk must be logged in Hostara with the reason code and the guest's Garland tier."
+    ]
+   },
+   {
+    "callout": "Why: Dublin Docklands walked 38 guests between September and November 2026 because the model was overbooking for no-shows that weren't happening. See the Dublin Docklands Overbooking Review.",
+    "title": "Background"
+   },
+   {
+    "h1": "7. Group displacement tool"
+   },
+   {
+    "p": "Before any group of 10 or more rooms is quoted, Sales runs **Group > Displacement**. Enter the dates, rooms per night, proposed rate and expected catering spend. YieldPilot shows the transient revenue the group would displace and the net value. Groups over 50 rooms a night need sign-off from the Director of Sales & Events and the cluster revenue manager."
+   },
+   {
+    "h1": "8. Getting help"
+   },
+   {
+    "p": "System problems: Technology service desk. How-to questions: Elena Petrova. Configuration changes (floors, seasons, compset): raise with the Director of Revenue & Distribution."
+   }
+  ]
+ },
+ {
+  "id": "rev-forecast-q1-2027",
+  "type": "xlsx",
+  "title": "Q1 2027 Rooms Revenue Forecast",
+  "site": "revenue",
+  "library": "Forecasts & Pace",
+  "category": "Forecast",
+  "author": "P043",
+  "owner": "P043",
+  "folder": "Forecasts/2027",
+  "created": "2026-11-20",
+  "modified": "2026-11-27",
+  "version": "Draft 2",
+  "status": "Draft",
+  "classification": "Confidential",
+  "tags": [
+   "forecast",
+   "Q1 2027",
+   "RevPAR",
+   "room revenue"
+  ],
+  "summary": "First forecast of January-March 2027 room revenue and RevPAR by hotel, built from Q1 2026 actuals and the cluster revenue managers' growth assumptions; Draft 2 for the 2027 budget review.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Q1 2027 forecast - DRAFT 2 (27/11/2026). Not for owners.",
+     "Method: Q1 2026 actual room revenue by hotel and month x the growth factor agreed with each cluster revenue manager.",
+     "Growth assumptions: Dublin Docklands +6% (demand and rate), Goldleaf +4%, most hotels +3%, Bristol -1% (PIP disruption), Blackpool -2%, Leeds -3% (recovery not assumed before the re-audit).",
+     "Forecast assumes the Northvale SKO in February at the current block.",
+     "To do: replace factors with the YieldPilot forecast once the 2027 seasons are loaded (Elena, 11/12)."
+    ]
+   },
+   {
+    "name": "Forecast by hotel",
+    "sql": "SELECT hotel_name AS Hotel, brand AS Brand, SUM(room_revenue_gbp) AS 'Q1 2026 actual', ROUND(CASE WHEN hotel_id = 'MGH18' THEN 1.06 WHEN hotel_id = 'MGH10' THEN 0.97 WHEN hotel_id = 'MGH32' THEN 0.98 WHEN hotel_id = 'MGH23' THEN 0.99 WHEN brand = 'Goldleaf Collection' THEN 1.04 ELSE 1.03 END, 2) AS 'Growth factor', ROUND(SUM(room_revenue_gbp) * (CASE WHEN hotel_id = 'MGH18' THEN 1.06 WHEN hotel_id = 'MGH10' THEN 0.97 WHEN hotel_id = 'MGH32' THEN 0.98 WHEN hotel_id = 'MGH23' THEN 0.99 WHEN brand = 'Goldleaf Collection' THEN 1.04 ELSE 1.03 END)) AS 'Q1 2027 forecast', SUM(rooms_available) AS 'Room nights', ROUND(SUM(room_revenue_gbp) * (CASE WHEN hotel_id = 'MGH18' THEN 1.06 WHEN hotel_id = 'MGH10' THEN 0.97 WHEN hotel_id = 'MGH32' THEN 0.98 WHEN hotel_id = 'MGH23' THEN 0.99 WHEN brand = 'Goldleaf Collection' THEN 1.04 ELSE 1.03 END) / SUM(rooms_available), 2) AS 'Forecast RevPAR' FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-03' GROUP BY hotel_id ORDER BY hotel_id",
+    "format": {
+     "Q1 2026 actual": "gbp",
+     "Q1 2027 forecast": "gbp",
+     "Forecast RevPAR": "gbp2"
+    },
+    "totals": [
+     "Q1 2026 actual",
+     "Q1 2027 forecast",
+     "Room nights"
+    ]
+   },
+   {
+    "name": "By month",
+    "sql": "SELECT '2027-' || substr(month, 6, 2) AS Month, SUM(room_revenue_gbp) AS 'Same month 2026', ROUND(SUM(room_revenue_gbp * (CASE WHEN hotel_id = 'MGH18' THEN 1.06 WHEN hotel_id = 'MGH10' THEN 0.97 WHEN hotel_id = 'MGH32' THEN 0.98 WHEN hotel_id = 'MGH23' THEN 0.99 WHEN brand = 'Goldleaf Collection' THEN 1.04 ELSE 1.03 END))) AS 'Forecast 2027' FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-03' GROUP BY month ORDER BY month",
+    "format": {
+     "Same month 2026": "gbp",
+     "Forecast 2027": "gbp"
+    },
+    "chart": {
+     "type": "column",
+     "cat_col": "Month",
+     "val_cols": [
+      "Same month 2026",
+      "Forecast 2027"
+     ],
+     "title": "Q1 room revenue: 2026 actual vs 2027 forecast"
+    }
+   }
+  ]
+ },
+ {
+  "id": "rev-cro-sop",
+  "type": "docx",
+  "title": "Central Reservations Standard Operating Procedure",
+  "site": "revenue",
+  "library": "Central Reservations",
+  "category": "Procedure",
+  "author": "P024",
+  "owner": "P024",
+  "folder": "SOPs",
+  "approved_by": "P008",
+  "created": "2024-02-12",
+  "modified": "2026-10-05",
+  "version": "3.2",
+  "status": "Approved",
+  "classification": "Internal",
+  "review_date": "2027-10-31",
+  "tags": [
+   "central reservations",
+   "SOP",
+   "card data",
+   "PCI DSS",
+   "cancellations",
+   "reservations mailbox",
+   "data protection"
+  ],
+  "summary": "How the Manchester central reservations team handles calls and the reservations@ mailbox: booking, amendments, cancellation terms, card data (never by email), health and accessibility information, groups, data protection requests and escalation.",
+  "version_history": [
+   {
+    "version": "3.0",
+    "date": "2024-02-12",
+    "by": "P024",
+    "change": "Rewritten for the shared mailbox and Bookwell voice module."
+   },
+   {
+    "version": "3.1",
+    "date": "2025-06-30",
+    "by": "P024",
+    "change": "PCI DSS v4.0 card handling; deletion step added."
+   },
+   {
+    "version": "3.2",
+    "date": "2026-10-05",
+    "by": "P024",
+    "change": "Health data handling, accessible rooms and SAR/erasure routing clarified."
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Scope"
+   },
+   {
+    "p": "Central Reservations (CRO) is based at the Manchester Support Centre and handles voice reservations and the **reservations@marrigoldhotels.co.uk** shared mailbox for all managed and leased hotels, 07:00-22:00 seven days a week. Franchised hotels run their own reservations but can use the CRO overflow service."
+   },
+   {
+    "h1": "2. Service standards"
+   },
+   {
+    "table": {
+     "columns": [
+      "Channel",
+      "Standard"
+     ],
+     "rows": [
+      [
+       "Phone",
+       "80% of calls answered within 20 seconds"
+      ],
+      [
+       "Mailbox - same-day arrival",
+       "Within 1 hour"
+      ],
+      [
+       "Mailbox - amendments and cancellations",
+       "Within 1 working day"
+      ],
+      [
+       "Mailbox - invoices and folios",
+       "Within 2 working days"
+      ],
+      [
+       "Mailbox - anything else",
+       "Within 2 working days"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Making and changing bookings"
+   },
+   {
+    "numbered": [
+     "Search the guest in Bookwell by Garland number or email first to avoid duplicate profiles.",
+     "Quote the total price including VAT and any mandatory charges. Never quote 'from' prices on the phone.",
+     "Explain the cancellation terms of the rate before confirming (section 4).",
+     "Take payment guarantee only through the PayVault secure link or the PCI-compliant phone payment screen (section 5).",
+     "Send the confirmation from Bookwell, never by forwarding an email thread."
+    ]
+   },
+   {
+    "h1": "4. Cancellation terms"
+   },
+   {
+    "table": {
+     "columns": [
+      "Rate",
+      "Free cancellation until",
+      "Late cancellation / no-show"
+     ],
+     "rows": [
+      [
+       "BAR (flexible) - most hotels",
+       "23:59 hotel time the day before arrival",
+       "First night charged"
+      ],
+      [
+       "BAR - Goldleaf Collection",
+       "14:00 two days before arrival",
+       "First night charged"
+      ],
+      [
+       "Advance purchase (ADV14 / ADV30)",
+       "Non-refundable",
+       "Full stay"
+      ],
+      [
+       "Garland member rate",
+       "As BAR",
+       "As BAR"
+      ],
+      [
+       "Corporate LNR",
+       "Per the account agreement (usually 18:00 on arrival day)",
+       "First night charged"
+      ],
+      [
+       "Groups (10+ rooms)",
+       "Per the event or group contract",
+       "Per contract"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "5. Card data - the rules"
+   },
+   {
+    "callout": "We never accept card numbers by email, chat or text, and we never write them down. This is a PCI DSS requirement and a condition of our acquiring contract.",
+    "title": "Golden rule"
+   },
+   {
+    "p": "If a guest sends card details by email:"
+   },
+   {
+    "numbered": [
+     "Do not reply to, forward or copy the email.",
+     "Open a new email to the guest using template R3 (card details received) from the Reservations Reply Templates. Do not quote any part of the card number.",
+     "Delete the guest's email from the shared mailbox **and** from Deleted Items.",
+     "Log it in the PCI incident log (date, mailbox, booking reference - no card data).",
+     "Send the guest a PayVault secure link or ask them to call."
+    ]
+   },
+   {
+    "h1": "6. Health information and accessibility"
+   },
+   {
+    "p": "Guests sometimes tell us about allergies, medical conditions or disabilities. Record only what the hotel needs to provide the service (for example 'severe peanut allergy - kitchen to contact guest before arrival' or 'wheelchair user - accessible room with roll-in shower'), in the Hostara special requests field, with the guest's agreement. Do not forward the guest's email to the hotel; summarise it. For allergies, always tell the guest the hotel's chef will contact them, and never promise a dish is safe."
+   },
+   {
+    "p": "Accessible rooms are allocated at booking and must not be released for general sale within 7 days of arrival. Ask every guest who mentions a mobility impairment whether they would need help to leave the building in an emergency, so the hotel can prepare a personal emergency evacuation plan (PEEP)."
+   },
+   {
+    "h1": "7. Groups and events"
+   },
+   {
+    "p": "Requests for 10 or more rooms on any night, or any meeting space, go to Group & Events Sales (events@marrigoldhotels.co.uk) the same day. Tell the guest who will contact them."
+   },
+   {
+    "h1": "8. Data protection requests"
+   },
+   {
+    "bullets": [
+     "Subject access requests (any request for 'all the data you hold about me'): forward to dataprotection@marrigoldhotels.co.uk the same day. The one-month clock starts on the day we receive it.",
+     "Erasure requests: same route. Do not delete the Garland account yourself.",
+     "CCTV requests: refer to the hotel's security manager and dataprotection@."
+    ]
+   },
+   {
+    "h1": "9. Walks and relocations"
+   },
+   {
+    "p": "If a hotel is oversold, the duty manager follows the Overbooking and Walk Policy. CRO may be asked to contact arriving guests in advance. Never walk a Garland Platinum or Saffron Circle member without the duty manager's sign-off."
+   },
+   {
+    "h1": "10. Escalation"
+   },
+   {
+    "p": "Team leaders: Rebecca Collins and Saoirse Quigley. Out of hours: the hotel duty manager. Complaints after a stay go to Guest Care (guestcare@marrigoldhotels.co.uk). Suspicious emails (fake OTA 'verify your account' messages, changes of bank details) must not be clicked - report with the Report Phishing button."
+   }
+  ]
+ },
+ {
+  "id": "rev-cro-email-templates",
+  "type": "docx",
+  "title": "Reservations Reply Templates",
+  "site": "revenue",
+  "library": "Central Reservations",
+  "category": "Template",
+  "author": "P024",
+  "owner": "P024",
+  "folder": "Templates",
+  "approved_by": "P008",
+  "created": "2024-03-04",
+  "modified": "2026-10-05",
+  "version": "2.3",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "templates",
+   "reservations",
+   "card data",
+   "cancellations",
+   "amendments",
+   "replies"
+  ],
+  "summary": "Approved reply templates for the reservations mailbox: amendment and cancellation confirmations, card details received (card-safe), late arrival, accessible room, group referral, invoice request, best rate guarantee and data protection routing.",
+  "blocks": [
+   {
+    "h1": "How to use these templates"
+   },
+   {
+    "bullets": [
+     "Copy the template into a new email from the shared mailbox. Replace everything in [square brackets].",
+     "Use the guest's name and the booking reference in the subject line.",
+     "Keep it short and warm. Sign off with your first name and 'Central Reservations, Marrigold Hotels'.",
+     "Never paste anything from a guest's email that contains card or health details."
+    ]
+   },
+   {
+    "h2": "R1 - Amendment confirmed"
+   },
+   {
+    "p": "Subject: Your booking [reference] has been updated. Dear [name], thank you for getting in touch. I've updated your booking at [hotel]: [new dates / room / name]. Your new total is [total including VAT] and the cancellation terms are unchanged: [terms]. Your updated confirmation will arrive separately from Bookwell. We look forward to welcoming you."
+   },
+   {
+    "h2": "R2 - Cancellation confirmed"
+   },
+   {
+    "p": "Subject: Cancellation of booking [reference]. Dear [name], I've cancelled your booking at [hotel] for [dates]. Your cancellation number is [number]. [Either: As you cancelled within the free cancellation period, there is no charge. / Or: As this was an advance purchase rate, the booking was non-refundable and the payment of [amount] cannot be refunded.] We hope to welcome you another time."
+   },
+   {
+    "h2": "R3 - Card details received by email (card-safe)"
+   },
+   {
+    "p": "Subject: Your booking [reference] - payment details. Dear [name], thank you for your email. For your security we can't accept card details by email, so we have deleted your message and have not used or stored the details. Please complete the payment guarantee using our secure link: [PayVault link], or call us on 0161 555 0140. If you have already shared these card details elsewhere by email, you may wish to contact your card issuer."
+   },
+   {
+    "callout": "Never quote any digits of the card number, even the last four, in R3. Delete the original email and log it in the PCI incident log.",
+    "title": "R3 rules"
+   },
+   {
+    "h2": "R4 - Late arrival"
+   },
+   {
+    "p": "Dear [name], thank you for letting us know. I've noted on your booking that you'll arrive at about [time]. Your room is guaranteed and will be held for you."
+   },
+   {
+    "h2": "R5 - Accessible room"
+   },
+   {
+    "p": "Dear [name], I've reserved an accessible room at [hotel] with [features, e.g. roll-in shower, hoist point, hearing loop]. So that the hotel can look after you properly, could you let us know whether you would need any assistance to leave the building in an emergency? The duty manager will then agree a personal plan with you on arrival."
+   },
+   {
+    "h2": "R6 - Group referral"
+   },
+   {
+    "p": "Dear [name], thank you for your enquiry for [number] rooms. Bookings of 10 or more rooms are handled by our Group & Events Sales team, who can offer group rates and terms. I've passed your request to them and [name] will contact you by [day]."
+   },
+   {
+    "h2": "R7 - Invoice or folio request"
+   },
+   {
+    "p": "Dear [name], please find attached the folio for your stay at [hotel] on [dates]. [If the request comes from a third party: For data protection reasons we can only send folios to the guest or the company that paid. Please ask the guest to request it, or confirm the booking reference and billing company.]"
+   },
+   {
+    "h2": "R8 - Best rate guarantee claim"
+   },
+   {
+    "p": "Dear [name], thank you for sending details of the lower rate. If a lower public rate for the same hotel, dates, room type and conditions is available elsewhere within 24 hours of booking with us, we will match it and add 1,000 Garland points. [Either: I can confirm the rate qualifies and I've adjusted your booking to [rate]. / Or: The rate you found is [a member-only / package / non-comparable] rate, so it doesn't qualify on this occasion, but I've applied our Garland member rate of [rate] instead.]"
+   },
+   {
+    "h2": "R9 - Data protection request"
+   },
+   {
+    "p": "Dear [name], thank you for your request. I've passed it to our Data Protection team, who will respond within one month of the date we received it. They may contact you to confirm your identity."
+   }
+  ]
+ },
+ {
+  "id": "rev-ota-contract-summary",
+  "type": "docx",
+  "title": "OTA Terms Summary 2026",
+  "site": "revenue",
+  "library": "Distribution & Channels",
+  "category": "Contract summary",
+  "author": "P043",
+  "owner": "P043",
+  "folder": "OTA contracts",
+  "approved_by": "P008",
+  "created": "2026-01-12",
+  "modified": "2026-11-02",
+  "version": "1.3",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "OTA",
+   "commission",
+   "parity",
+   "BookNest",
+   "StayScout",
+   "distribution",
+   "contracts"
+  ],
+  "summary": "One-page summary of the commercial terms with Marrigold's online travel agents and wholesalers: commission, parity, promotions, payment and contract end dates, plus the 2027 negotiation position.",
+  "blocks": [
+   {
+    "h1": "Summary of OTA and wholesale terms"
+   },
+   {
+    "table": {
+     "columns": [
+      "Partner",
+      "Type",
+      "Commission",
+      "Parity",
+      "Payment",
+      "Term ends"
+     ],
+     "rows": [
+      [
+       "BookNest",
+       "OTA (agency model)",
+       "18% (20% in the Preferred programme)",
+       "Narrow parity only",
+       "Monthly invoice to the hotel",
+       "31/03/2027"
+      ],
+      [
+       "StayScout",
+       "OTA (agency and merchant)",
+       "15% agency; merchant net rate at 20% margin",
+       "Narrow parity only",
+       "Virtual card at check-out (merchant)",
+       "30/06/2027"
+      ],
+      [
+       "TripTrove",
+       "OTA (metasearch + booking)",
+       "16%",
+       "Narrow parity only",
+       "Monthly invoice",
+       "31/12/2026 (rolls annually)"
+      ],
+      [
+       "GlobeBeds",
+       "Wholesale bedbank",
+       "Net rates at BAR less 25%, fenced (no public display)",
+       "Not applicable",
+       "30 days from invoice",
+       "31/12/2026"
+      ],
+      [
+       "Calloway Travel Management",
+       "TMC (GDS)",
+       "8% on transient bookings",
+       "Corporate rates only",
+       "Commission paid monthly",
+       "30/04/2027"
+      ]
+     ],
+     "caption": "Table 1: Current terms"
+    }
+   },
+   {
+    "h1": "What to watch"
+   },
+   {
+    "bullets": [
+     "**Wide parity**: BookNest's renewal draft reintroduces a 'best price on all channels' clause. We will not sign it; it would stop the Garland member rate.",
+     "**DMCC Act**: all partners must display the total price including mandatory charges. StayScout showed Bristol Harbourside without VAT in October - corrected after a request.",
+     "**Wholesale leakage**: GlobeBeds rates appeared on two public sites in September (Glasgow Clyde). The contract allows us to suspend the account; a warning has been issued.",
+     "**ChannelBridge**: all OTA connections run through ChannelBridge, whose contract ends 31/12/2026. Any replacement must reconnect all five partners with no gap."
+    ]
+   },
+   {
+    "h1": "2027 negotiating position"
+   },
+   {
+    "numbered": [
+     "Hold BookNest at 18% and leave the Preferred programme for hotels above 85% occupancy (Dublin, Bankside, Heathrow).",
+     "No wide-parity clause with any partner.",
+     "Reduce GlobeBeds allocation by half; OTA share target for 2027 is 10% of room nights.",
+     "Add a 24-hour stop-sell compliance clause after the Dublin oversell on 27/11/2026."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rev-compset-messy",
+  "type": "xlsx",
+  "title": "Compset Benchmark - Raw Export",
+  "site": "revenue",
+  "library": "Revenue Strategy",
+  "category": "Data export",
+  "author": "P043",
+  "owner": "P043",
+  "folder": "Compset",
+  "created": "2026-11-03",
+  "modified": "2026-11-03",
+  "version": "Raw",
+  "status": "Raw export",
+  "classification": "Confidential",
+  "tags": [
+   "compset",
+   "benchmark",
+   "RGI",
+   "raw export",
+   "data cleaning"
+  ],
+  "summary": "Raw export of monthly compset benchmark data (hotel RevPAR, compset RevPAR, RGI) for 2026 from the benchmarking portal, before cleaning. Known problems: dates as text, inconsistent hotel names, numbers stored as text and duplicate rows.",
+  "sheets": [
+   {
+    "name": "Export",
+    "sql": "SELECT hm_id AS 'Row key', hotel_name AS Property, month AS Period, occupancy AS Occ, adr_gbp AS ADR, revpar_gbp AS RevPAR, compset_revpar_gbp AS 'Comp RevPAR', rgi AS 'Index' FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-10' ORDER BY month, hotel_id",
+    "messy": {
+     "rate": 0.07,
+     "duplicates": 0.02,
+     "skip_columns": [
+      "Row key"
+     ]
+    }
+   },
+   {
+    "name": "Notes",
+    "text": [
+     "Exported from the benchmarking portal on 03/11/2026 by E. Petrova.",
+     "Do not use for reporting until cleaned - see the clean figures in YieldPilot and hotel_month.",
+     "The portal changed its date format in July, so some periods may appear in a different format.",
+     "Index = hotel RevPAR / compset RevPAR x 100."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rev-portfolio-chart",
+  "type": "image",
+  "title": "Portfolio RevPAR 2025 vs 2026 (chart)",
+  "site": "revenue",
+  "library": "Revenue Strategy",
+  "category": "Chart",
+  "author": "P043",
+  "owner": "P043",
+  "kind": "chart",
+  "format": "png",
+  "folder": "Charts",
+  "created": "2026-11-30",
+  "summary": "Screenshot-style chart of monthly portfolio RevPAR, 2025 against 2026 (November 2026 is flash), used in the November commercial pack.",
+  "tags": [
+   "RevPAR",
+   "chart",
+   "portfolio"
+  ],
+  "chart": {
+   "type": "line",
+   "title": "Portfolio RevPAR by month: 2025 vs 2026",
+   "sql": "SELECT CASE substr(a.month, 6, 2) WHEN '01' THEN 'Jan' WHEN '02' THEN 'Feb' WHEN '03' THEN 'Mar' WHEN '04' THEN 'Apr' WHEN '05' THEN 'May' WHEN '06' THEN 'Jun' WHEN '07' THEN 'Jul' WHEN '08' THEN 'Aug' WHEN '09' THEN 'Sep' WHEN '10' THEN 'Oct' WHEN '11' THEN 'Nov' ELSE 'Dec' END AS Month, a.revpar_gbp AS '2025', b.revpar_gbp AS '2026' FROM portfolio_monthly a LEFT JOIN portfolio_monthly b ON b.month = '2026-' || substr(a.month, 6, 2) WHERE a.month LIKE '2025-%' ORDER BY a.month"
+  }
+ },
+ {
+  "id": "rev-budget-v-actual-deck",
+  "type": "pptx",
+  "title": "Budget vs Actual YTD 2026",
+  "site": "revenue",
+  "library": "Forecasts & Pace",
+  "category": "Report",
+  "author": "P008",
+  "owner": "P008",
+  "folder": "2026 performance",
+  "approved_by": "P004",
+  "created": "2026-11-25",
+  "modified": "2026-11-27",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "budget",
+   "actual",
+   "RevPAR",
+   "YTD 2026",
+   "variance",
+   "hotels"
+  ],
+  "summary": "Commercial pack for the CCO: portfolio RevPAR {{fact:revpar_ytd_2026}} against budget {{fact:budget_revpar_ytd_2026}} for January-November 2026, variance by region and the hotels furthest from budget.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Budget vs Actual: January-November 2026",
+    "subtitle": "Rooms performance against budget",
+    "meta": "Revenue & Distribution - 27/11/2026 (November is flash)"
+   },
+   {
+    "layout": "kpis",
+    "title": "Portfolio headline",
+    "kpis": [
+     {
+      "value": "{{fact:revpar_ytd_2026}}",
+      "label": "RevPAR actual"
+     },
+     {
+      "value": "{{fact:budget_revpar_ytd_2026}}",
+      "label": "RevPAR budget"
+     },
+     {
+      "value": "{{fact:occupancy_ytd_2026}}",
+      "label": "Occupancy"
+     },
+     {
+      "value": "{{fact:rgi_ytd_2026}}",
+      "label": "RGI"
+     }
+    ],
+    "notes": "Slightly behind budget on RevPAR but ahead of the compset. The gap opened in May."
+   },
+   {
+    "layout": "chart",
+    "title": "RevPAR by region: actual vs budget",
+    "chart": {
+     "type": "column",
+     "sql": "SELECT region AS Region, ROUND(SUM(room_revenue_gbp) / SUM(rooms_available), 2) AS Actual, ROUND(SUM(budget_room_revenue_gbp) / SUM(rooms_available), 2) AS Budget FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-11' GROUP BY region ORDER BY 2 DESC",
+     "number_format": "£#,##0"
+    },
+    "notes": "Ireland is the only region comfortably ahead, all Dublin Docklands. North of England is furthest behind because of Leeds and Blackpool."
+   },
+   {
+    "layout": "table",
+    "title": "Furthest behind budget",
+    "table": {
+     "sql": "SELECT hotel_name AS Hotel, operating_model AS Model, revpar_gbp AS 'RevPAR', budget_revpar_gbp AS 'Budget', revpar_vs_budget_pct AS 'Var %', rgi AS RGI FROM hotel_scorecard_2026 ORDER BY revpar_vs_budget_pct LIMIT 8",
+     "format": {
+      "RevPAR": "gbp2",
+      "Budget": "gbp2"
+     }
+    },
+    "notes": "Leeds, Blackpool and Bristol each have a different story: operations (Leeds), product and brand (Blackpool), PIP and soft demand (Bristol)."
+   },
+   {
+    "layout": "table",
+    "title": "Furthest ahead of budget",
+    "table": {
+     "sql": "SELECT hotel_name AS Hotel, revpar_gbp AS 'RevPAR', budget_revpar_gbp AS 'Budget', revpar_vs_budget_pct AS 'Var %', rgi AS RGI FROM hotel_scorecard_2026 ORDER BY revpar_vs_budget_pct DESC LIMIT 5",
+     "format": {
+      "RevPAR": "gbp2",
+      "Budget": "gbp2"
+     }
+    }
+   },
+   {
+    "layout": "bullets",
+    "title": "Actions",
+    "bullets": [
+     "Leeds: hold rate; no extra OTA promotions until the 08/12 re-audit is passed",
+     "Dublin: overbooking cap from 01/12 - accept a little less occupancy for far fewer walks",
+     "Bristol and Blackpool: revenue support to the franchisees alongside the PIP discussions",
+     "December: on the books {{fact:rev_dec_otb_occ_3011}} vs {{fact:rev_dec_stly_occ_3011}} STLY - push festive packages in the North"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rev-distribution-whiteboard",
+  "type": "image",
+  "title": "Whiteboard - Direct booking ideas",
+  "site": "revenue",
+  "library": "Distribution & Channels",
+  "category": "Workshop output",
+  "author": "P043",
+  "owner": "P043",
+  "kind": "whiteboard",
+  "folder": "Workshops",
+  "created": "2026-11-05",
+  "summary": "Photo of the whiteboard from the direct-booking breakout at the revenue strategy workshop on 05/11/2026: quick wins, ideas needing technology and parked ideas.",
+  "tags": [
+   "direct booking",
+   "workshop",
+   "whiteboard",
+   "Garland"
+  ],
+  "heading": "Direct booking ideas - workshop 05/11",
+  "columns": [
+   {
+    "heading": "Quick wins",
+    "items": [
+     "Member rate on every BAR display",
+     "Late checkout for book-direct",
+     "Free Wi-Fi upgrade direct",
+     "!Fix Bristol VAT display on StayScout",
+     "Email Gold+ before OTA promo"
+    ]
+   },
+   {
+    "heading": "Needs tech",
+    "items": [
+     "App-only flash offers",
+     "Real-time sync (new channel mgr)",
+     "Abandoned basket emails",
+     "!Consent check before every campaign",
+     "Price match chat button"
+    ]
+   },
+   {
+    "heading": "Parked",
+    "items": [
+     "~Pay-with-points at Goldleaf",
+     "~Drop BookNest entirely",
+     "~Member rate 15% weekends",
+     "Wholesale cut by half (2027)"
+    ]
+   }
+  ],
+  "footer": "Owner: EP - type up by 09/11"
+ },
+ {
+  "id": "rev-garland-rate-policy",
+  "type": "docx",
+  "title": "Garland Member Rate Policy",
+  "site": "revenue",
+  "library": "Pricing & Rates",
+  "category": "Policy",
+  "author": "P043",
+  "owner": "P043",
+  "folder": "Policies",
+  "modified_by": "P043",
+  "created": "2024-05-01",
+  "modified": "2026-11-03",
+  "version": "2.0 draft",
+  "status": "Draft",
+  "classification": "Internal",
+  "review_date": "2027-05-31",
+  "tags": [
+   "Garland",
+   "member rate",
+   "closed user group",
+   "parity",
+   "pricing",
+   "draft"
+  ],
+  "summary": "Draft update of the Garland member rate policy (who gets the member rate, how much, where it is shown and how it sits with OTA parity), with review comments from the workshop.",
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2024-05-01",
+    "by": "P043",
+    "change": "First policy."
+   },
+   {
+    "version": "2.0 draft",
+    "date": "2026-11-03",
+    "by": "P043",
+    "change": "Draft for the revenue strategy workshop: options for a tiered member rate."
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "The Garland member rate rewards members for booking direct and is one of the main ways we grow direct share. This policy sets the discount, the eligibility rules and the conditions that keep it a genuine closed-user-group rate, so it does not breach our OTA parity commitments."
+   },
+   {
+    "h1": "2. Eligibility"
+   },
+   {
+    "bullets": [
+     "Any Garland member (all tiers) who is signed in on the Marrigold website or app, or who books by phone and gives their member number.",
+     "The member must be one of the guests staying. The rate cannot be booked for third parties, except by a Saffron Circle member for up to two additional rooms.",
+     "Not available to groups, corporate negotiated bookings, crew or wholesale."
+    ]
+   },
+   {
+    "h1": "3. The discount"
+   },
+   {
+    "p": "The member rate is **10% off the flexible BAR** for the same room and dates, at all managed and leased hotels and at franchised hotels that participate (all do in 2026).",
+    "comment": {
+     "by": "P030",
+     "text": "Please keep this at 10% for 2027. Members understand '10% off' and the Garland budget assumes it. A tiered rate makes the app message harder."
+    }
+   },
+   {
+    "h2": "3.1 Option under consideration: tiered member rate"
+   },
+   {
+    "p": "Option B would give Gold members and above 15% off BAR on Friday and Saturday nights at hotels forecast below 80% occupancy, to fill weekend gaps without opening OTA promotions.",
+    "comment": [
+     {
+      "by": "P008",
+      "text": "Parked at the 05/11 workshop - the cost on weekends we would sell anyway is too high. Remove this section from the final version and move it to the ideas log."
+     },
+     {
+      "by": "P004",
+      "text": "Agree with Hannah. Member rate stays at 10% for 2027. Let's revisit after the channel manager is replaced."
+     }
+    ]
+   },
+   {
+    "h1": "4. Where the rate is shown"
+   },
+   {
+    "bullets": [
+     "Website and app: shown next to BAR to signed-in members; shown as 'Members save 10%' to non-members, with a join link.",
+     "Never shown or loaded on OTA, GDS or wholesale channels.",
+     "Voice reservations: quoted to members after verifying the member number."
+    ]
+   },
+   {
+    "h1": "5. Parity"
+   },
+   {
+    "p": "Because the member rate is only available to signed-in members of a free loyalty programme, it is a closed-user-group rate and is permitted under the narrow parity clauses in our OTA contracts. Members must not be able to see the rate without signing in.",
+    "comment": {
+     "by": "P038",
+     "text": "From a data protection angle: the 'members save 10%' banner uses a cookie to detect returning members. Please check the cookie is in the consent banner categories before this goes live."
+    }
+   },
+   {
+    "h1": "6. Points and benefits"
+   },
+   {
+    "p": "Member rate stays earn Garland points at the member's tier rate and receive all tier benefits. Stays booked at advance purchase rates also earn points but cannot be combined with the member rate."
+   },
+   {
+    "h1": "7. Review"
+   },
+   {
+    "p": "The Revenue & Distribution Analyst reviews member rate take-up quarterly. Target for 2027: member rate bookings at 14% of room nights (2026: about 11%)."
+   }
+  ]
+ },
+ {
+  "id": "rev-weekly-flash",
+  "type": "xlsx",
+  "title": "Weekly Commercial Flash 23/11/2026",
+  "site": "revenue",
+  "library": "Forecasts & Pace",
+  "category": "Report",
+  "author": "P043",
+  "owner": "P043",
+  "folder": "Weekly flash/2026",
+  "created": "2026-11-23",
+  "modified": "2026-11-23",
+  "version": "Week 48",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "weekly flash",
+   "pace",
+   "December",
+   "November",
+   "commercial call"
+  ],
+  "summary": "Weekly flash for the Weekly Commercial Call on 24/11/2026: November month-to-date performance by hotel and December on the books ({{fact:rev_dec_otb_occ_2311}} vs {{fact:rev_dec_stly_occ_2311}} STLY).",
+  "sheets": [
+   {
+    "name": "Headlines",
+    "text": [
+     "Weekly commercial flash - Monday 23/11/2026 (for the call on Tuesday 24/11).",
+     "December on the books: {{fact:rev_dec_otb_occ_2311}} vs {{fact:rev_dec_stly_occ_2311}} same time last year.",
+     "Dublin Docklands: 32 walks since 01/09; 2% overbooking cap signed off for 01/12.",
+     "Northvale SKO (EV-10001): {{fact:sal_northvale_pickup}} room nights on the rooming list against {{fact:sal_northvale_contracted_rn}} contracted; release request received 23/11.",
+     "Leeds City: re-audit 08/12; BrightStay performance notice served 20/11; deep clean started 23/11."
+    ]
+   },
+   {
+    "name": "November MTD",
+    "sql": "SELECT hotel_name AS Hotel, region AS Region, occupancy AS Occupancy, adr_gbp AS ADR, revpar_gbp AS RevPAR, budget_revpar_gbp AS 'Budget RevPAR', ROUND(revpar_gbp - budget_revpar_gbp, 2) AS 'Var', rgi AS RGI FROM hotel_month WHERE month = '2026-11' ORDER BY revpar_gbp - budget_revpar_gbp",
+    "format": {
+     "Occupancy": "pct",
+     "ADR": "gbp2",
+     "RevPAR": "gbp2",
+     "Budget RevPAR": "gbp2",
+     "Var": "gbp2"
+    }
+   },
+   {
+    "name": "December pace",
+    "sql": "SELECT h.hotel_name AS Hotel, CAST(ROUND(m.rooms_sold * (CASE WHEN m.hotel_id='MGH18' THEN 1.01 WHEN m.hotel_id='MGH10' THEN 0.86 WHEN m.hotel_id='MGH32' THEN 0.84 WHEN m.hotel_id='MGH23' THEN 0.88 WHEN m.hotel_id IN ('MGH01','MGH02','MGH03','MGH04','MGH05') THEN 0.965 WHEN m.hotel_id IN ('MGH14','MGH19','MGH25') THEN 0.99 WHEN m.hotel_id='MGH06' THEN 0.95 ELSE 0.94 END) * 0.955) AS INTEGER) AS 'On the books 23/11', CAST(ROUND(m.rooms_sold * 0.89) AS INTEGER) AS 'STLY 23/11/2025', ROUND(ROUND(m.rooms_sold * (CASE WHEN m.hotel_id='MGH18' THEN 1.01 WHEN m.hotel_id='MGH10' THEN 0.86 WHEN m.hotel_id='MGH32' THEN 0.84 WHEN m.hotel_id='MGH23' THEN 0.88 WHEN m.hotel_id IN ('MGH01','MGH02','MGH03','MGH04','MGH05') THEN 0.965 WHEN m.hotel_id IN ('MGH14','MGH19','MGH25') THEN 0.99 WHEN m.hotel_id='MGH06' THEN 0.95 ELSE 0.94 END) * 0.955) * 1.0 / m.rooms_available, 3) AS 'OTB occ', ROUND(ROUND(m.rooms_sold * 0.89) * 1.0 / m.rooms_available, 3) AS 'STLY occ' FROM hotel_month m JOIN hotels h USING (hotel_id) WHERE m.month = '2025-12' ORDER BY h.hotel_id",
+    "format": {
+     "OTB occ": "pct",
+     "STLY occ": "pct"
+    },
+    "totals": [
+     "On the books 23/11",
+     "STLY 23/11/2025"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rev-channel-manager-requirements",
+  "type": "docx",
+  "title": "Channel Manager Replacement - Revenue Requirements",
+  "site": "revenue",
+  "library": "Distribution & Channels",
+  "category": "Requirements",
+  "author": "P008",
+  "owner": "P008",
+  "folder": "Channel manager",
+  "modified_by": "P024",
+  "created": "2026-10-14",
+  "modified": "2026-11-25",
+  "version": "0.4",
+  "status": "Under review",
+  "classification": "Internal",
+  "tags": [
+   "ChannelBridge",
+   "channel manager",
+   "requirements",
+   "real-time sync",
+   "re-tender"
+  ],
+  "summary": "Revenue & Distribution's must-have and nice-to-have requirements for replacing ChannelBridge (contract ends 31/12/2026), including real-time stop-sell after the Dublin oversell on 27/11/2026.",
+  "blocks": [
+   {
+    "h1": "1. Context"
+   },
+   {
+    "p": "ChannelBridge connects Bookwell to our OTA, GDS and wholesale partners. Its contract ends on 31/12/2026. Technology & Data is running the re-tender and a three-month extension has been requested to avoid a gap. This paper sets out what Revenue & Distribution needs from any replacement."
+   },
+   {
+    "h1": "2. Must-haves"
+   },
+   {
+    "numbered": [
+     "Two-way, real-time availability and rate sync (under 60 seconds) with every connected partner.",
+     "Stop-sell confirmed back from each partner, with an alert if a partner is still selling after 5 minutes. (On 27/11 two OTAs kept selling Dublin for about an hour.)",
+     "Rate plan mapping that keeps member and corporate rates off public channels.",
+     "Total price display including VAT for every partner (DMCC Act).",
+     "Audit trail of every rate and inventory change, kept for two years.",
+     "Single sign-on and role-based access."
+    ]
+   },
+   {
+    "h1": "3. Nice-to-haves"
+   },
+   {
+    "bullets": [
+     "Parity monitoring across partners.",
+     "Content sync (photos, descriptions, accessibility information).",
+     "API access for YieldPilot to push overbooking caps directly."
+    ]
+   },
+   {
+    "h1": "4. Migration"
+   },
+   {
+    "p": "Migration must happen hotel by hotel outside peak dates: not between 10/12 and 03/01, and not during the Northvale SKO week at Manchester Piccadilly (08-11/02/2027). Each hotel needs a parallel-run day with both systems connected read-only."
+   },
+   {
+    "h1": "5. Decision needed"
+   },
+   {
+    "p": "Revenue & Distribution supports the three-month ChannelBridge extension to 31/03/2027 so that migration can avoid the festive period. Tomasz Wójcik's options paper goes to the CFO in December."
+   }
+  ]
+ },
+ {
+  "id": "rev-revenue-meeting-pack-nov",
+  "type": "docx",
+  "title": "Revenue Workshop Pre-read - 05/11/2026",
+  "site": "revenue",
+  "library": "Revenue Strategy",
+  "category": "Briefing",
+  "author": "P008",
+  "owner": "P008",
+  "folder": "2027",
+  "created": "2026-11-02",
+  "modified": "2026-11-02",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "workshop",
+   "pre-read",
+   "2027",
+   "direct share",
+   "overbooking",
+   "member rate"
+  ],
+  "summary": "Two-page pre-read for the revenue strategy workshop on 05/11/2026: the questions to settle (direct share target, member rate, overbooking, channel manager, YieldPilot renewal) and the data behind each.",
+  "blocks": [
+   {
+    "h1": "Questions for the workshop"
+   },
+   {
+    "numbered": [
+     "**Direct share target for 2027.** We are at {{fact:rev_direct_share_ytd}} of room revenue for January-November 2026 (OTA {{fact:rev_ota_share_ytd}}). Proposal: 54%. Is that realistic with a channel manager change in Q1?",
+     "**Member rate.** Keep 10% off BAR, or introduce 15% for Gold+ at weekends? (See draft member rate policy.)",
+     "**Overbooking.** Dublin Docklands has walked 22 guests since 01/09. Do we cap overbooking on high-occupancy nights across the estate?",
+     "**Channel manager.** ChannelBridge ends 31/12/2026. Do we support a short extension to avoid a festive migration?",
+     "**YieldPilot renewal.** Contract ends 31/01/2027. Renew for three years with the group displacement module?"
+    ]
+   },
+   {
+    "h1": "Data"
+   },
+   {
+    "table": {
+     "sql": "SELECT brand AS Brand, ROUND(SUM(direct_share * room_revenue_gbp) / SUM(room_revenue_gbp), 3) AS 'Direct share', ROUND(SUM(ota_share * room_revenue_gbp) / SUM(room_revenue_gbp), 3) AS 'OTA share', ROUND(SUM(room_revenue_gbp) / SUM(rooms_available), 2) AS RevPAR FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-10' GROUP BY brand ORDER BY 2 DESC",
+     "format": {
+      "Direct share": "pct",
+      "OTA share": "pct",
+      "RevPAR": "gbp2"
+     },
+     "caption": "Channel share and RevPAR by brand, January-October 2026"
+    }
+   },
+   {
+    "p": "The outcomes of the workshop are recorded in the meeting recap and in the Revenue Strategy 2027 deck."
+   }
+  ]
+ },
+ {
+  "id": "rev-page-rate-codes",
+  "type": "page",
+  "site": "revenue",
+  "news": false,
+  "title": "Rate codes explained",
+  "author": "P043",
+  "created": "2026-06-15",
+  "summary": "A plain-English guide to the rate codes you see in Bookwell, Hostara and YieldPilot - what each one means, who can book it and how it can be cancelled.",
+  "blocks": [
+   {
+    "p": "If you work on a front desk, in reservations or in sales you will see rate codes on every booking. This page explains the ones we use across all Marrigold hotels. The full rules are in the Pricing & Rate Governance Policy."
+   },
+   {
+    "table": {
+     "columns": [
+      "Code",
+      "Name",
+      "Who can book it",
+      "Cancellation"
+     ],
+     "rows": [
+      [
+       "BAR",
+       "Best Available Rate (flexible)",
+       "Anyone, on any channel",
+       "Free until 23:59 the day before (Goldleaf: 48 hours)"
+      ],
+      [
+       "ADV14 / ADV30",
+       "Advance purchase",
+       "Anyone, 14 or 30+ days ahead",
+       "Non-refundable, paid at booking"
+      ],
+      [
+       "GMR",
+       "Garland member rate (10% off BAR)",
+       "Signed-in Garland members, direct only",
+       "As BAR"
+      ],
+      [
+       "BB",
+       "Bed and breakfast package",
+       "Anyone",
+       "As BAR"
+      ],
+      [
+       "L***",
+       "Corporate negotiated rate (e.g. LNVP = Northvale)",
+       "Employees of the account",
+       "Per account agreement"
+      ],
+      [
+       "CRW",
+       "Crew rate",
+       "Airline crew under contract",
+       "Per crew contract"
+      ],
+      [
+       "GRP",
+       "Group rate",
+       "Members of a contracted group",
+       "Per event or group contract"
+      ],
+      [
+       "CMP / HUS",
+       "Complimentary / house use",
+       "Approved by the GM",
+       "Not applicable"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Three things people get wrong"
+   },
+   {
+    "numbered": [
+     "**Member rate on an OTA booking.** It can't happen - the member rate is only on our own channels. If a guest booked through an OTA, they pay the OTA rate.",
+     "**Changing ADV dates.** Advance purchase bookings can't be changed or refunded. If a hotel wants to make a goodwill exception, the GM approves it and records the reason.",
+     "**Corporate codes for friends.** LNR codes are for employees of the company only. If someone books a corporate code without being an employee, charge BAR on arrival in line with the account terms."
+    ]
+   },
+   {
+    "p": "Questions? Ask your cluster revenue manager or post in the Revenue & Distribution Teams channel."
+   }
+  ]
+ }
+]

@@ -1,0 +1,2298 @@
+[
+ {
+  "id": "sal-events-contract-terms-v1",
+  "type": "docx",
+  "title": "Events Contract Terms & Conditions (2023)",
+  "site": "sales",
+  "library": "Event Templates",
+  "category": "Terms & Conditions",
+  "author": "P009",
+  "owner": "P009",
+  "folder": "Contract terms/Superseded",
+  "approved_by": "P004",
+  "created": "2023-01-16",
+  "modified": "2023-01-16",
+  "version": "1.0",
+  "status": "Superseded",
+  "classification": "Internal",
+  "tags": [
+   "contract terms",
+   "attrition",
+   "cancellation",
+   "2023",
+   "superseded"
+  ],
+  "summary": "The 2023 events terms and conditions: 20% attrition, release date by agreement, 50% of the room block on cancellation within 90 days. SUPERSEDED on 01/04/2026 by the 2026 terms but still in some EventSphere templates.",
+  "blocks": [
+   {
+    "callout": "SUPERSEDED. Do not use for new contracts. Replaced by the Events Contract Terms 2026 from 01/04/2026.",
+    "title": "Status"
+   },
+   {
+    "h1": "1. Definitions"
+   },
+   {
+    "p": "'Hotel' means the Marrigold hotel named in the Event Confirmation. 'Client' means the organisation or person signing the Event Confirmation. 'Event' means the meeting, conference, dinner, wedding or other function described in the Event Confirmation, including any bedroom block. 'Contracted Value' means the total of all charges shown in the Event Confirmation."
+   },
+   {
+    "h1": "2. The contract"
+   },
+   {
+    "p": "These terms and the signed Event Confirmation form the whole contract between the Client and Marrigold Hotels UK Ltd (or, at a franchised hotel, the franchise operator named in the Event Confirmation). Changes may be agreed with the events team."
+   },
+   {
+    "h1": "3. Provisional bookings"
+   },
+   {
+    "p": "Provisional bookings are held for 14 days. If the Hotel receives another enquiry for the same space, the Client will be given 48 hours to confirm or release."
+   },
+   {
+    "h1": "4. Prices"
+   },
+   {
+    "p": "Prices include VAT at the rate in force. Room hire, AV and a discretionary service charge of 12.5% may be added to the final account."
+   },
+   {
+    "h1": "5. Bedroom block and release date"
+   },
+   {
+    "p": "The bedroom block is held at the group rate until a release date agreed between the Client and the Hotel. Unused rooms are released at the Hotel's discretion."
+   },
+   {
+    "h1": "6. Attrition"
+   },
+   {
+    "p": "The Client may reduce the bedroom block by up to **20%** of the contracted room nights without charge. Below that level the Client will pay for the shortfall at the group rate."
+   },
+   {
+    "h1": "7. Final numbers"
+   },
+   {
+    "p": "Final numbers must be confirmed 7 days before the Event and will be the minimum charged."
+   },
+   {
+    "h1": "8. Deposits and payment"
+   },
+   {
+    "p": "A deposit of 25% (weddings 30%) is due on signature. The balance is payable on departure or, for account clients, within 30 days of invoice."
+   },
+   {
+    "h1": "9. Cancellation by the Client"
+   },
+   {
+    "p": "If the Client cancels within 90 days of the Event, the Client will pay 50% of the bedroom block value. Catering charges may also be payable at the Hotel's discretion. Cancellations more than 90 days before the Event forfeit the deposit."
+   },
+   {
+    "h1": "10. Dietary requirements and allergens"
+   },
+   {
+    "p": "Please tell us about dietary requirements with your final numbers."
+   },
+   {
+    "h1": "11. Accessibility"
+   },
+   {
+    "p": "Please tell us about any delegates with access needs."
+   },
+   {
+    "h1": "12. Cancellation by the Hotel and force majeure"
+   },
+   {
+    "p": "Neither party is liable for failure to perform caused by events outside its reasonable control. If the Hotel cannot hold the Event, it will offer an alternative Marrigold venue or refund all sums paid."
+   },
+   {
+    "h1": "13. Liability"
+   },
+   {
+    "p": "The Hotel's liability is limited to the Contracted Value, except for death or personal injury caused by negligence or anything else that cannot be limited by law. The Client is responsible for damage caused by its delegates and contractors."
+   },
+   {
+    "h1": "14. Data protection"
+   },
+   {
+    "p": "Delegate lists will be used only for the Event."
+   },
+   {
+    "signature": "P009",
+    "date": "2023-01-16"
+   }
+  ]
+ },
+ {
+  "id": "sal-events-contract-terms-v2",
+  "type": "docx",
+  "title": "Events Contract Terms & Conditions 2026",
+  "site": "sales",
+  "library": "Event Templates",
+  "category": "Terms & Conditions",
+  "author": "P009",
+  "owner": "P009",
+  "folder": "Contract terms",
+  "approved_by": "P004",
+  "modified_by": "P025",
+  "created": "2026-03-20",
+  "modified": "2026-03-27",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Public",
+  "review_date": "2027-03-31",
+  "tags": [
+   "contract terms",
+   "attrition",
+   "cancellation",
+   "release date",
+   "DMCC Act",
+   "allergens",
+   "2026"
+  ],
+  "summary": "The events terms and conditions from 01/04/2026: 10% attrition, release date 30 days before arrival, a three-step cancellation scale (clause 9), 14-day final numbers and all mandatory fees in the headline price.",
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2023-01-16",
+    "by": "P009",
+    "change": "2023 terms."
+   },
+   {
+    "version": "2.0",
+    "date": "2026-03-20",
+    "by": "P025",
+    "change": "Attrition 20% to 10%; fixed release date 30 days before arrival; cancellation scale; final numbers 14 days; DMCC Act price display; allergen, accessibility and data protection clauses."
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "What changed from the 2023 terms"
+   },
+   {
+    "table": {
+     "columns": [
+      "Clause",
+      "2023 terms",
+      "2026 terms"
+     ],
+     "rows": [
+      [
+       "5 Release date",
+       "By agreement",
+       "30 days before arrival"
+      ],
+      [
+       "6 Attrition",
+       "20% without charge",
+       "10% without charge"
+      ],
+      [
+       "7 Final numbers",
+       "7 days before",
+       "14 days before"
+      ],
+      [
+       "8 Balance",
+       "On departure",
+       "14 days before (non-account clients)"
+      ],
+      [
+       "9 Cancellation",
+       "50% of room block within 90 days",
+       "Scale: deposit / 50% / 100% rooms + 75% catering"
+      ],
+      [
+       "4 Prices",
+       "Extras added to final account",
+       "All mandatory charges in the headline price"
+      ],
+      [
+       "10 Allergens",
+       "Tell us with final numbers",
+       "14 days before; severe allergies named"
+      ]
+     ],
+     "caption": "Summary of changes"
+    }
+   },
+   {
+    "callout": "Use these terms for every contract signed from 01/04/2026. EventSphere template 'MG-EVT-2026' contains them; the old template 'MG-EVT-STD' must not be used.",
+    "title": "Effective 01/04/2026"
+   },
+   {
+    "h1": "1. Definitions"
+   },
+   {
+    "p": "'Hotel' means the Marrigold hotel named in the Event Confirmation. 'Client' means the organisation or person signing the Event Confirmation. 'Event' means the meeting, conference, dinner, wedding or other function described in the Event Confirmation, including any bedroom block. 'Contracted Value' means the total of all charges shown in the Event Confirmation."
+   },
+   {
+    "h1": "2. The contract"
+   },
+   {
+    "p": "These terms and the signed Event Confirmation form the whole contract between the Client and Marrigold Hotels UK Ltd (or, at a franchised hotel, the franchise operator named in the Event Confirmation). No change is binding unless confirmed in writing by the Hotel."
+   },
+   {
+    "h1": "3. Provisional bookings"
+   },
+   {
+    "p": "Provisional bookings are held for 7 days. If the Hotel receives another enquiry for the same space, the Client will be given 48 hours to confirm or release."
+   },
+   {
+    "h1": "4. Prices"
+   },
+   {
+    "p": "All prices include VAT at the rate in force and every mandatory charge (room hire, service charge, standard AV and any minimum spend) in the headline price, in line with the Digital Markets, Competition and Consumers Act 2024. Optional extras are shown separately and only charged if the Client chooses them."
+   },
+   {
+    "h1": "5. Bedroom block and release date"
+   },
+   {
+    "p": "The bedroom block is held at the group rate until the **release date, 30 days before arrival**. Rooms not named on the rooming list by the release date return to general sale, but still count towards the Contracted Value for attrition (clause 6)."
+   },
+   {
+    "h1": "6. Attrition"
+   },
+   {
+    "p": "The Client may reduce the bedroom block by up to **10%** of the contracted room nights without charge, provided the reduction is notified in writing before the release date. Below that level, the Client will pay for the shortfall between 90% of the contracted room nights and the room nights actually used, at the group rate. The Hotel will credit any shortfall rooms it resells."
+   },
+   {
+    "h1": "7. Final numbers"
+   },
+   {
+    "p": "Final delegate numbers must be confirmed **14 days** before the Event. The Client will be charged for the confirmed number or the number attending, whichever is higher. Numbers may be reduced by up to 10% between the contract and the final numbers date without charge."
+   },
+   {
+    "h1": "8. Deposits and payment"
+   },
+   {
+    "p": "A deposit of **25%** of the Contracted Value (**30% for weddings**) is due on signature. For clients without a credit account, the balance is due **14 days before** the Event. Clients with an approved credit account are invoiced after the Event and pay within 30 days of the invoice."
+   },
+   {
+    "h1": "9. Cancellation by the Client"
+   },
+   {
+    "p": "If the Client cancels the Event, the following charges apply, as a percentage of the Contracted Value:"
+   },
+   {
+    "table": {
+     "columns": [
+      "Notice given before the Event",
+      "Cancellation charge"
+     ],
+     "rows": [
+      [
+       "More than 180 days",
+       "Deposit retained (25%, weddings 30%)"
+      ],
+      [
+       "180 to 91 days",
+       "50% of the Contracted Value"
+      ],
+      [
+       "90 days or fewer",
+       "100% of the bedroom block value and 75% of catering, room hire and AV"
+      ]
+     ],
+     "caption": "Clause 9 cancellation scale"
+    }
+   },
+   {
+    "p": "The Hotel will credit the Client with the value of any bedrooms and space it resells, less a 10% administration charge."
+   },
+   {
+    "h1": "10. Dietary requirements and allergens"
+   },
+   {
+    "p": "The Client must provide all dietary requirements and allergies **14 days before** the Event. Delegates with a severe allergy must be named individually so the chef can speak to them. All food is prepared in kitchens that handle the 14 major allergens; we cannot guarantee any dish is free from traces. Pre-packed for direct sale (PPDS) items are labelled in line with Natasha's Law."
+   },
+   {
+    "h1": "11. Accessibility"
+   },
+   {
+    "p": "Please tell us about any delegate who needs step-free access, a hearing loop, a BSL interpreter or help to evacuate in an emergency, so we can agree a personal emergency evacuation plan (PEEP)."
+   },
+   {
+    "h1": "12. Cancellation by the Hotel and force majeure"
+   },
+   {
+    "p": "Neither party is liable for failure to perform caused by events outside its reasonable control. If the Hotel cannot hold the Event, it will offer an alternative Marrigold venue or refund all sums paid."
+   },
+   {
+    "h1": "13. Liability"
+   },
+   {
+    "p": "The Hotel's liability is limited to the Contracted Value, except for death or personal injury caused by negligence or anything else that cannot be limited by law. The Client is responsible for damage caused by its delegates and contractors."
+   },
+   {
+    "h1": "14. Data protection"
+   },
+   {
+    "p": "Delegate and rooming lists are processed by the Hotel as a controller for the purpose of the Event and accommodation, in line with the Marrigold privacy notice. Lists must be sent through the secure upload link, not by email, where they contain health or dietary information."
+   },
+   {
+    "signature": "P009",
+    "date": "2026-03-20"
+   }
+  ]
+ },
+ {
+  "id": "sal-northvale-proposal",
+  "type": "docx",
+  "title": "Proposal - Northvale Pharmaceuticals UK Sales Kick-off 2027",
+  "site": "sales",
+  "library": "Proposals & RFPs",
+  "category": "Proposal",
+  "author": "P009",
+  "owner": "P009",
+  "folder": "Northvale Pharmaceuticals",
+  "modified_by": "P025",
+  "created": "2026-04-28",
+  "modified": "2026-05-12",
+  "version": "2.0",
+  "status": "Accepted",
+  "classification": "Confidential",
+  "tags": [
+   "Northvale",
+   "SKO",
+   "proposal",
+   "Manchester Piccadilly",
+   "EV-10001",
+   "conference"
+  ],
+  "summary": "Marrigold's proposal to Northvale Pharmaceuticals for its UK Sales Kick-off at Marrigold Manchester Piccadilly on 09-11/02/2027: theatre plenary, breakouts, gala dinner, a 260-room block for two nights and the 2026 contract terms.",
+  "blocks": [
+   {
+    "p": "Prepared for Helen Marsh, Head of Events & Travel, Northvale Pharmaceuticals UK Ltd. Prepared by Charlotte Beaumont, Director of Sales & Events, with Amelia Chen. Version 2, 12/05/2026."
+   },
+   {
+    "h1": "1. Your event"
+   },
+   {
+    "kv": [
+     [
+      "Event",
+      "Northvale Pharmaceuticals UK Sales Kick-off 2027"
+     ],
+     [
+      "Venue",
+      "Marrigold Manchester Piccadilly"
+     ],
+     [
+      "Dates",
+      "Tuesday 9 - Thursday 11 February 2027"
+     ],
+     [
+      "Delegates",
+      "{{sql:SELECT delegates FROM events WHERE event_id = 'EV-10001'|int}}"
+     ],
+     [
+      "Main room",
+      "Pemberton Ballroom, theatre style with stage and twin screens"
+     ],
+     [
+      "Bedrooms",
+      "{{sql:SELECT room_block FROM events WHERE event_id = 'EV-10001'}} rooms on the nights of 9 and 10 February ({{sql:SELECT room_nights_contracted FROM events WHERE event_id = 'EV-10001'|int}} room nights)"
+     ]
+    ]
+   },
+   {
+    "h1": "2. Why Manchester Piccadilly"
+   },
+   {
+    "bullets": [
+     "The Pemberton Ballroom seats up to {{sql:SELECT max_event_capacity FROM hotels WHERE hotel_id = 'MGH06'|int}} theatre style, so your whole sales force is in one room.",
+     "Five minutes' walk from Piccadilly station, with direct trains from Macclesfield, London and Birmingham.",
+     "Eight breakout rooms on the same floor as the ballroom.",
+     "Your 2026 kick-off feedback asked for faster lunches: we will run three lunch stations instead of one."
+    ]
+   },
+   {
+    "h1": "3. Programme outline"
+   },
+   {
+    "table": {
+     "columns": [
+      "Day",
+      "Time",
+      "Activity",
+      "Space"
+     ],
+     "rows": [
+      [
+       "Tue 9 Feb",
+       "08:00-09:00",
+       "Registration and breakfast",
+       "Pemberton foyer"
+      ],
+      [
+       "Tue 9 Feb",
+       "09:00-17:30",
+       "Plenary and awards",
+       "Pemberton Ballroom"
+      ],
+      [
+       "Tue 9 Feb",
+       "19:30-00:30",
+       "Gala dinner and awards party",
+       "Pemberton Ballroom (reset)"
+      ],
+      [
+       "Wed 10 Feb",
+       "08:30-17:00",
+       "Regional breakouts",
+       "Breakout rooms 1-8"
+      ],
+      [
+       "Thu 11 Feb",
+       "08:30-13:00",
+       "Closing plenary, lunch to go",
+       "Pemberton Ballroom"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Investment"
+   },
+   {
+    "table": {
+     "columns": [
+      "Item",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Day delegate rate (per delegate per day)",
+       "{{sql:SELECT price_per_head_gbp FROM events WHERE event_id = 'EV-10001'|gbp2}}"
+      ],
+      [
+       "Group bedroom rate (per room per night, bed and breakfast)",
+       "{{sql:SELECT group_room_rate_gbp FROM events WHERE event_id = 'EV-10001'|gbp2}}"
+      ],
+      [
+       "Room hire (included in the delegate rate except the gala reset)",
+       "{{sql:SELECT room_hire_gbp FROM events WHERE event_id = 'EV-10001'|gbp}}"
+      ],
+      [
+       "AV package (stage, screens, sound, two technicians)",
+       "{{sql:SELECT av_revenue_gbp FROM events WHERE event_id = 'EV-10001'|gbp}}"
+      ],
+      [
+       "Estimated total contract value",
+       "{{sql:SELECT total_value_gbp FROM events WHERE event_id = 'EV-10001'|gbp}}"
+      ]
+     ],
+     "caption": "All prices include VAT and all mandatory charges"
+    }
+   },
+   {
+    "h1": "5. Terms"
+   },
+   {
+    "p": "The event will be contracted on our Events Contract Terms 2026. In summary: deposit of 25% on signature; attrition of 10% of contracted room nights without charge; release date 30 days before arrival (10 January 2027); final numbers 14 days before; cancellation charges on the clause 9 scale."
+   },
+   {
+    "p": "We have held the space and rooms provisionally until 26 May 2026."
+   },
+   {
+    "signature": "P009",
+    "date": "2026-05-12"
+   }
+  ]
+ },
+ {
+  "id": "sal-northvale-contract-scan",
+  "type": "scan",
+  "title": "Signed Event Confirmation - Northvale SKO (signature page)",
+  "site": "sales",
+  "library": "Event Contracts & BEOs",
+  "category": "Contract",
+  "author": "P025",
+  "owner": "P025",
+  "folder": "Northvale Pharmaceuticals",
+  "created": "2026-06-18",
+  "quality": "good",
+  "letterhead": true,
+  "classification": "Confidential",
+  "tags": [
+   "Northvale",
+   "contract",
+   "signed",
+   "EV-10001",
+   "scan"
+  ],
+  "summary": "Scanned signature page of the Event Confirmation for the Northvale Sales Kick-off (EV-10001), signed 18/06/2026 by Northvale and Marrigold. Image only - not searchable until OCR'd.",
+  "blocks": [
+   {
+    "h2": "Event Confirmation EV-10001 - schedule and signatures"
+   },
+   {
+    "form": [
+     [
+      "Client",
+      "Northvale Pharmaceuticals UK Ltd"
+     ],
+     [
+      "Event",
+      "UK Sales Kick-off 2027"
+     ],
+     [
+      "Hotel",
+      "Marrigold Manchester Piccadilly"
+     ],
+     [
+      "Dates",
+      "09/02/2027 - 11/02/2027"
+     ],
+     [
+      "Bedroom block",
+      "{{sql:SELECT room_block FROM events WHERE event_id = 'EV-10001'}} rooms x 2 nights (9 and 10 Feb)"
+     ],
+     [
+      "Group rate",
+      "{{sql:SELECT group_room_rate_gbp FROM events WHERE event_id = 'EV-10001'|gbp2}} B&B"
+     ],
+     [
+      "Attrition",
+      "{{sql:SELECT attrition_pct FROM events WHERE event_id = 'EV-10001'}}% (clause 6)"
+     ],
+     [
+      "Release date",
+      "10/01/2027"
+     ],
+     [
+      "Deposit",
+      "{{sql:SELECT deposit_pct FROM events WHERE event_id = 'EV-10001'}}% on signature - PAID"
+     ]
+    ],
+    "ink": "blue"
+   },
+   {
+    "checks": [
+     [
+      "Client has received the Events Contract Terms 2026",
+      true
+     ],
+     [
+      "Delegate list to be sent via secure upload link",
+      true
+     ],
+     [
+      "Severe allergies to be named 14 days before",
+      true
+     ]
+    ]
+   },
+   {
+    "signature": "P009",
+    "date": "2026-06-18"
+   },
+   {
+    "hand": "Signed for Northvale: H. Marsh, Head of Events & Travel  18/06/26",
+    "ink": "blue"
+   },
+   {
+    "stamp": "Received",
+    "date": "2026-06-19"
+   },
+   {
+    "hand": "Deposit rec'd 22/06 - AC",
+    "ink": "red"
+   }
+  ]
+ },
+ {
+  "id": "sal-northvale-attrition-calc",
+  "type": "xlsx",
+  "title": "Northvale SKO - Attrition Liability Calculator",
+  "site": "sales",
+  "library": "Event Contracts & BEOs",
+  "category": "Analysis",
+  "author": "P025",
+  "owner": "P025",
+  "folder": "Northvale Pharmaceuticals",
+  "created": "2026-11-23",
+  "modified": "2026-11-23",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "Northvale",
+   "attrition",
+   "EV-10001",
+   "room block",
+   "liability"
+  ],
+  "summary": "Workbook used to answer Northvale's request to release 60 rooms a night from the SKO block: contract figures, attrition floor ({{fact:sal_northvale_floor}} room nights) and the charge for each release option ({{fact:sal_northvale_release_liability}} for 60 a night).",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Northvale Sales Kick-off, EV-10001, Marrigold Manchester Piccadilly, 09-11/02/2027.",
+     "Request received 23/11/2026 from Helen Marsh: release 60 rooms per night (120 room nights) at no charge.",
+     "Contract on the 2026 terms: attrition 10% of contracted room nights; release date 10/01/2027.",
+     "Floor = contracted room nights x 90% = {{fact:sal_northvale_floor}}. Free release = {{fact:sal_northvale_free_release}} room nights (26 a night).",
+     "Charge = shortfall below the floor x group rate. 60 a night: {{fact:sal_northvale_release_liability}}.",
+     "Options sent to the client 27/11/2026; recommended option (c): charge waived if Northvale books 68+ room nights for its Customer Forum at Bankside (EV-10405) by 31/12/2026."
+    ]
+   },
+   {
+    "name": "Contract",
+    "sql": "SELECT event_id AS 'Event', client_name AS Client, hotel_name AS Hotel, event_date AS 'First day', event_days AS Days, delegates AS Delegates, room_block AS 'Rooms per night', room_nights_contracted AS 'Contracted room nights', group_room_rate_gbp AS 'Group rate', attrition_pct AS 'Attrition %', rooms_picked_up AS 'Room nights on rooming list', contract_signed_date AS 'Signed', deposit_pct AS 'Deposit %', total_value_gbp AS 'Contract value' FROM events WHERE event_id = 'EV-10001'",
+    "format": {
+     "Group rate": "gbp2",
+     "Contract value": "gbp"
+    }
+   },
+   {
+    "name": "Release options",
+    "sql": "WITH e AS (SELECT room_nights_contracted AS c, CAST(room_nights_contracted * (100 - attrition_pct) / 100.0 AS INTEGER) AS f, group_room_rate_gbp AS r FROM events WHERE event_id = 'EV-10001'), o(n) AS (VALUES (0), (20), (26), (40), (60), (80)) SELECT n AS 'Release per night', n * 2 AS 'Room nights released', c - n * 2 AS 'Block after release', f AS 'Attrition floor', MAX(0, f - (c - n * 2)) AS 'Shortfall (room nights)', MAX(0, f - (c - n * 2)) * r AS 'Attrition charge' FROM e, o ORDER BY n",
+    "format": {
+     "Attrition charge": "gbp"
+    },
+    "chart": {
+     "type": "column",
+     "cat_col": "Release per night",
+     "val_cols": [
+      "Attrition charge"
+     ],
+     "title": "Attrition charge by rooms released per night"
+    }
+   },
+   {
+    "name": "Other Northvale events",
+    "sql": "SELECT event_id AS 'Event', hotel_name AS Hotel, event_name AS 'Event name', event_date AS Date, delegates AS Delegates, room_block AS 'Rooms per night', status AS Status, total_value_gbp AS Value FROM events WHERE account_id = 'CA001' AND event_date >= '2026-09-01' ORDER BY event_date",
+    "format": {
+     "Value": "gbp"
+    }
+   }
+  ]
+ },
+ {
+  "id": "sal-account-plan-fenmoor",
+  "type": "docx",
+  "title": "Account Plan - Fenmoor Insurance plc",
+  "site": "sales",
+  "library": "Account Plans",
+  "category": "Account Plan",
+  "author": "P044",
+  "owner": "P044",
+  "folder": "Fenmoor Insurance",
+  "approved_by": "P009",
+  "created": "2026-01-15",
+  "modified": "2026-11-24",
+  "version": "3.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "Fenmoor",
+   "account plan",
+   "at risk",
+   "Leeds",
+   "key account",
+   "retention"
+  ],
+  "summary": "Account plan for Fenmoor Insurance, Marrigold's main corporate account at Leeds City, now At risk after repeated cleanliness complaints: performance, relationship map, risks and the retention plan up to the 2027 programme decision.",
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2026-01-15",
+    "by": "P044",
+    "change": "2026 account plan."
+   },
+   {
+    "version": "2.0",
+    "date": "2026-07-02",
+    "by": "P044",
+    "change": "Status changed to At risk after the June complaint."
+   },
+   {
+    "version": "3.0",
+    "date": "2026-11-24",
+    "by": "P044",
+    "change": "Retention plan after the November complaint and the 13/11 meeting."
+   }
+  ],
+  "blocks": [
+   {
+    "h1": "1. Account snapshot"
+   },
+   {
+    "table": {
+     "sql": "SELECT company_name AS Account, sector AS Sector, hq_city AS 'Head office', contact_name AS 'Main contact', contact_role AS Role, account_manager AS 'Account director', lnr_london_gbp AS 'London LNR', lnr_regional_gbp AS 'Regional LNR', room_nights_2025 AS 'Room nights 2025', room_nights_target_2026 AS 'Target 2026', room_nights_ytd_2026 AS 'YTD 2026', rfp_2027_status AS '2027 status' FROM corporate_accounts WHERE account_id = 'CA006'",
+     "format": {
+      "London LNR": "gbp",
+      "Regional LNR": "gbp"
+     }
+    }
+   },
+   {
+    "p": "Fenmoor is a Leeds-headquartered insurer and the largest corporate account at Marrigold Leeds City. It has booked {{fact:sal_fenmoor_rn_ytd}} room nights this year against a target of {{fact:sal_fenmoor_rn_target}}. The shortfall is almost entirely Leeds since June, when Fenmoor started steering underwriters to a competitor for overnight stays."
+   },
+   {
+    "h1": "2. What has gone wrong"
+   },
+   {
+    "numbered": [
+     "June 2026: first complaint from Adam Pickering (Procurement Lead - Travel) after two underwriters found dirty bathrooms.",
+     "September 2026: Leeds City failed its brand audit (cleanliness section 62.5).",
+     "November 2026: second complaint - hair in the bath and a used towel in one room, a room not serviced in another (stays on 3 and 4 November). Fenmoor's procurement team put the 2027 hotel programme out to review."
+    ]
+   },
+   {
+    "p": "Underneath both complaints is the housekeeping outsourcing at Leeds: since 20/05/2026 the hotel has logged {{fact:gst_leeds_clean_cases_since_may}} cleanliness cases."
+   },
+   {
+    "h1": "3. Relationship map"
+   },
+   {
+    "table": {
+     "columns": [
+      "Fenmoor",
+      "Role",
+      "View of Marrigold",
+      "Marrigold owner"
+     ],
+     "rows": [
+      [
+       "Adam Pickering",
+       "Procurement Lead - Travel",
+       "Frustrated; wants evidence, not promises",
+       "Hamish Grant"
+      ],
+      [
+       "Head of Facilities",
+       "Owns the Christmas party",
+       "Positive about the events team",
+       "Matt Robertson (Leeds events)"
+      ],
+      [
+       "Chief Operating Officer",
+       "Signs off the 2027 programme",
+       "Unknown - not met",
+       "Marcus Delaney-Shaw"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Retention plan"
+   },
+   {
+    "actions": [
+     {
+      "action": "Meet Adam Pickering with Rachel Whitcombe (done 13/11 - apology accepted, walk-round agreed)",
+      "owner": "P044",
+      "due": "2026-11-13",
+      "status": "Done"
+     },
+     {
+      "action": "Named housekeeping supervisor and Marrigold-manager inspection for every Fenmoor room",
+      "owner": "P022",
+      "due": "2026-11-16",
+      "status": "In place"
+     },
+     {
+      "action": "Pre-party walk-round of rooms and function suite with Adam",
+      "owner": "P022",
+      "due": "2026-12-07",
+      "status": "Booked"
+     },
+     {
+      "action": "Fenmoor Christmas party at Leeds City (EV-10008) - flawless delivery",
+      "owner": "P022",
+      "due": "2026-12-11",
+      "status": "Open"
+     },
+     {
+      "action": "Share the re-audit result with Adam once received",
+      "owner": "P044",
+      "due": "2026-12-15",
+      "status": "Open"
+     },
+     {
+      "action": "2027 proposal: hold the 2026 Leeds rate for 2027 if Fenmoor renews",
+      "owner": "P044",
+      "due": "2026-12-18",
+      "status": "Open"
+     },
+     {
+      "action": "Request a meeting with Fenmoor's COO (Marcus)",
+      "owner": "P004",
+      "due": "2027-01-15",
+      "status": "Open"
+     }
+    ]
+   },
+   {
+    "h1": "5. Fenmoor events"
+   },
+   {
+    "table": {
+     "sql": "SELECT event_id AS Event, hotel_name AS Hotel, event_name AS 'Event name', event_date AS Date, delegates AS Delegates, room_block AS Rooms, status AS Status FROM events WHERE account_id = 'CA006' AND event_date >= '2026-01-01' ORDER BY event_date"
+    }
+   },
+   {
+    "h1": "6. What would make us lose it"
+   },
+   {
+    "bullets": [
+     "Any cleanliness problem at the Christmas party on 11/12.",
+     "A second failed re-audit on 08/12.",
+     "Offering a rate cut instead of fixing the product - Adam has said explicitly that rate is not the issue."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sal-account-plan-kestrel",
+  "type": "docx",
+  "title": "Account Plan - Kestrel Aviation Services",
+  "site": "sales",
+  "library": "Account Plans",
+  "category": "Account Plan",
+  "author": "P009",
+  "owner": "P009",
+  "folder": "Kestrel Aviation",
+  "approved_by": "P004",
+  "created": "2026-02-03",
+  "modified": "2026-11-18",
+  "version": "2.1",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "Kestrel",
+   "crew",
+   "account plan",
+   "Heathrow",
+   "Manchester Airport",
+   "rate negotiation"
+  ],
+  "summary": "Account plan for Kestrel Aviation Services, Marrigold's largest account by room nights (crew accommodation at Heathrow and Manchester Airport), and the negotiating position for the 2027 crew rate review.",
+  "blocks": [
+   {
+    "h1": "1. Snapshot"
+   },
+   {
+    "table": {
+     "sql": "SELECT company_name AS Account, contact_name AS Contact, contact_role AS Role, account_manager AS 'Account manager', lnr_london_gbp AS 'Crew rate Heathrow', lnr_regional_gbp AS 'Crew rate Manchester Airport', room_nights_2025 AS '2025', room_nights_target_2026 AS 'Target 2026', room_nights_ytd_2026 AS 'YTD 2026', rfp_2027_status AS Status FROM corporate_accounts WHERE account_id = 'CA005'",
+     "format": {
+      "Crew rate Heathrow": "gbp",
+      "Crew rate Manchester Airport": "gbp"
+     }
+    }
+   },
+   {
+    "h1": "2. How the account works"
+   },
+   {
+    "bullets": [
+     "Kestrel rosters crews on short-haul rotations and needs rooms near Heathrow and Manchester Airport 365 nights a year.",
+     "A contracted allocation per night (12 rooms a night at Heathrow in 2026) at a fixed crew rate, room-only, with blackout-free last-room availability.",
+     "Crew rooms are on dedicated quiet floors with blackout curtains and a 24-hour grab-and-go breakfast.",
+     "Joanne Vickers asks for extra rooms at short notice when new rotations start (for example the Lisbon rotation from 7 December - request in the reservations mailbox on 23/11)."
+    ]
+   },
+   {
+    "h1": "3. 2027 negotiation"
+   },
+   {
+    "p": "Kestrel's procurement team has asked for an 8% cut to the crew rate for 2027, citing a competitor near Heathrow. Heathrow is running above 85% occupancy, so every crew room displaces a transient guest paying more."
+   },
+   {
+    "table": {
+     "columns": [
+      "Option",
+      "Crew rate change",
+      "Kestrel commits to",
+      "View"
+     ],
+     "rows": [
+      [
+       "A",
+       "-8%",
+       "No change",
+       "Reject - below the crew floor"
+      ],
+      [
+       "B",
+       "-3%",
+       "13,000 room nights across both hotels",
+       "Recommended"
+      ],
+      [
+       "C",
+       "Hold",
+       "Add Manchester Airport breakfast at no charge",
+       "Fallback"
+      ]
+     ],
+     "caption": "Options agreed with the CCO on 18/11/2026"
+    }
+   },
+   {
+    "h1": "4. Risks"
+   },
+   {
+    "bullets": [
+     "Losing Kestrel would leave about 30 rooms a night to resell at Heathrow in winter.",
+     "Crew and transient guests mixing on the same floors drove two noise complaints in 2026.",
+     "The crew contract is separate from LNR loading - do not load a CRW code as an LNR."
+    ]
+   },
+   {
+    "h1": "5. Next steps"
+   },
+   {
+    "actions": [
+     {
+      "action": "Present option B to Kestrel procurement",
+      "owner": "P009",
+      "due": "2026-12-04",
+      "status": "Open"
+     },
+     {
+      "action": "Confirm the extra Lisbon rotation rooms from 07/12",
+      "owner": "P024",
+      "due": "2026-11-25",
+      "status": "Done"
+     },
+     {
+      "action": "Agree the 2027 contract and load CRW codes",
+      "owner": "P009",
+      "due": "2026-12-18",
+      "status": "Open"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sal-playbook",
+  "type": "docx",
+  "title": "Sales & Events Playbook",
+  "site": "sales",
+  "library": "Sales Playbook",
+  "category": "Guide",
+  "author": "P009",
+  "owner": "P009",
+  "folder": "Playbook",
+  "approved_by": "P004",
+  "modified_by": "P025",
+  "created": "2024-01-08",
+  "modified": "2026-04-14",
+  "version": "4.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "sales playbook",
+   "qualification",
+   "RFP",
+   "displacement",
+   "contracts",
+   "BEO",
+   "EventSphere"
+  ],
+  "summary": "How the Sales & Events team wins and delivers business: qualifying enquiries, responding to RFPs, displacement checks, pricing authority, contracting on the 2026 terms, handover to hotel events teams and the BEO timeline.",
+  "blocks": [
+   {
+    "h1": "1. How we sell"
+   },
+   {
+    "p": "We sell meetings, events, weddings and group accommodation for every Marrigold hotel, and corporate and agency accounts for the whole portfolio. Our job is to win the right business at the right price and hand it over so well that the hotel can deliver it without a phone call."
+   },
+   {
+    "h1": "2. Qualify every enquiry (within 4 working hours)"
+   },
+   {
+    "table": {
+     "columns": [
+      "Question",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Dates and flexibility",
+       "Shoulder dates can unlock a better rate"
+      ],
+      [
+       "Numbers and room block",
+       "Drives the displacement check and space"
+      ],
+      [
+       "Budget per head",
+       "Tells us which package and venue"
+      ],
+      [
+       "Decision-maker and timeline",
+       "Avoids proposals that sit for weeks"
+      ],
+      [
+       "Previous venue and why they're moving",
+       "Tells us what to fix or beat"
+      ],
+      [
+       "Access, dietary and safeguarding needs",
+       "Early warning for the hotel"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Displacement and pricing authority"
+   },
+   {
+    "bullets": [
+     "Run the YieldPilot displacement check before quoting any group of 10+ rooms.",
+     "Groups over 50 rooms a night need the Director of Sales & Events and the cluster revenue manager.",
+     "Day delegate rates below the hotel's minimum need the Director of Sales & Events.",
+     "Never offer free room hire, AV or upgrades without recording the value in EventSphere."
+    ]
+   },
+   {
+    "h1": "4. Responding to RFPs"
+   },
+   {
+    "numbered": [
+     "Log the RFP in EventSphere the day it arrives, with the deadline.",
+     "Use the RFP response template; never start from an old response (old ones contain old terms).",
+     "Check rates with revenue and corporate LNR floors with the CCO if needed.",
+     "Second reader for anything over £50,000 or any key account.",
+     "Submit before the deadline - late responses lose."
+    ]
+   },
+   {
+    "h1": "5. Contracting"
+   },
+   {
+    "callout": "From 01/04/2026 every contract must use the Events Contract Terms 2026 (EventSphere template MG-EVT-2026). Contracts still going out with 15% or 20% attrition are using the old template and must be corrected.",
+    "title": "2026 terms only"
+   },
+   {
+    "p": "Contracts are signed by the client before any space or rooms are confirmed. Deposits are chased at 7 days and the booking released at 14 days if unpaid (with the Director's approval)."
+   },
+   {
+    "h1": "6. Handover and BEOs"
+   },
+   {
+    "table": {
+     "columns": [
+      "When",
+      "What",
+      "Who"
+     ],
+     "rows": [
+      [
+       "On contract",
+       "Handover call with the hotel events manager",
+       "Sales owner"
+      ],
+      [
+       "30 days before",
+       "Release date for the room block (2026 terms)",
+       "Sales owner and reservations"
+      ],
+      [
+       "21 days before",
+       "Draft BEO shared with the client",
+       "Hotel events manager"
+      ],
+      [
+       "14 days before",
+       "Final numbers, dietary list and allergies; BEO issued",
+       "Hotel events manager"
+      ],
+      [
+       "7 days before",
+       "BEO meeting with chef, banqueting, AV, front office",
+       "Hotel events manager"
+      ],
+      [
+       "After the event",
+       "Final account within 5 working days; feedback call",
+       "Sales owner"
+      ]
+     ],
+     "caption": "Event timeline"
+    }
+   },
+   {
+    "h1": "7. Hygiene"
+   },
+   {
+    "bullets": [
+     "Every enquiry, proposal and contract lives in EventSphere - not in personal inboxes.",
+     "Dietary and delegate lists with health information go through the secure upload link, never by email.",
+     "Lost business is recorded with a reason; we review lost reasons quarterly."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sal-rfp-template",
+  "type": "docx",
+  "title": "RFP Response Template",
+  "site": "sales",
+  "library": "Event Templates",
+  "category": "Template",
+  "author": "P025",
+  "owner": "P025",
+  "folder": "Templates",
+  "approved_by": "P009",
+  "created": "2024-02-01",
+  "modified": "2026-04-14",
+  "version": "3.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "RFP",
+   "template",
+   "proposal",
+   "corporate",
+   "group"
+  ],
+  "summary": "Standard structure and wording for responding to corporate and group RFPs, with the sections every response must cover and guidance in square brackets.",
+  "blocks": [
+   {
+    "p": "[Delete all guidance in square brackets before sending. Save the final response in the Proposals & RFPs library in the client's folder.]"
+   },
+   {
+    "h1": "1. Executive summary"
+   },
+   {
+    "p": "[Three to five sentences: what the client asked for, the hotels we propose, the headline rate or package and the one reason we are the right choice. Use the client's own words from the RFP.]"
+   },
+   {
+    "h1": "2. Our understanding of your requirements"
+   },
+   {
+    "bullets": [
+     "[Dates, numbers, locations]",
+     "[Must-haves from the RFP, in the client's order]",
+     "[Anything we think they've missed - e.g. accessibility, travel times]"
+    ]
+   },
+   {
+    "h1": "3. Proposed hotels"
+   },
+   {
+    "table": {
+     "columns": [
+      "Hotel",
+      "Why",
+      "Rooms",
+      "Meeting space"
+     ],
+     "rows": [
+      [
+       "[Hotel name]",
+       "[One line]",
+       "[Rooms offered]",
+       "[Main room and capacity]"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Rates and packages"
+   },
+   {
+    "p": "[All rates must include VAT and every mandatory charge (DMCC Act 2024). Show the room rate, the day delegate rate and what is included. State the validity of the offer.]"
+   },
+   {
+    "h1": "5. Terms"
+   },
+   {
+    "p": "This proposal is subject to our Events Contract Terms 2026, including 10% attrition, a release date 30 days before arrival and the cancellation scale in clause 9. [Never quote the 2023 terms. Any variation needs the Director of Sales & Events.]"
+   },
+   {
+    "h1": "6. Sustainability, accessibility and safety"
+   },
+   {
+    "bullets": [
+     "[Energy and waste figures for the proposed hotels if asked]",
+     "[Accessible rooms and step-free access]",
+     "[Allergen management: 14 allergens, named severe allergies, PPDS labelling]"
+    ]
+   },
+   {
+    "h1": "7. Your team"
+   },
+   {
+    "p": "[Name the sales owner, the hotel events manager and an escalation contact.]"
+   },
+   {
+    "h1": "8. Next steps"
+   },
+   {
+    "p": "[Site visit offer, decision date, provisional hold expiry.]"
+   }
+  ]
+ },
+ {
+  "id": "sal-pipeline-report",
+  "type": "xlsx",
+  "title": "Event Pipeline Report - November 2026",
+  "site": "sales",
+  "library": "Proposals & RFPs",
+  "category": "Report",
+  "author": "P025",
+  "owner": "P025",
+  "folder": "Pipeline",
+  "created": "2026-11-30",
+  "modified": "2026-11-30",
+  "version": "Nov 2026",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "pipeline",
+   "events",
+   "booked value",
+   "lost",
+   "forecast"
+  ],
+  "summary": "Monthly event pipeline: events booked, booked value, open pipeline, lost and cancelled by month from January 2025 to June 2027, plus the open pipeline by hotel and status.",
+  "sheets": [
+   {
+    "name": "By month",
+    "sql": "SELECT month AS Month, events_booked AS 'Events booked', booked_value_gbp AS 'Booked value', pipeline_events AS 'Pipeline events', pipeline_value_gbp AS 'Pipeline value', lost AS Lost, cancelled AS Cancelled FROM events_monthly ORDER BY month",
+    "format": {
+     "Booked value": "gbp",
+     "Pipeline value": "gbp"
+    },
+    "chart": {
+     "type": "column",
+     "cat_col": "Month",
+     "val_cols": [
+      "Booked value",
+      "Pipeline value"
+     ],
+     "title": "Booked and pipeline value by event month"
+    }
+   },
+   {
+    "name": "Open pipeline",
+    "sql": "SELECT status AS Status, COUNT(*) AS Events, SUM(delegates) AS Delegates, ROUND(SUM(total_value_gbp)) AS Value FROM events WHERE event_date > '2026-11-30' AND status IN ('Enquiry', 'Provisional', 'Contract sent', 'Confirmed') GROUP BY status ORDER BY 4 DESC",
+    "format": {
+     "Value": "gbp"
+    },
+    "totals": [
+     "Events",
+     "Delegates",
+     "Value"
+    ]
+   },
+   {
+    "name": "By hotel",
+    "sql": "SELECT hotel_name AS Hotel, SUM(status = 'Confirmed') AS Confirmed, SUM(status IN ('Provisional', 'Contract sent')) AS 'Provisional / contract sent', SUM(status = 'Enquiry') AS Enquiries, ROUND(SUM(CASE WHEN status = 'Confirmed' THEN total_value_gbp ELSE 0 END)) AS 'Confirmed value' FROM events WHERE event_date > '2026-11-30' GROUP BY hotel_name ORDER BY 5 DESC",
+    "format": {
+     "Confirmed value": "gbp"
+    }
+   },
+   {
+    "name": "Lost reasons",
+    "columns": [
+     "Reason (EventSphere)",
+     "Share of lost events, 2026"
+    ],
+    "rows": [
+     [
+      "Price",
+      "38%"
+     ],
+     [
+      "Availability / dates",
+      "24%"
+     ],
+     [
+      "Chose another city",
+      "14%"
+     ],
+     [
+      "Event cancelled by client",
+      "12%"
+     ],
+     [
+      "No response",
+      "12%"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sal-wedding-brochure",
+  "type": "pdf",
+  "title": "Weddings at Kilbride Abbey",
+  "site": "sales",
+  "library": "Event Templates",
+  "category": "Brochure",
+  "author": "P009",
+  "owner": "P009",
+  "folder": "Brochures",
+  "created": "2026-01-20",
+  "modified": "2026-09-01",
+  "version": "2027",
+  "status": "Published",
+  "classification": "Public",
+  "tags": [
+   "weddings",
+   "Kilbride Abbey",
+   "brochure",
+   "Goldleaf",
+   "Ireland",
+   "EUR"
+  ],
+  "summary": "Wedding brochure for Kilbride Abbey (Goldleaf Collection, Co. Wicklow): venues, packages and 2027 prices in euros, accommodation for guests and how to book.",
+  "blocks": [
+   {
+    "h1": "Weddings at Kilbride Abbey"
+   },
+   {
+    "p": "A twelfth-century abbey, a walled garden and the Wicklow hills behind you. Kilbride Abbey has hosted weddings for three hundred years; we would love to host yours."
+   },
+   {
+    "h2": "Our spaces"
+   },
+   {
+    "table": {
+     "columns": [
+      "Space",
+      "Ceremony",
+      "Wedding breakfast",
+      "Evening reception"
+     ],
+     "rows": [
+      [
+       "The Cloister Garden",
+       "160",
+       "-",
+       "-"
+      ],
+      [
+       "The Long Hall",
+       "120",
+       "140",
+       "200"
+      ],
+      [
+       "The Orangery",
+       "60",
+       "60",
+       "80"
+      ],
+      [
+       "The Library (civil ceremonies)",
+       "40",
+       "-",
+       "-"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "2027 packages (prices in EUR, per guest, including VAT)"
+   },
+   {
+    "table": {
+     "columns": [
+      "Package",
+      "Includes",
+      "Price (EUR)"
+     ],
+     "rows": [
+      [
+       "Abbey Classic",
+       "Drinks reception, three-course wedding breakfast, half a bottle of wine, toast",
+       "EUR 115"
+      ],
+      [
+       "Garden Room",
+       "Classic plus canapés, upgraded wine, evening buffet",
+       "EUR 145"
+      ],
+      [
+       "Grand Abbey",
+       "Garden Room plus champagne reception, four courses, late bar to 01:00",
+       "EUR 185"
+      ]
+     ],
+     "caption": "Minimum numbers: 60 adults (Saturday), 40 (other days). Children 4-12 half price."
+    }
+   },
+   {
+    "h2": "Staying with us"
+   },
+   {
+    "bullets": [
+     "The bridal suite is complimentary for the couple on the wedding night.",
+     "A block of up to 40 rooms for guests at a preferential rate, released 30 days before the wedding.",
+     "Garland members earn points on every room."
+    ]
+   },
+   {
+    "h2": "Good to know"
+   },
+   {
+    "bullets": [
+     "A deposit of 30% secures your date; the balance is due 14 days before.",
+     "Our chef will meet anyone with a severe allergy before the day.",
+     "Step-free access to all wedding spaces; an accessible ground-floor suite is available.",
+     "Bring your own band and cake - no corkage on the cake; a supplier list is available."
+    ]
+   },
+   {
+    "p": "To book a visit, contact events@marrigoldhotels.co.uk or call Amir Wilson, Events Manager, at the Abbey."
+   }
+  ]
+ },
+ {
+  "id": "sal-conference-pack",
+  "type": "pdf",
+  "title": "Meetings & Events Capacity Guide",
+  "site": "sales",
+  "library": "Event Templates",
+  "category": "Brochure",
+  "author": "P025",
+  "owner": "P025",
+  "folder": "Brochures",
+  "created": "2026-02-10",
+  "modified": "2026-10-01",
+  "version": "2026/27",
+  "status": "Published",
+  "classification": "Public",
+  "tags": [
+   "meetings",
+   "capacity",
+   "conference",
+   "venues",
+   "brochure"
+  ],
+  "summary": "Capacity guide for every Marrigold hotel with meeting space: bedrooms, meeting space and the maximum capacity by room layout, plus how to enquire.",
+  "blocks": [
+   {
+    "h1": "Meet at Marrigold"
+   },
+   {
+    "p": "From a board meeting for eight at The Wharton to a sales conference for several hundred in Manchester, our hotels across the UK and Ireland have a space for it. All capacities below are for the largest room at each hotel."
+   },
+   {
+    "table": {
+     "sql": "SELECT hotel_name AS Hotel, city AS City, rooms AS Bedrooms, meeting_space_sqm AS 'Meeting space (sq m)', max_event_capacity AS Theatre, CAST(max_event_capacity * 0.5 AS INTEGER) AS Classroom, CAST(max_event_capacity * 0.65 AS INTEGER) AS 'Banquet rounds', CAST(max_event_capacity * 0.55 AS INTEGER) AS Cabaret FROM hotels WHERE max_event_capacity >= 40 ORDER BY max_event_capacity DESC",
+     "caption": "Largest room capacity by layout"
+    }
+   },
+   {
+    "h2": "Day delegate rate includes"
+   },
+   {
+    "bullets": [
+     "Main meeting room and standard AV (screen, projector, flipcharts, Wi-Fi)",
+     "Arrival coffee and two refreshment breaks",
+     "Two-course working lunch or a lunch buffet",
+     "A dedicated event coordinator"
+    ]
+   },
+   {
+    "h2": "Enquiries"
+   },
+   {
+    "p": "events@marrigoldhotels.co.uk. All prices we quote include VAT and every mandatory charge."
+   }
+  ]
+ },
+ {
+  "id": "sal-christmas-parties",
+  "type": "pptx",
+  "title": "Festive Party Sales 2026",
+  "site": "sales",
+  "library": "Proposals & RFPs",
+  "category": "Report",
+  "author": "P009",
+  "owner": "P009",
+  "folder": "Festive 2026",
+  "created": "2026-11-20",
+  "modified": "2026-11-27",
+  "version": "1.1",
+  "status": "Final",
+  "classification": "Internal",
+  "tags": [
+   "festive",
+   "Christmas parties",
+   "gala dinners",
+   "sales",
+   "2026"
+  ],
+  "summary": "Festive season sales update: Christmas parties and gala dinners booked for November 2026 to January 2027 against last season, by hotel, with the remaining dates to sell.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Festive Party Sales 2026",
+    "subtitle": "Christmas parties and gala dinners, November-January",
+    "meta": "Sales & Events - 27/11/2026"
+   },
+   {
+    "layout": "kpis",
+    "title": "Season so far",
+    "kpis": [
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM events WHERE event_type IN ('Christmas party', 'Gala dinner') AND status IN ('Confirmed', 'Completed') AND event_date BETWEEN '2026-11-01' AND '2027-01-31'|int}}",
+      "label": "Festive events 2026/27"
+     },
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM events WHERE event_type IN ('Christmas party', 'Gala dinner') AND status IN ('Confirmed', 'Completed') AND event_date BETWEEN '2025-11-01' AND '2026-01-31'|int}}",
+      "label": "Festive events 2025/26"
+     },
+     {
+      "value": "{{sql:SELECT SUM(total_value_gbp) FROM events WHERE event_type IN ('Christmas party', 'Gala dinner') AND status IN ('Confirmed', 'Completed') AND event_date BETWEEN '2026-11-01' AND '2027-01-31'|gbp}}",
+      "label": "Value 2026/27"
+     },
+     {
+      "value": "{{sql:SELECT SUM(delegates) FROM events WHERE event_type IN ('Christmas party', 'Gala dinner') AND status IN ('Confirmed', 'Completed') AND event_date BETWEEN '2026-11-01' AND '2027-01-31'|int}}",
+      "label": "Guests 2026/27"
+     }
+    ],
+    "notes": "Our best festive season on record by number and value. Mostly corporate gala dinners, which have replaced the old shared-party nights."
+   },
+   {
+    "layout": "table",
+    "title": "Festive bookings by hotel",
+    "table": {
+     "sql": "SELECT hotel_name AS Hotel, COUNT(*) AS Events, SUM(delegates) AS Guests, ROUND(SUM(total_value_gbp)) AS Value FROM events WHERE event_type IN ('Christmas party', 'Gala dinner') AND status IN ('Confirmed', 'Completed') AND event_date BETWEEN '2026-11-01' AND '2027-01-31' GROUP BY hotel_name ORDER BY 4 DESC",
+     "format": {
+      "Value": "gbp"
+     }
+    }
+   },
+   {
+    "layout": "table",
+    "title": "December and January festive events",
+    "table": {
+     "sql": "SELECT event_date AS Date, hotel_name AS Hotel, client_name AS Client, delegates AS Guests, status AS Status FROM events WHERE event_type IN ('Christmas party', 'Gala dinner') AND status IN ('Confirmed', 'Completed') AND event_date BETWEEN '2026-12-01' AND '2027-01-31' ORDER BY event_date"
+    },
+    "notes": "Fenmoor at Leeds on 11/12 is the one to watch - see the Fenmoor account plan."
+   },
+   {
+    "layout": "bullets",
+    "title": "What's left to sell",
+    "bullets": [
+     "Midweek dates in the week of 14/12 in Leeds, Liverpool and Belfast",
+     "January 'after-party' dinners for companies who missed December",
+     "Bloom and Calendula hotels: small team dinners for 10-30"
+    ],
+    "notes": "Push via Hamish's corporate list and the Garland business members email."
+   }
+  ]
+ },
+ {
+  "id": "sal-messy-leads",
+  "type": "xlsx",
+  "title": "EventSphere Enquiries Export (raw)",
+  "site": "sales",
+  "library": "Proposals & RFPs",
+  "category": "Data export",
+  "author": "P025",
+  "owner": "P025",
+  "folder": "Exports",
+  "created": "2026-11-26",
+  "modified": "2026-11-26",
+  "version": "Raw",
+  "status": "Raw export",
+  "classification": "Confidential",
+  "tags": [
+   "EventSphere",
+   "enquiries",
+   "leads",
+   "raw export",
+   "data cleaning"
+  ],
+  "summary": "Raw export of open and lost event enquiries from EventSphere (the S&C system whose contract expired 30/09/2026), taken for the re-tender data migration. Known problems: inconsistent dates and capitals, numbers as text, duplicates.",
+  "sheets": [
+   {
+    "name": "Enquiries",
+    "sql": "SELECT event_id AS 'Enquiry ID', enquiry_date AS 'Enquiry date', client_name AS Client, hotel_name AS Hotel, event_type AS Type, event_date AS 'Event date', delegates AS Pax, room_block AS Rooms, ROUND(total_value_gbp, 2) AS 'Est value', status AS Status, sales_owner AS Owner FROM events WHERE status IN ('Enquiry', 'Provisional', 'Contract sent', 'Lost') ORDER BY enquiry_date DESC",
+    "messy": {
+     "rate": 0.08,
+     "duplicates": 0.03,
+     "skip_columns": [
+      "Enquiry ID"
+     ]
+    }
+   },
+   {
+    "name": "Notes",
+    "text": [
+     "Export from EventSphere 26/11/2026 (report 'Open & lost enquiries v3').",
+     "EventSphere contract ended 30/09/2026; running month to month until the re-tender.",
+     "Clean this before loading into the new system: one row per enquiry, UK dates, numeric values, consistent hotel names and statuses."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sal-sko-room-plan-image",
+  "type": "image",
+  "title": "Pemberton Ballroom layout sketch - Northvale SKO",
+  "site": "sales",
+  "library": "Event Contracts & BEOs",
+  "category": "Floor plan",
+  "author": "P025",
+  "owner": "P025",
+  "kind": "whiteboard",
+  "folder": "Northvale Pharmaceuticals",
+  "created": "2026-10-08",
+  "summary": "Photo of the whiteboard sketch from the Northvale site visit: Pemberton Ballroom theatre layout for the SKO, stage, screens, registration and catering stations, with open questions.",
+  "tags": [
+   "Northvale",
+   "floor plan",
+   "ballroom",
+   "SKO",
+   "whiteboard"
+  ],
+  "heading": "Pemberton Ballroom - Northvale SKO 9-11 Feb",
+  "columns": [
+   {
+    "heading": "Stage end",
+    "items": [
+     "Stage 12m x 5m",
+     "Twin screens + confidence monitor",
+     "Lectern stage left",
+     "!Ramp to stage (accessibility)"
+    ]
+   },
+   {
+    "heading": "Room",
+    "items": [
+     "Theatre 420 - 28 rows of 15",
+     "Centre aisle 2m",
+     "Tech desk at back",
+     "~Cabaret for awards?",
+     "Fire exits x4 kept clear"
+    ]
+   },
+   {
+    "heading": "Foyer",
+    "items": [
+     "Registration x4 desks",
+     "3 lunch stations (not 1!)",
+     "Allergen station - named",
+     "!Nut allergy delegate - chef to call"
+    ]
+   }
+  ],
+  "footer": "Site visit 08/10 - AC / RT. Confirm gala reset time with Jamal"
+ },
+ {
+  "id": "sal-rfp-calloway",
+  "type": "docx",
+  "title": "RFP Response - Calloway Travel Management 2027 Hotel Programme",
+  "site": "sales",
+  "library": "Proposals & RFPs",
+  "category": "Proposal",
+  "author": "P009",
+  "owner": "P009",
+  "folder": "Calloway Travel Management",
+  "modified_by": "P009",
+  "created": "2026-11-16",
+  "modified": "2026-11-26",
+  "version": "0.3",
+  "status": "Draft",
+  "classification": "Confidential",
+  "tags": [
+   "Calloway",
+   "TMC",
+   "RFP",
+   "2027",
+   "corporate rates",
+   "draft"
+  ],
+  "summary": "Draft response to Calloway Travel Management's 2027 hotel programme RFP on behalf of its corporate clients: proposed LNRs, last-room availability, commission and value-adds, with review comments.",
+  "blocks": [
+   {
+    "h1": "1. Executive summary"
+   },
+   {
+    "p": "Calloway Travel Management books Marrigold for several of its corporate clients and produced {{sql:SELECT room_nights_ytd_2026 FROM corporate_accounts WHERE account_id = 'CA008'|int}} room nights with us in 2026 so far. For 2027 we propose to keep every current Marrigold hotel in the Calloway programme, hold London rates flat and give last-room availability at our ten busiest hotels."
+   },
+   {
+    "h1": "2. Proposed rates"
+   },
+   {
+    "table": {
+     "sql": "SELECT company_name AS Account, lnr_london_gbp AS 'London 2026', lnr_regional_gbp AS 'Regional 2026' FROM corporate_accounts WHERE account_id = 'CA008'",
+     "format": {
+      "London 2026": "gbp",
+      "Regional 2026": "gbp"
+     }
+    }
+   },
+   {
+    "p": "We propose the same London rate for 2027 and a regional rate £4 higher, reflecting regional RevPAR growth in 2026.",
+    "comment": [
+     {
+      "by": "P008",
+      "text": "Regional +£4 is fine, but Dublin and Edinburgh should be dynamic (BAR less 10%) rather than a fixed rate - fixed rates there are well below what we sell at in summer."
+     },
+     {
+      "by": "P004",
+      "text": "Agree with Hannah on Dublin and Edinburgh. Charlotte, please check this doesn't push Calloway's clients to the competitor in Edinburgh."
+     }
+    ]
+   },
+   {
+    "h1": "3. Last-room availability"
+   },
+   {
+    "p": "Last-room availability (LRA) at all UK and Irish hotels.",
+    "comment": {
+     "by": "P008",
+     "text": "Not all hotels - LRA at Dublin Docklands is exactly what caused some of the walks. Offer LRA everywhere except Dublin, Bankside and Heathrow on nights forecast above 95%."
+    }
+   },
+   {
+    "h1": "4. Commission"
+   },
+   {
+    "p": "8% commission on transient bookings, paid monthly, as now."
+   },
+   {
+    "h1": "5. Value-adds"
+   },
+   {
+    "bullets": [
+     "Free Wi-Fi upgrade and Garland points for travellers (points to the traveller, not the booker).",
+     "Early check-in from 11:00 when available.",
+     "A named account contact: Charlotte Beaumont."
+    ],
+    "comment": {
+     "by": "P030",
+     "text": "Garland points to the traveller is fine. Please don't offer points to the booker - it's against the programme terms."
+    }
+   },
+   {
+    "h1": "6. Terms"
+   },
+   {
+    "p": "Corporate rates are subject to the Marrigold corporate rate agreement. Group bookings of 10+ rooms are contracted under the Events Contract Terms 2026."
+   },
+   {
+    "h1": "7. Deadline"
+   },
+   {
+    "p": "Response due to Calloway by Friday 4 December 2026."
+   }
+  ]
+ },
+ {
+  "id": "sal-site-visit-notes",
+  "type": "scan",
+  "title": "Handwritten site visit notes - Saltire Software, Edinburgh Haymarket",
+  "site": "sales",
+  "library": "Proposals & RFPs",
+  "category": "Notes",
+  "author": "P044",
+  "owner": "P044",
+  "folder": "Saltire Software",
+  "created": "2026-11-26",
+  "quality": "poor",
+  "letterhead": false,
+  "show_title": false,
+  "classification": "Confidential",
+  "tags": [
+   "Saltire",
+   "site visit",
+   "Edinburgh",
+   "RFP",
+   "handwritten"
+  ],
+  "summary": "Scanned handwritten notes from Hamish Grant's site visit with Saltire Software at Marrigold Edinburgh Haymarket on 26/11/2026 for its April 2027 all-hands (RFP received 23/11). Image only.",
+  "blocks": [
+   {
+    "hand": "Saltire site visit - Haymarket - 26/11",
+    "ink": "blue"
+   },
+   {
+    "hand": "Ross Kincaid (People Exp) + 2 from ops. ~220 people, all-hands, 2nd wk April 27",
+    "ink": "blue"
+   },
+   {
+    "hand": "- Ballroom theatre OK for 220, wants cabaret -> tight. Option: Forth Suite + overflow?",
+    "ink": "blue"
+   },
+   {
+    "hand": "- 90 rooms 1 night, maybe 2. Budget c. £60 DDR",
+    "ink": "blue"
+   },
+   {
+    "hand": "- LOVED the terrace for drinks. Weather plan!!",
+    "ink": "blue"
+   },
+   {
+    "hand": "- 3 vegan, 1 coeliac, 1 severe nut - chef to call",
+    "ink": "red"
+   },
+   {
+    "hand": "- Hearing loop in ballroom? CHECK",
+    "ink": "red"
+   },
+   {
+    "hand": "- Competing w/ 2 city centre hotels. Decision by 18/12",
+    "ink": "blue"
+   },
+   {
+    "hand": "Next: proposal by 04/12 - 2026 terms - AC to check displacement (Easter?)",
+    "ink": "blue"
+   },
+   {
+    "signature": "P044",
+    "date": "2026-11-26"
+   }
+  ]
+ },
+ {
+  "id": "sal-account-review-deck",
+  "type": "pptx",
+  "title": "Key Account Review Q3 2026",
+  "site": "sales",
+  "library": "Account Plans",
+  "category": "Report",
+  "author": "P009",
+  "owner": "P009",
+  "folder": "Account reviews",
+  "approved_by": "P004",
+  "created": "2026-10-12",
+  "modified": "2026-11-24",
+  "version": "1.2",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "key accounts",
+   "account review",
+   "corporate",
+   "RFP 2027",
+   "room nights"
+  ],
+  "summary": "Quarterly review of corporate, agency and association accounts: room nights against target, 2027 RFP status, accounts at risk and lost, and the actions for Q4.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Key Account Review - Q3 2026",
+    "subtitle": "Corporate, agency and association accounts",
+    "meta": "Sales & Events - updated 24/11/2026"
+   },
+   {
+    "layout": "kpis",
+    "title": "Portfolio of accounts",
+    "kpis": [
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM corporate_accounts|int}}",
+      "label": "Accounts"
+     },
+     {
+      "value": "{{sql:SELECT SUM(room_nights_ytd_2026) FROM corporate_accounts|int}}",
+      "label": "Room nights YTD 2026"
+     },
+     {
+      "value": "{{sql:SELECT SUM(room_nights_target_2026) FROM corporate_accounts|int}}",
+      "label": "Target 2026"
+     },
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM corporate_accounts WHERE rfp_2027_status = 'Renewed for 2027'|int}}",
+      "label": "Renewed for 2027"
+     }
+    ]
+   },
+   {
+    "layout": "chart",
+    "title": "2027 RFP status",
+    "chart": {
+     "type": "bar",
+     "sql": "SELECT rfp_2027_status AS Status, COUNT(*) AS Accounts FROM corporate_accounts GROUP BY rfp_2027_status ORDER BY 2 DESC"
+    }
+   },
+   {
+    "layout": "table",
+    "title": "Key accounts: room nights against target",
+    "table": {
+     "sql": "SELECT company_name AS Account, account_manager AS Owner, room_nights_2025 AS '2025', room_nights_target_2026 AS 'Target 2026', room_nights_ytd_2026 AS 'YTD 2026', rfp_2027_status AS '2027' FROM corporate_accounts WHERE account_type IN ('Key account', 'Agency') ORDER BY room_nights_ytd_2026 DESC"
+    }
+   },
+   {
+    "layout": "table",
+    "title": "At risk, in negotiation or lost",
+    "table": {
+     "sql": "SELECT company_name AS Account, account_manager AS Owner, rfp_2027_status AS Status, COALESCE(notes, '') AS Notes FROM corporate_accounts WHERE rfp_2027_status IN ('At risk', 'In negotiation', 'Lost to competitor') ORDER BY rfp_2027_status"
+    },
+    "notes": "Fenmoor is the only key account at risk and it is entirely about Leeds. Kestrel and Halden & Rook are price and terms negotiations."
+   },
+   {
+    "layout": "bullets",
+    "title": "Q4 actions",
+    "bullets": [
+     "Fenmoor: retention plan - walk-round 07/12, party 11/12, re-audit 08/12",
+     "Kestrel: option B (-3% for 13,000 room nights) by 04/12",
+     "Halden & Rook: explain clause 9 (2026 terms) - offer a one-off 75% cap for the May partners' conference",
+     "Calloway: RFP response by 04/12",
+     "Saltire: proposal by 04/12 after the site visit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sal-contract-terms-audit",
+  "type": "xlsx",
+  "title": "Contract Terms Check - Contracts Signed Since 01/04/2026",
+  "site": "sales",
+  "library": "Event Contracts & BEOs",
+  "category": "Audit",
+  "author": "P025",
+  "owner": "P025",
+  "folder": "Contract terms",
+  "created": "2026-11-27",
+  "modified": "2026-11-27",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Internal",
+  "tags": [
+   "contract terms",
+   "attrition",
+   "audit",
+   "EventSphere template",
+   "2023 terms"
+  ],
+  "summary": "Check of every event contract signed since the 2026 terms took effect: {{fact:sal_outdated_terms_new_contracts}} still carry 15% or 20% attrition because the old EventSphere template was used.",
+  "sheets": [
+   {
+    "name": "Summary",
+    "sql": "SELECT attrition_pct || '%' AS 'Attrition in contract', CASE attrition_pct WHEN 10 THEN '2026 terms' WHEN 0 THEN 'No room block / private' ELSE '2023 terms - WRONG TEMPLATE' END AS Terms, COUNT(*) AS Contracts, ROUND(SUM(total_value_gbp)) AS Value FROM events WHERE contract_signed_date >= '2026-04-01' GROUP BY attrition_pct ORDER BY attrition_pct",
+    "format": {
+     "Value": "gbp"
+    }
+   },
+   {
+    "name": "Wrong template",
+    "sql": "SELECT event_id AS Event, contract_signed_date AS Signed, client_name AS Client, hotel_name AS Hotel, event_date AS 'Event date', room_block AS Rooms, attrition_pct AS 'Attrition %', status AS Status, sales_owner AS 'Sales owner' FROM events WHERE contract_signed_date >= '2026-04-01' AND attrition_pct IN (15, 20) ORDER BY event_date"
+   },
+   {
+    "name": "By sales owner",
+    "sql": "SELECT sales_owner AS 'Sales owner', SUM(attrition_pct IN (15, 20)) AS 'Old terms', SUM(attrition_pct = 10) AS '2026 terms', COUNT(*) AS 'All contracts' FROM events WHERE contract_signed_date >= '2026-04-01' GROUP BY sales_owner"
+   },
+   {
+    "name": "Notes",
+    "text": [
+     "Prepared by Amelia Chen after Halden & Rook queried clause 9 (27/11/2026).",
+     "Future events on old terms: honour the signed contract, but use the 2026 terms for any amendment.",
+     "EventSphere template MG-EVT-STD has been deactivated (27/11)."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sal-halden-rook-clause9",
+  "type": "docx",
+  "title": "Halden & Rook - Clause 9 Position",
+  "site": "sales",
+  "library": "Account Plans",
+  "category": "Briefing",
+  "author": "P025",
+  "owner": "P025",
+  "folder": "Halden & Rook",
+  "approved_by": "P009",
+  "created": "2026-11-27",
+  "modified": "2026-11-30",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "Halden & Rook",
+   "clause 9",
+   "cancellation",
+   "contract terms",
+   "Edinburgh"
+  ],
+  "summary": "Agreed position for replying to Halden & Rook's challenge to clause 9 (cancellation) in the draft contract for its May 2027 partners' conference at Edinburgh Haymarket.",
+  "blocks": [
+   {
+    "h1": "The question"
+   },
+   {
+    "p": "Matthew Fry (Facilities & Events Manager) emailed on 27/11/2026: clause 9 of the draft contract says Halden & Rook would pay 100% of the room block if it cancelled within 90 days, while its previous contracts said 50%. He asked why, and whether we can go back to the old terms."
+   },
+   {
+    "h1": "Why it changed"
+   },
+   {
+    "bullets": [
+     "The 2023 terms charged 50% of the room block within 90 days. Within 90 days we can rarely resell a large block, so the hotel carried most of the loss.",
+     "The 2026 terms (from 01/04/2026) use a scale instead: deposit only beyond 180 days, 50% between 180 and 91 days, and 100% of rooms plus 75% of catering inside 90 days. The 2026 terms are stricter overall (attrition also went from 20% to 10%), but every mandatory fee is now shown upfront and the scale is clearer than the old discretionary catering charge.",
+     "Any rooms or space we resell are credited back, less a 10% administration charge."
+    ]
+   },
+   {
+    "h1": "Our position"
+   },
+   {
+    "numbered": [
+     "Explain the scale and the resale credit - most clients have not noticed the credit.",
+     "Halden & Rook is a key account in negotiation for 2027. Offer a one-off variation for the May 2027 conference: within 90 days, 75% of the room block (not 100%) and 75% of catering.",
+     "Do not reinstate the 2023 terms in full.",
+     "Any further concession needs Charlotte Beaumont."
+    ]
+   },
+   {
+    "h1": "Linked"
+   },
+   {
+    "p": "Events Contract Terms 2026 (clause 9); Events Contract Terms 2023 (superseded); Contract Terms Check."
+   }
+  ]
+ },
+ {
+  "id": "sal-event-handover-checklist",
+  "type": "docx",
+  "title": "Event Handover Checklist",
+  "site": "sales",
+  "library": "Event Templates",
+  "category": "Checklist",
+  "author": "P025",
+  "owner": "P025",
+  "folder": "Templates",
+  "approved_by": "P009",
+  "created": "2025-05-12",
+  "modified": "2026-04-14",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "handover",
+   "checklist",
+   "BEO",
+   "events",
+   "allergens"
+  ],
+  "summary": "The checklist the sales owner completes when handing a contracted event to the hotel events manager, so the BEO can be built without chasing.",
+  "blocks": [
+   {
+    "h1": "Before the handover call"
+   },
+   {
+    "numbered": [
+     "Signed contract on the 2026 terms saved in Event Contracts & BEOs.",
+     "Deposit received (25%, weddings 30%) - or a chase date in EventSphere.",
+     "Room block, group rate and release date entered in Hostara.",
+     "Displacement check saved."
+    ]
+   },
+   {
+    "h1": "On the call"
+   },
+   {
+    "bullets": [
+     "Client objectives and anything they disliked last time.",
+     "Programme and timings, room set-up, AV.",
+     "Dietary requirements and any severe allergy - named delegates.",
+     "Accessibility needs and PEEPs.",
+     "VIPs, security or media.",
+     "Billing: who pays what, account or pre-payment, purchase order."
+    ]
+   },
+   {
+    "h1": "After the call"
+   },
+   {
+    "bullets": [
+     "Events manager confirms receipt in EventSphere.",
+     "Draft BEO to the client 21 days before; final BEO 14 days before.",
+     "Sales owner stays copied until the final account is paid."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sal-beos",
+  "type": "series",
+  "site": "sales",
+  "library": "Event Contracts & BEOs",
+  "folder": "BEOs/{{row.hotel_name}}",
+  "sql": "SELECT e.*, h.meeting_space_sqm, h.max_event_capacity, h.gm_name, h.address, h.postcode, CASE WHEN e.event_type = 'Conference' THEN 'C' WHEN e.event_type IN ('Christmas party', 'Gala dinner', 'Private celebration') THEN 'D' WHEN e.event_type = 'Wedding' THEN 'W' WHEN e.event_type = 'Product launch' THEN 'L' WHEN e.event_type = 'Exhibition' THEN 'X' ELSE 'M' END AS tk, CASE WHEN e.hotel_id = 'MGH01' THEN 'P026' ELSE e.sales_owner_id END AS author_id, CASE e.package WHEN 'Day delegate rate' THEN 'Day delegate package: arrival coffee, two breaks, two-course working lunch (or buffet for over 60), still and sparkling water in the room.' WHEN 'Dinner package' THEN 'Dinner package: drinks reception (prosecco or soft drinks), three-course dinner with coffee, half a bottle of house wine per guest.' WHEN 'Wedding package' THEN 'Wedding package: drinks reception with canapés, three-course wedding breakfast, wine with the meal, a glass of fizz for the toast, evening buffet.' ELSE 'Room hire and catering as ordered: bowl food (five items per guest) and a drinks package to the agreed bar tab.' END AS menu_text, CASE WHEN e.dietary_requirements LIKE '%sesame%' OR e.dietary_requirements LIKE '%nut allergy%' THEN 'SEVERE ALLERGY ON THIS EVENT (' || CASE WHEN e.dietary_requirements LIKE '%sesame%' AND e.dietary_requirements LIKE '%nut allergy%' THEN 'nut and sesame' WHEN e.dietary_requirements LIKE '%sesame%' THEN 'sesame' ELSE 'nut' END || '). The head chef must speak to the named delegate before the event; plates are prepared separately, labelled with the delegate''s name and served by the section supervisor. No pre-packed (PPDS) items to this guest unless fully labelled. Adrenaline auto-injector location confirmed with the duty manager.' WHEN e.dietary_requirements IS NULL THEN 'No dietary requirements notified. Ask the organiser to confirm 14 days before.' ELSE 'Standard allergen procedure: allergen matrix at the buffet, staff briefed, no dish described as allergen-free.' END AS allergen_text, CASE e.attrition_pct WHEN 10 THEN '2026 terms: 10% attrition; room block released 30 days before arrival.' WHEN 0 THEN 'No attrition clause (private or wedding contract).' ELSE '2023 terms (' || e.attrition_pct || '% attrition, release date by agreement) - check with the sales owner before releasing any rooms.' END AS terms_text, CASE WHEN e.deposit_paid = 1 THEN 'Deposit of ' || e.deposit_pct || '% received.' ELSE 'DEPOSIT OF ' || e.deposit_pct || '% NOT RECEIVED - sales owner to chase before the BEO meeting.' END AS deposit_text, CASE WHEN e.beo_issued = 1 THEN 'Issued' ELSE 'Draft - to be issued 14 days before the event' END AS beo_status, CASE WHEN e.room_block > 0 THEN e.room_block || ' rooms per night, ' || e.room_nights_contracted || ' room nights at ' || printf('£%.2f', e.group_room_rate_gbp) || ' (picked up: ' || e.rooms_picked_up || ')' ELSE 'No bedroom block' END AS rooms_text, CASE WHEN e.delegates > 200 THEN 'Large event: duty manager and security on site throughout; fire marshal briefing at 07:30 (or 17:30 for evening events).' WHEN e.event_type IN ('Christmas party', 'Gala dinner') THEN 'Evening event: security on the door from 19:00; licensing - last orders and Challenge 25 enforced.' ELSE 'Standard staffing.' END AS ops_text FROM events e JOIN hotels h USING (hotel_id) WHERE e.status = 'Confirmed' AND e.event_date BETWEEN '2026-12-01' AND '2027-01-31' ORDER BY e.event_date, e.event_id",
+  "filename": "BEO {{row.event_id}} {{row.client_name}}",
+  "author": "{{row.author_id}}",
+  "classification": "Internal",
+  "category": "Banquet Event Order",
+  "doc_type_label": "Banquet Event Order",
+  "tags": [
+   "BEO",
+   "event",
+   "{{row.event_type}}",
+   "{{row.hotel_name}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Banquet Event Order - {{row.event_name}}",
+   "created": "{{row.contract_signed_date}}",
+   "modified": "2026-11-27",
+   "version": "{{row.beo_status}}",
+   "status": "{{row.beo_status}}",
+   "doc_control": false,
+   "summary": "BEO for {{row.event_name}} ({{row.event_id}}) at {{row.hotel_name}} on {{row.event_date|date}}: {{row.delegates}} guests, {{row.room_setup}}, {{row.package}}.",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Event ID",
+       "{{row.event_id}}"
+      ],
+      [
+       "Client",
+       "{{row.client_name}}"
+      ],
+      [
+       "Event",
+       "{{row.event_name}}"
+      ],
+      [
+       "Type",
+       "{{row.event_type}}"
+      ],
+      [
+       "Hotel",
+       "{{row.hotel_name}}, {{row.address}}, {{row.postcode}}"
+      ],
+      [
+       "Date",
+       "{{row.event_date|date}} ({{row.event_days}} day(s))"
+      ],
+      [
+       "Guests",
+       "{{row.delegates}}"
+      ],
+      [
+       "Set-up",
+       "{{row.room_setup}}"
+      ],
+      [
+       "Sales owner",
+       "{{row.sales_owner}}"
+      ],
+      [
+       "Hotel events manager",
+       "{{row.event_manager}}"
+      ],
+      [
+       "General manager",
+       "{{row.gm_name}}"
+      ],
+      [
+       "BEO status",
+       "{{row.beo_status}}"
+      ]
+     ]
+    },
+    {
+     "h2": "Timings"
+    },
+    {
+     "table": {
+      "sql": "SELECT t AS Time, a AS Activity FROM (SELECT 1 AS o, 'C' AS k, '08:00' AS t, 'Registration and arrival coffee' AS a UNION ALL SELECT 2, 'C', '09:00', 'Plenary session opens' UNION ALL SELECT 3, 'C', '10:30', 'Mid-morning break' UNION ALL SELECT 4, 'C', '12:30', 'Lunch (three stations if over 200)' UNION ALL SELECT 5, 'C', '15:00', 'Afternoon break' UNION ALL SELECT 6, 'C', '17:00', 'Close of day' UNION ALL SELECT 1, 'M', '08:30', 'Arrival tea and coffee' UNION ALL SELECT 2, 'M', '09:00', 'Meeting starts' UNION ALL SELECT 3, 'M', '10:30', 'Break' UNION ALL SELECT 4, 'M', '12:30', 'Working lunch served in the room' UNION ALL SELECT 5, 'M', '15:00', 'Break' UNION ALL SELECT 6, 'M', '17:00', 'Close' UNION ALL SELECT 1, 'D', '18:30', 'Room handed over for dressing' UNION ALL SELECT 2, 'D', '19:00', 'Drinks reception' UNION ALL SELECT 3, 'D', '19:45', 'Call to dinner' UNION ALL SELECT 4, 'D', '20:00', 'Three-course dinner' UNION ALL SELECT 5, 'D', '22:00', 'Entertainment / DJ' UNION ALL SELECT 6, 'D', '00:30', 'Bar closes; carriages 01:00' UNION ALL SELECT 1, 'W', '13:00', 'Ceremony' UNION ALL SELECT 2, 'W', '14:00', 'Drinks reception and canapés' UNION ALL SELECT 3, 'W', '16:00', 'Wedding breakfast' UNION ALL SELECT 4, 'W', '18:00', 'Speeches and toasts' UNION ALL SELECT 5, 'W', '19:30', 'Evening reception' UNION ALL SELECT 6, 'W', '21:00', 'Evening food' UNION ALL SELECT 7, 'W', '00:00', 'Carriages' UNION ALL SELECT 1, 'L', '17:00', 'Set-up and AV rehearsal' UNION ALL SELECT 2, 'L', '18:30', 'Guest arrivals' UNION ALL SELECT 3, 'L', '19:00', 'Presentation' UNION ALL SELECT 4, 'L', '19:30', 'Bowl food and drinks' UNION ALL SELECT 5, 'L', '21:30', 'Close' UNION ALL SELECT 1, 'X', '07:00', 'Exhibitor build' UNION ALL SELECT 2, 'X', '09:00', 'Doors open' UNION ALL SELECT 3, 'X', '12:00', 'Lunch for exhibitors' UNION ALL SELECT 4, 'X', '17:00', 'Close and breakdown' ) WHERE k = '{{row.tk}}' ORDER BY o"
+     }
+    },
+    {
+     "h2": "Food and drink"
+    },
+    {
+     "p": "{{row.menu_text}} Price per head: {{row.price_per_head_gbp|gbp2}}."
+    },
+    {
+     "h2": "Dietary requirements and allergens"
+    },
+    {
+     "p": "Notified: {{row.dietary_requirements}}"
+    },
+    {
+     "callout": "{{row.allergen_text}}",
+     "title": "Allergens"
+    },
+    {
+     "h2": "Room and AV"
+    },
+    {
+     "p": "{{row.room_setup}} set-up for {{row.delegates}} in the main function space (hotel meeting space {{row.meeting_space_sqm}} sq m; largest room capacity {{row.max_event_capacity}}). Room hire {{row.room_hire_gbp|gbp}}; AV {{row.av_revenue_gbp|gbp}}."
+    },
+    {
+     "h2": "Accommodation"
+    },
+    {
+     "p": "{{row.rooms_text}}. {{row.terms_text}}"
+    },
+    {
+     "h2": "Operations"
+    },
+    {
+     "p": "{{row.ops_text}}"
+    },
+    {
+     "h2": "Billing"
+    },
+    {
+     "table": {
+      "sql": "SELECT 'Food and beverage' AS Item, fnb_revenue_gbp AS Amount FROM events WHERE event_id = '{{row.event_id}}' UNION ALL SELECT 'Room hire', room_hire_gbp FROM events WHERE event_id = '{{row.event_id}}' UNION ALL SELECT 'AV', av_revenue_gbp FROM events WHERE event_id = '{{row.event_id}}' UNION ALL SELECT 'Accommodation', accommodation_revenue_gbp FROM events WHERE event_id = '{{row.event_id}}' UNION ALL SELECT 'Total contracted value', total_value_gbp FROM events WHERE event_id = '{{row.event_id}}'",
+      "format": {
+       "Amount": "gbp2"
+      }
+     }
+    },
+    {
+     "p": "{{row.deposit_text}} Contract signed {{row.contract_signed_date|date}}."
+    },
+    {
+     "h2": "Other events for this client"
+    },
+    {
+     "table": {
+      "sql": "SELECT event_id AS Event, hotel_name AS Hotel, event_date AS Date, event_type AS Type, status AS Status FROM events WHERE account_id = '{{row.account_id}}' AND account_id <> '' AND event_id <> '{{row.event_id}}' AND event_date >= '2026-09-01' ORDER BY event_date LIMIT 6"
+     }
+    },
+    {
+     "p": "Changes after issue must be confirmed in writing by the sales owner and re-issued as a new BEO version."
+    }
+   ]
+  }
+ },
+ {
+  "id": "sal-news-festive-record",
+  "type": "page",
+  "site": "sales",
+  "news": true,
+  "title": "Record festive bookings across the group",
+  "author": "P009",
+  "created": "2026-11-26",
+  "summary": "Christmas parties and gala dinners booked for this festive season are well ahead of last year - thank you to every events team.",
+  "blocks": [
+   {
+    "p": "This festive season is our busiest yet. Between November and January our hotels are hosting {{sql:SELECT COUNT(*) FROM events WHERE event_type IN ('Christmas party', 'Gala dinner') AND status IN ('Confirmed', 'Completed') AND event_date BETWEEN '2026-11-01' AND '2027-01-31'|int}} Christmas parties and gala dinners for {{sql:SELECT SUM(delegates) FROM events WHERE event_type IN ('Christmas party', 'Gala dinner') AND status IN ('Confirmed', 'Completed') AND event_date BETWEEN '2026-11-01' AND '2027-01-31'|int}} guests, worth {{sql:SELECT SUM(total_value_gbp) FROM events WHERE event_type IN ('Christmas party', 'Gala dinner') AND status IN ('Confirmed', 'Completed') AND event_date BETWEEN '2026-11-01' AND '2027-01-31'|gbp}}. Last season it was {{sql:SELECT COUNT(*) FROM events WHERE event_type IN ('Christmas party', 'Gala dinner') AND status IN ('Confirmed', 'Completed') AND event_date BETWEEN '2025-11-01' AND '2026-01-31'|int}} events."
+   },
+   {
+    "h2": "Where the parties are"
+   },
+   {
+    "table": {
+     "sql": "SELECT hotel_name AS Hotel, COUNT(*) AS Events, SUM(delegates) AS Guests FROM events WHERE event_type IN ('Christmas party', 'Gala dinner') AND status IN ('Confirmed', 'Completed') AND event_date BETWEEN '2026-11-01' AND '2027-01-31' GROUP BY hotel_name ORDER BY 3 DESC"
+    }
+   },
+   {
+    "p": "The biggest change is the move from shared party nights to private corporate gala dinners: Saltire Software in Dublin, Calloway Travel Management in Edinburgh and at Bankside, and Redfern Building Services at Kilbride Abbey in January."
+   },
+   {
+    "quote": "Every one of these nights is someone's big night out of the year. Let's make them brilliant - and let's be extra careful with allergies.",
+    "by": "Charlotte Beaumont, Director of Sales & Events"
+   },
+   {
+    "h2": "A reminder for every events team"
+   },
+   {
+    "bullets": [
+     "BEOs issued 14 days before - check the allergen box on every one.",
+     "Severe allergies: the chef speaks to the named guest before the night.",
+     "No pre-packed food without a full PPDS label.",
+     "Security on the door from 19:00 for evening events."
+    ]
+   }
+  ]
+ }
+]

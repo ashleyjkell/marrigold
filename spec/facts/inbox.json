@@ -1,0 +1,101 @@
+[
+ {
+  "id": "inbox_total",
+  "category": "Shared mailboxes",
+  "question": "How many emails are in the three shared mailboxes for the triage exercise?",
+  "answer": "78: 60 routine inbound messages (20 per mailbox, 23-30/11/2026) plus 18 hand-written items (6 per mailbox, 16-29/11/2026)",
+  "sources": [
+   "inbox_messages",
+   "gst-inbox"
+  ]
+ },
+ {
+  "id": "inbox_series_critical",
+  "category": "Shared mailboxes",
+  "question": "How many of the 60 series emails are Critical priority?",
+  "sql": "SELECT COUNT(*) FROM inbox_messages WHERE triage_priority = 'Critical'",
+  "format": "int",
+  "sources": [
+   "inbox_messages"
+  ]
+ },
+ {
+  "id": "inbox_series_high",
+  "category": "Shared mailboxes",
+  "question": "How many of the 60 series emails are High priority?",
+  "sql": "SELECT COUNT(*) FROM inbox_messages WHERE triage_priority = 'High'",
+  "format": "int",
+  "sources": [
+   "inbox_messages"
+  ]
+ },
+ {
+  "id": "inbox_phishing",
+  "category": "Shared mailboxes",
+  "question": "How many phishing emails are in the 60-message series?",
+  "sql": "SELECT COUNT(*) FROM inbox_messages WHERE triage_category LIKE 'Phishing%'",
+  "format": "int",
+  "sources": [
+   "inbox_messages"
+  ],
+  "notes": "BookNest extranet, Garland gift card and Stagelight bank details"
+ },
+ {
+  "id": "inbox_to_dpm",
+  "category": "Shared mailboxes",
+  "question": "How many series emails should go to the Information Security & Data Protection Manager?",
+  "sql": "SELECT COUNT(*) FROM inbox_messages WHERE triage_route_to = 'P038'",
+  "format": "int",
+  "sources": [
+   "inbox_messages"
+  ]
+ },
+ {
+  "id": "inbox_guestcare_critical",
+  "category": "Shared mailboxes",
+  "question": "Which guestcare emails in the series are Critical?",
+  "sql": "SELECT GROUP_CONCAT(msg_id || ' ' || subject, '; ') FROM inbox_messages WHERE mailbox = 'guestcare@marrigoldhotels.co.uk' AND triage_priority = 'Critical'",
+  "sources": [
+   "inbox_messages"
+  ]
+ },
+ {
+  "id": "inbox_events_high",
+  "category": "Shared mailboxes",
+  "question": "How many events mailbox series emails are High priority?",
+  "sql": "SELECT COUNT(*) FROM inbox_messages WHERE mailbox = 'events@marrigoldhotels.co.uk' AND triage_priority = 'High'",
+  "format": "int",
+  "sources": [
+   "inbox_messages"
+  ]
+ },
+ {
+  "id": "inbox_buried_urgent",
+  "category": "Shared mailboxes",
+  "question": "Which hand-written emails need action within the hour?",
+  "answer": "The carbon monoxide alarm at Glenmorran Castle (guestcare, 28/11 23:41), the wedding balance paid to fraudulent bank details (events, 28/11) and the assistance dog refusal at Bloom Southampton (reservations, 22/11, Critical same day)",
+  "sources": [
+   "mb-gc-01",
+   "mb-ev-02",
+   "mb-res-04"
+  ]
+ },
+ {
+  "id": "inbox_ico_deadline",
+  "category": "Shared mailboxes",
+  "question": "By when must Marrigold respond to Ms Pryce under the ICO letter?",
+  "answer": "Within 14 days of the ICO letter of 25/11/2026, i.e. by 09/12/2026",
+  "sources": [
+   "mb-gc-03"
+  ]
+ },
+ {
+  "id": "inbox_calloway_owed",
+  "category": "Shared mailboxes",
+  "question": "How much commission does Calloway TMC say is unpaid?",
+  "answer": "£6,392.75 (August £3,412.60 and September £2,980.15)",
+  "sources": [
+   "mb-res-03"
+  ]
+ }
+]

@@ -1,0 +1,1174 @@
+[
+ {
+  "id": "hss-hs-policy",
+  "type": "docx",
+  "title": "Health and safety policy statement",
+  "site": "hss",
+  "library": "H&S Policies",
+  "category": "Policy",
+  "author": "P012",
+  "owner": "P012",
+  "created": "2025-01-06",
+  "modified": "2026-01-05",
+  "version": "5.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "The company's statement of intent, organisation and arrangements for health and safety, signed by the Chief Executive.",
+  "approved_by": "P001",
+  "tags": [
+   "health and safety",
+   "policy",
+   "responsibilities"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Statement of intent"
+   },
+   {
+    "p": "Marrigold Hotels UK Ltd is committed to the health, safety and welfare of our colleagues, guests, contractors and everyone affected by what we do. We will comply with the Health and Safety at Work etc. Act 1974, the Management of Health and Safety at Work Regulations 1999, the Regulatory Reform (Fire Safety) Order 2005 and the equivalent legislation in Scotland, Northern Ireland and Ireland, and we aim to go beyond the legal minimum."
+   },
+   {
+    "h1": "2. Organisation"
+   },
+   {
+    "table": {
+     "columns": [
+      "Role",
+      "Responsibility"
+     ],
+     "rows": [
+      [
+       "Chief Executive Officer",
+       "Overall responsibility; reports to the board quarterly"
+      ],
+      [
+       "Chief Operating Officer",
+       "Delivery of this policy in every managed and leased hotel"
+      ],
+      [
+       "Head of Health, Safety & Security",
+       "Competent adviser; RIDDOR reporting; audits; investigation of Major incidents"
+      ],
+      [
+       "General Managers",
+       "Responsible person for fire safety; risk assessments; training; incident reporting in their hotel"
+      ],
+      [
+       "Heads of department",
+       "Safe systems of work and supervision in their area"
+      ],
+      [
+       "Every colleague",
+       "Work safely, follow procedures, report hazards and incidents"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Arrangements"
+   },
+   {
+    "bullets": [
+     "Risk assessments for every hotel and activity, reviewed annually and after any significant change or incident.",
+     "Fire risk assessments reviewed annually by a competent assessor.",
+     "Lifts thoroughly examined every 6 months under LOLER; water systems managed for legionella.",
+     "Incidents reported in SafeTrak; Major incidents escalated within 1 hour.",
+     "Health and safety training on induction and annually; first aiders on every shift.",
+     "Contractors controlled through permits to work and inductions.",
+     "Franchised hotels must meet equivalent standards under their franchise agreement and are audited through brand audits."
+    ]
+   },
+   {
+    "h1": "4. Monitoring"
+   },
+   {
+    "p": "The Head of HSS reports incidents, RIDDOR reports, audit results and overdue actions to the executive committee monthly and the board quarterly."
+   },
+   {
+    "signature": "P001",
+    "date": "2026-01-05"
+   }
+  ],
+  "review_date": "2027-01-05"
+ },
+ {
+  "id": "hss-riddor-guide",
+  "type": "docx",
+  "title": "RIDDOR reporting guide",
+  "site": "hss",
+  "library": "H&S Policies",
+  "category": "Guide",
+  "author": "P012",
+  "owner": "P012",
+  "created": "2024-09-02",
+  "modified": "2026-10-20",
+  "version": "2.2",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Which incidents are reportable under RIDDOR, the deadlines, who reports, and the lessons from late reports in 2026.",
+  "approved_by": "P012",
+  "tags": [
+   "RIDDOR",
+   "reporting",
+   "HSE",
+   "deadlines"
+  ],
+  "blocks": [
+   {
+    "h1": "1. What RIDDOR is"
+   },
+   {
+    "p": "The Reporting of Injuries, Diseases and Dangerous Occurrences Regulations 2013 require us to report certain incidents to the enforcing authority. In Northern Ireland the equivalent regulations apply; in Ireland, reportable accidents go to the Health and Safety Authority. **The Health, Safety & Security team makes every report**; hotels must give us the information in time."
+   },
+   {
+    "h1": "2. What must be reported and when"
+   },
+   {
+    "table": {
+     "columns": [
+      "Type",
+      "Example in a hotel",
+      "Deadline"
+     ],
+     "rows": [
+      [
+       "Death or specified injury to a colleague",
+       "Fracture (other than fingers or toes), serious burns, loss of consciousness",
+       "Without delay; written report within 10 days"
+      ],
+      [
+       "Over-7-day injury to a colleague",
+       "Back injury from lifting; off work for more than 7 consecutive days (not counting the day of the accident)",
+       "Within 15 days of the accident"
+      ],
+      [
+       "Member of the public taken to hospital",
+       "Guest slips in the restaurant and is taken from the hotel to hospital for treatment",
+       "Without delay; within 10 days"
+      ],
+      [
+       "Dangerous occurrence",
+       "Lift or hoist failure, collapse of scaffolding, explosion",
+       "Without delay; within 10 days"
+      ],
+      [
+       "Occupational disease",
+       "Occupational dermatitis in kitchen colleagues",
+       "When diagnosed"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. What the hotel must do"
+   },
+   {
+    "numbered": [
+     "Log the incident in SafeTrak within 24 hours.",
+     "Tell HSS the same day if a guest or visitor was taken to hospital, or a colleague may be off for more than 7 days.",
+     "Update SafeTrak with the colleague's return-to-work date; it drives the 15-day clock.",
+     "Keep evidence and witness statements."
+    ]
+   },
+   {
+    "h1": "4. Lessons from 2026"
+   },
+   {
+    "p": "{{fact:hss_riddor_2026}} incidents in 2026 were RIDDOR-reportable and **{{fact:hss_riddor_late_2026}}** were reported late. In each case the hotel did not tell HSS that the colleague was still off work, or that the guest had gone to hospital, until well after the deadline. Late reporting is a criminal offence and is noticed by inspectors."
+   },
+   {
+    "table": {
+     "columns": [
+      "Incident",
+      "Date",
+      "Hotel",
+      "Category",
+      "Reported",
+      "Days"
+     ],
+     "sql": "SELECT incident_id, strftime('%d/%m/%Y', incident_date), hotel_name, category, strftime('%d/%m/%Y', riddor_reported_date), CAST(julianday(riddor_reported_date) - julianday(incident_date) AS INTEGER) FROM incidents WHERE riddor_reportable = 1 AND incident_date >= '2026-01-01' ORDER BY incident_date"
+    }
+   }
+  ],
+  "review_date": "2027-10-20"
+ },
+ {
+  "id": "hss-fire-strategy",
+  "type": "docx",
+  "title": "Fire safety management standard",
+  "site": "hss",
+  "library": "Fire Safety",
+  "category": "Standard",
+  "author": "P012",
+  "owner": "P012",
+  "created": "2025-03-10",
+  "modified": "2026-09-01",
+  "version": "3.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "How every hotel manages fire safety: responsible person, fire risk assessments, alarm testing, fire doors, PEEPs, evacuation and contractor arrangements.",
+  "approved_by": "P003",
+  "tags": [
+   "fire safety",
+   "PEEP",
+   "fire doors",
+   "risk assessment"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Responsible person"
+   },
+   {
+    "p": "In each managed and leased hotel the General Manager is the responsible person under the Regulatory Reform (Fire Safety) Order 2005 (and the Fire (Scotland) Act 2005, the Fire and Rescue Services (NI) Order 2006 and the Irish Fire Services Acts). In franchised hotels the franchisee is responsible."
+   },
+   {
+    "h1": "2. Fire risk assessment"
+   },
+   {
+    "bullets": [
+     "Reviewed at least annually by a competent assessor, and after any building work or change of use.",
+     "Significant findings must be actioned by the dates in the assessment; high-risk actions within 7 days.",
+     "The signed assessment is kept on site and in the Fire Safety library."
+    ]
+   },
+   {
+    "h1": "3. Routine checks"
+   },
+   {
+    "table": {
+     "columns": [
+      "Check",
+      "Frequency",
+      "By"
+     ],
+     "rows": [
+      [
+       "Fire alarm test (different call point each week)",
+       "Weekly",
+       "Duty engineer"
+      ],
+      [
+       "Fire door walk-round (closers, seals, no wedges)",
+       "Every shift",
+       "Duty manager"
+      ],
+      [
+       "Emergency lighting test",
+       "Monthly flick test; annual 3-hour test",
+       "Engineering / Sentinel Fire"
+      ],
+      [
+       "Extinguishers and alarm system service",
+       "Annual / 6-monthly",
+       "Sentinel Fire & Security"
+      ],
+      [
+       "Evacuation drill",
+       "Twice a year (night drill once)",
+       "GM"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Personal emergency evacuation plans (PEEPs)"
+   },
+   {
+    "p": "Every guest is asked at check-in whether they would need help to leave the building (brand standard AR-04). A PEEP is recorded in Hostara, printed on the fire list and briefed to the night team. Guests with a PEEP are offered rooms on lower floors near refuges where possible."
+   },
+   {
+    "h1": "5. Contractors"
+   },
+   {
+    "p": "Fire alarm and suppression servicing is provided by Sentinel Fire & Security Ltd. The national contract expired on 31/08/2026 and has been extended to 28/02/2027 by email while the re-tender takes place; hotels should continue to book visits as normal."
+   }
+  ],
+  "review_date": "2027-09-01"
+ },
+ {
+  "id": "hss-lift-loler-note",
+  "type": "docx",
+  "title": "Bankside lift entrapment: LOLER findings and actions",
+  "site": "hss",
+  "library": "Incident Reports",
+  "category": "Investigation",
+  "author": "P039",
+  "owner": "P039",
+  "created": "2026-04-29",
+  "modified": "2026-05-06",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Investigation of the lift entrapment at Marrigold London Bankside on 22/04/2026 (INC-26041): findings, LOLER examination results and actions for Liftcare.",
+  "approved_by": "P012",
+  "tags": [
+   "lift",
+   "LOLER",
+   "Bankside",
+   "INC-26041",
+   "Liftcare"
+  ],
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Incident",
+      "INC-26041"
+     ],
+     [
+      "Hotel",
+      "Marrigold London Bankside"
+     ],
+     [
+      "Date and time",
+      "22/04/2026, 08:40"
+     ],
+     [
+      "Investigator",
+      "{{person:P039}}"
+     ],
+     [
+      "Severity",
+      "Moderate"
+     ]
+    ]
+   },
+   {
+    "h1": "What happened"
+   },
+   {
+    "p": "{{sql:SELECT description FROM incidents WHERE incident_id='INC-26041'}} {{sql:SELECT immediate_action FROM incidents WHERE incident_id='INC-26041'}}"
+   },
+   {
+    "h1": "Findings"
+   },
+   {
+    "bullets": [
+     "Root cause: {{sql:SELECT root_cause FROM incidents WHERE incident_id='INC-26041'}}",
+     "The lift had been reported as 'jumping' at floor 4 twice in the previous fortnight; both reports were in the engineering log but not passed to Liftcare.",
+     "The last LOLER thorough examination (02/2026) recorded no defects but recommended replacing the door lock contacts within 6 months.",
+     "Liftcare's engineer arrived 47 minutes after the call; the contract response time for an entrapment is 30 minutes."
+    ]
+   },
+   {
+    "h1": "Actions"
+   },
+   {
+    "actions": [
+     {
+      "action": "Replace door lock contacts on all four Bankside lifts",
+      "owner": "P017",
+      "due": "2026-05-15",
+      "status": "Done"
+     },
+     {
+      "action": "Engineering log faults on lifts to be reported to Liftcare the same day",
+      "owner": "P017",
+      "due": "2026-05-01",
+      "status": "Done"
+     },
+     {
+      "action": "Claim service credit from Liftcare for the missed response time",
+      "owner": "P037",
+      "due": "2026-05-31",
+      "status": "Done"
+     },
+     {
+      "action": "Review Liftcare performance across the estate (Belfast breakdowns)",
+      "owner": "P012",
+      "due": "2026-12-31",
+      "status": "Open"
+     }
+    ]
+   },
+   {
+    "p": "Not RIDDOR-reportable: no injury, and an entrapment caused by a safety device operating is not a dangerous occurrence. The guest who had a panic attack was offered a GM call and a refund of the night."
+   }
+  ],
+  "folder": "2026"
+ },
+ {
+  "id": "hss-manchester-burn-invest",
+  "type": "docx",
+  "title": "Manchester Piccadilly kitchen scald: investigation report",
+  "site": "hss",
+  "library": "Incident Reports",
+  "category": "Investigation",
+  "author": "P039",
+  "owner": "P039",
+  "created": "2026-09-11",
+  "modified": "2026-10-02",
+  "version": "1.1",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Investigation of the scald to a commis chef at Manchester Piccadilly on 28/08/2026 (INC-26093): faulty bratt pan tilt lock, no two-person cleaning procedure and a late RIDDOR report.",
+  "approved_by": "P012",
+  "tags": [
+   "burn",
+   "RIDDOR",
+   "Manchester",
+   "INC-26093",
+   "bratt pan"
+  ],
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Incident",
+      "INC-26093"
+     ],
+     [
+      "Hotel",
+      "Marrigold Manchester Piccadilly"
+     ],
+     [
+      "Date and time",
+      "28/08/2026, 19:20"
+     ],
+     [
+      "Injured person",
+      "Commis chef (colleague)"
+     ],
+     [
+      "Days lost",
+      "{{sql:SELECT days_lost FROM incidents WHERE incident_id='INC-26093'}}"
+     ],
+     [
+      "RIDDOR",
+      "Over-7-day injury; reported {{sql:SELECT strftime('%d/%m/%Y', riddor_reported_date) FROM incidents WHERE incident_id='INC-26093'}} (late)"
+     ]
+    ]
+   },
+   {
+    "h1": "What happened"
+   },
+   {
+    "p": "{{sql:SELECT description FROM incidents WHERE incident_id='INC-26093'}}"
+   },
+   {
+    "h1": "Root cause and contributing factors"
+   },
+   {
+    "numbered": [
+     "{{sql:SELECT root_cause FROM incidents WHERE incident_id='INC-26093'}}",
+     "The kitchen was short of two chefs that evening because of a large wedding; the commis was cleaning alone.",
+     "The commis had not been trained on the bratt pan; training records showed induction only.",
+     "The colleague's absence was not updated in SafeTrak, so HSS did not know the injury had become over-7-day until 17/09. The report was made 21 days after the accident, beyond the 15-day limit."
+    ]
+   },
+   {
+    "h1": "Actions"
+   },
+   {
+    "actions": [
+     {
+      "action": "Repair tilt lock; lock-out tag on any equipment reported faulty",
+      "owner": "P019",
+      "due": "2026-08-29",
+      "status": "Done"
+     },
+     {
+      "action": "Two-person cleaning procedure for bratt pans and boiling pans in all kitchens",
+      "owner": "P027",
+      "due": "2026-09-30",
+      "status": "Done"
+     },
+     {
+      "action": "Equipment-specific training records for every chef",
+      "owner": "P027",
+      "due": "2026-11-30",
+      "status": "In progress"
+     },
+     {
+      "action": "Hotels to update SafeTrak with absence after any colleague injury within 3 days",
+      "owner": "P012",
+      "due": "2026-10-15",
+      "status": "Done"
+     }
+    ]
+   },
+   {
+    "p": "The colleague has returned to work and has been offered occupational health support. A claim has been notified to insurers."
+   }
+  ],
+  "folder": "2026"
+ },
+ {
+  "id": "hss-incident-dashboard",
+  "type": "xlsx",
+  "title": "Incident trends 2025-2026",
+  "site": "hss",
+  "library": "Incident Reports",
+  "category": "Report",
+  "author": "P012",
+  "owner": "P012",
+  "created": "2026-11-27",
+  "modified": "2026-11-27",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Incident counts by month, category, severity and hotel from SafeTrak, with RIDDOR reports and timeliness.",
+  "tags": [
+   "incidents",
+   "RIDDOR",
+   "trends",
+   "SafeTrak"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Source: SafeTrak incident log (incidents table), 01/12/2024 to 30/11/2026.",
+     "RIDDOR days to report = days between the incident and the report date. Over-7-day injuries must be reported within 15 days.",
+     "Names of injured people are not held in this workbook."
+    ]
+   },
+   {
+    "name": "By month",
+    "sql": "SELECT substr(incident_date,1,7) AS Month, COUNT(*) AS Incidents, SUM(severity='Major') AS Major, SUM(severity='Moderate') AS Moderate, SUM(riddor_reportable) AS RIDDOR FROM incidents GROUP BY 1 ORDER BY 1",
+    "chart": {
+     "type": "column",
+     "cat_col": "Month",
+     "val_cols": [
+      "Incidents"
+     ],
+     "title": "Incidents by month"
+    }
+   },
+   {
+    "name": "By category 2026",
+    "sql": "SELECT category AS Category, COUNT(*) AS Incidents, SUM(injury) AS Injuries, SUM(hospital_treatment) AS \"Hospital treatment\" FROM incidents WHERE incident_date >= '2026-01-01' GROUP BY 1 ORDER BY 2 DESC"
+   },
+   {
+    "name": "By hotel 2026",
+    "sql": "SELECT hotel_name AS Hotel, operating_model AS Model, COUNT(*) AS Incidents, SUM(riddor_reportable) AS RIDDOR, SUM(claim_risk) AS \"Claim risk\" FROM incidents WHERE incident_date >= '2026-01-01' GROUP BY 1, 2 ORDER BY 3 DESC"
+   },
+   {
+    "name": "RIDDOR",
+    "sql": "SELECT incident_id AS Incident, incident_date AS \"Incident date\", hotel_name AS Hotel, category AS Category, person_type AS \"Person\", days_lost AS \"Days lost\", riddor_reported_date AS \"Reported\", CAST(julianday(riddor_reported_date) - julianday(incident_date) AS INTEGER) AS \"Days to report\" FROM incidents WHERE riddor_reportable = 1 ORDER BY incident_date"
+   }
+  ]
+ },
+ {
+  "id": "hss-legionella-schedule",
+  "type": "xlsx",
+  "title": "Water hygiene schedule 2026-27",
+  "site": "hss",
+  "library": "Risk Assessments",
+  "category": "Schedule",
+  "author": "P039",
+  "owner": "P039",
+  "created": "2026-01-12",
+  "modified": "2026-11-02",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Legionella risk assessment dates and monthly water testing schedule by hotel, with the contract gap after 31/12/2026 flagged.",
+  "tags": [
+   "legionella",
+   "water hygiene",
+   "AquaCheck"
+  ],
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Water hygiene schedule for managed and leased hotels. Contractor: AquaCheck Water Hygiene Ltd.",
+     "Legionella risk assessments are reviewed every 2 years; temperature monitoring monthly; showerhead descaling quarterly.",
+     "WARNING: the AquaCheck contract expires 31/12/2026. Visits from January 2027 are not yet covered by a contract."
+    ]
+   },
+   {
+    "name": "Schedule",
+    "sql": "SELECT hotel_id AS \"Hotel ID\", hotel_name AS Hotel, rooms AS Rooms, CASE WHEN hotel_id IN ('MGH03','MGH06','MGH12','MGH22') THEN '2025-03-01' ELSE '2025-09-01' END AS \"Last risk assessment\", CASE WHEN hotel_id IN ('MGH03','MGH06','MGH12','MGH22') THEN '2027-03-01' ELSE '2027-09-01' END AS \"Next risk assessment\", 'Monthly' AS \"Temperature checks\", CASE WHEN has_spa_or_leisure = 1 THEN 'Weekly (spa)' ELSE 'Quarterly' END AS \"Showerhead descale\", CASE WHEN CAST(substr(hotel_id,4) AS INTEGER) % 5 = 0 THEN 'Not covered' ELSE 'Covered to 31/12/2026' END AS \"January 2027 visit\" FROM hotels WHERE operating_model <> 'Franchised' ORDER BY hotel_id"
+   }
+  ]
+ },
+ {
+  "id": "hss-fra-signed-scan",
+  "type": "scan",
+  "title": "Fire risk assessment cover sheet - Edinburgh Haymarket (signed)",
+  "site": "hss",
+  "library": "Fire Safety",
+  "category": "Form",
+  "author": "P020",
+  "owner": "P020",
+  "created": "2026-06-24",
+  "modified": "2026-06-24",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Scanned signed cover sheet of the 2026 fire risk assessment for Marrigold Edinburgh Haymarket, with overall risk rating and handwritten notes.",
+  "blocks": [
+   {
+    "h2": "Fire risk assessment - cover and sign-off"
+   },
+   {
+    "form": [
+     [
+      "Premises",
+      "Marrigold Edinburgh Haymarket"
+     ],
+     [
+      "Assessment date",
+      "18/06/2026"
+     ],
+     [
+      "Assessor",
+      "Sentinel Fire & Security Ltd - R. Gillespie, CertFRA"
+     ],
+     [
+      "Overall risk",
+      "Tolerable"
+     ],
+     [
+      "Next review",
+      "06/2027"
+     ]
+    ],
+    "ink": "blue"
+   },
+   {
+    "checks": [
+     [
+      "Significant findings discussed with responsible person",
+      true
+     ],
+     [
+      "High-risk actions completed within 7 days",
+      true
+     ],
+     [
+      "PEEP process reviewed",
+      true
+     ],
+     [
+      "Night evacuation drill in last 12 months",
+      false
+     ]
+    ]
+   },
+   {
+    "hand": "Night drill booked 14/10 - MS",
+    "ink": "blue"
+   },
+   {
+    "signature": "P020",
+    "date": "2026-06-24"
+   }
+  ],
+  "folder": "Edinburgh Haymarket",
+  "quality": "good"
+ },
+ {
+  "id": "hss-security-plan",
+  "type": "docx",
+  "title": "Security and resilience plan",
+  "site": "hss",
+  "library": "Security & Resilience",
+  "category": "Plan",
+  "author": "P012",
+  "owner": "P012",
+  "created": "2025-05-19",
+  "modified": "2026-07-14",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Hotel security arrangements and responses to threats: suspicious items, bomb threats, lockdown, aggressive behaviour, cyber outage and severe weather.",
+  "approved_by": "P003",
+  "tags": [
+   "security",
+   "lockdown",
+   "bomb threat",
+   "business continuity"
+  ],
+  "blocks": [
+   {
+    "h1": "1. Everyday security"
+   },
+   {
+    "bullets": [
+     "Key cards issued only after ID check; guest room numbers never said aloud at the desk.",
+     "CCTV retained for 31 days; footage released only through the Information Security & Data Protection Manager.",
+     "Security officers (Guardline, SIA-licensed) at London and city-centre hotels from 22:00 to 06:00.",
+     "Back-of-house doors alarmed; contractor sign-in at the loading bay."
+    ]
+   },
+   {
+    "h1": "2. Threat responses"
+   },
+   {
+    "table": {
+     "columns": [
+      "Situation",
+      "First actions",
+      "Escalate to"
+     ],
+     "rows": [
+      [
+       "Suspicious item",
+       "Do not touch; clear 100m; call 999",
+       "GM; Head of HSS"
+      ],
+      [
+       "Bomb threat by phone",
+       "Keep caller talking; complete the checklist; call 999",
+       "GM; Head of HSS"
+      ],
+      [
+       "Lockdown (attack nearby)",
+       "Run, hide, tell; bring guests inside; lock doors",
+       "Police; GM; COO"
+      ],
+      [
+       "Aggressive guest",
+       "Keep distance; call security or police; never restrain",
+       "Duty manager"
+      ],
+      [
+       "System outage",
+       "Switch to manual check-in packs; card terminals on 4G",
+       "IT service desk; Director of Technology"
+      ],
+      [
+       "Severe weather",
+       "Check travel; extend stays; walk-in rates",
+       "Area Director"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Business continuity"
+   },
+   {
+    "p": "Each hotel keeps a continuity box: printed arrivals and in-house lists (updated each night), emergency contacts, manual key-card encoder and paper food safety logs. Lists are shredded the next day."
+   }
+  ],
+  "review_date": "2027-07-14"
+ },
+ {
+  "id": "hss-media-holding",
+  "type": "docx",
+  "title": "Media holding statement: Glasgow Merchant City incident",
+  "site": "hss",
+  "library": "Security & Resilience",
+  "category": "Statement",
+  "author": "P041",
+  "owner": "P041",
+  "created": "2026-10-19",
+  "modified": "2026-11-29",
+  "version": "1.2",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Approved holding lines for any media or social media enquiry about the allergic reaction at Calendula Glasgow Merchant City.",
+  "approved_by": "P001",
+  "tags": [
+   "media",
+   "Glasgow",
+   "holding statement"
+  ],
+  "blocks": [
+   {
+    "h1": "Approved holding statement"
+   },
+   {
+    "quote": "We are aware that a guest became unwell after eating food bought at Calendula Glasgow Merchant City on 17 October. The guest's wellbeing is our first concern and we have been in touch with her and her family. We are working closely with the hotel's operator and the relevant authorities to understand what happened, and it would not be appropriate to comment further while that work continues.",
+    "by": "Spokesperson, Marrigold Hotels"
+   },
+   {
+    "h1": "Rules"
+   },
+   {
+    "bullets": [
+     "Only Jonah Abrams (Internal Communications) or Imogen Hartley-Rowe may speak to the media.",
+     "Do not confirm the guest's name, the food, the allergen or the hospital.",
+     "Do not speculate about cause or liability.",
+     "Do not say the hotel is 'only a franchise'.",
+     "Log every enquiry with the journalist's name, outlet and deadline, and send to Jonah within 30 minutes."
+    ]
+   },
+   {
+    "h1": "Enquiries so far"
+   },
+   {
+    "table": {
+     "columns": [
+      "Date",
+      "Outlet",
+      "Handled by",
+      "Outcome"
+     ],
+     "rows": [
+      [
+       "19/10/2026",
+       "Regional daily newspaper",
+       "Jonah Abrams",
+       "Holding statement issued"
+      ],
+      [
+       "29/11/2026",
+       "Regional daily newspaper (follow-up)",
+       "Pending",
+       "Request for comment received by events@ mailbox"
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "hss-quarterly-report",
+  "type": "pptx",
+  "title": "Health, safety and security report: Q3 2026",
+  "site": "hss",
+  "library": "Incident Reports",
+  "category": "Report",
+  "author": "P012",
+  "owner": "P012",
+  "created": "2026-10-16",
+  "modified": "2026-10-16",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Confidential",
+  "summary": "Q3 2026 health, safety and security report to the executive committee: incident trends, RIDDOR, major incidents and contractor issues.",
+  "tags": [
+   "quarterly report",
+   "incidents",
+   "RIDDOR"
+  ],
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Health, safety and security",
+    "subtitle": "Quarter 3 2026 report to the executive committee",
+    "meta": "{{person:P012}}"
+   },
+   {
+    "layout": "kpis",
+    "title": "Q3 2026 at a glance",
+    "kpis": [
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM incidents WHERE incident_date BETWEEN '2026-07-01' AND '2026-09-30'}}",
+      "label": "Incidents"
+     },
+     {
+      "value": "{{sql:SELECT SUM(severity='Major') FROM incidents WHERE incident_date BETWEEN '2026-07-01' AND '2026-09-30'}}",
+      "label": "Major incidents"
+     },
+     {
+      "value": "{{sql:SELECT SUM(riddor_reportable) FROM incidents WHERE incident_date BETWEEN '2026-07-01' AND '2026-09-30'}}",
+      "label": "RIDDOR reportable"
+     },
+     {
+      "value": "{{sql:SELECT SUM(claim_risk) FROM incidents WHERE incident_date BETWEEN '2026-07-01' AND '2026-09-30'}}",
+      "label": "Potential claims"
+     }
+    ]
+   },
+   {
+    "layout": "chart",
+    "title": "Incidents by category, 2026 to date",
+    "chart": {
+     "type": "bar",
+     "sql": "SELECT category, COUNT(*) AS Incidents FROM incidents WHERE incident_date >= '2026-01-01' GROUP BY 1 ORDER BY 2 DESC LIMIT 8"
+    }
+   },
+   {
+    "layout": "bullets",
+    "title": "Issues for the committee",
+    "bullets": [
+     "Late RIDDOR reports: hotels not updating absence in SafeTrak",
+     "Kitchen equipment faults reported verbally but not logged (Manchester scald)",
+     "Sentinel Fire contract running on an email extension to 28/02/2027",
+     "Liftcare response times and Belfast breakdowns",
+     "Water hygiene contract (AquaCheck) expires 31/12/2026"
+    ],
+    "notes": "Ask for a decision on making SafeTrak absence updates part of the GM scorecard."
+   }
+  ]
+ },
+ {
+  "id": "hss-near-miss-card",
+  "type": "scan",
+  "title": "Near-miss card (handwritten) - Marrigold Birmingham Brindleyplace",
+  "site": "hss",
+  "library": "Risk Assessments",
+  "category": "Form",
+  "author": "P039",
+  "owner": "P039",
+  "created": "2026-11-05",
+  "modified": "2026-11-05",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "summary": "Handwritten near-miss card from a housekeeping attendant about a wedged fire door on the third floor.",
+  "blocks": [
+   {
+    "h2": "Near miss - tell us before it becomes an accident"
+   },
+   {
+    "form": [
+     [
+      "Date",
+      "04/11/2026"
+     ],
+     [
+      "Time",
+      "10:15"
+     ],
+     [
+      "Where",
+      "3rd floor corridor by linen store"
+     ],
+     [
+      "What did you see?",
+      "Fire door held open with a wedge again so trolleys can go through"
+     ],
+     [
+      "What did you do?",
+      "Took wedge out, told supervisor"
+     ]
+    ],
+    "ink": "blue"
+   },
+   {
+    "checks": [
+     [
+      "Reported to supervisor",
+      true
+     ],
+     [
+      "Logged in SafeTrak",
+      false
+     ]
+    ]
+   },
+   {
+    "hand": "3rd time this month - need hold-open device on mag release? KW",
+    "ink": "red"
+   }
+  ],
+  "folder": "Near misses",
+  "quality": "poor"
+ },
+ {
+  "id": "hss-wiki-report-an-incident",
+  "type": "page",
+  "site": "hss",
+  "title": "Report an incident",
+  "author": "P039",
+  "created": "2026-03-02",
+  "modified": "2026-10-20",
+  "summary": "Accident, near miss, allergic reaction, theft or data breach? Here's how to report it, and how fast.",
+  "blocks": [
+   {
+    "p": "If something has happened, or nearly happened, report it. Reporting is how we stop the next one."
+   },
+   {
+    "h2": "1. Make it safe and get help"
+   },
+   {
+    "p": "First aid, 999 (112 in Ireland), clear the area. Keep any food, packaging, equipment or CCTV that might be evidence."
+   },
+   {
+    "h2": "2. Log it in SafeTrak"
+   },
+   {
+    "p": "Before the end of your shift, and always within 24 hours. Stick to facts: what, when, where, who, witnesses, what you did."
+   },
+   {
+    "h2": "3. Escalate"
+   },
+   {
+    "table": {
+     "columns": [
+      "If it's...",
+      "Tell",
+      "How fast"
+     ],
+     "rows": [
+      [
+       "Major (hospital admission, anaphylaxis, fire)",
+       "GM, Area Director and Head of HSS by phone",
+       "Within 1 hour"
+      ],
+      [
+       "A guest taken to hospital, or a colleague likely to be off 7+ days",
+       "HSS",
+       "Same day"
+      ],
+      [
+       "An allergic reaction",
+       "Food Safety & Allergen Manager too",
+       "Within 1 hour"
+      ],
+      [
+       "A personal data breach",
+       "Information Security & Data Protection Manager",
+       "Within 2 hours"
+      ],
+      [
+       "Media interest",
+       "Internal Communications",
+       "Immediately"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "4. Don't"
+   },
+   {
+    "bullets": [
+     "Admit liability or offer compensation for an injury",
+     "Post anything on social media",
+     "Delete CCTV or throw away the food"
+    ]
+   },
+   {
+    "callout": "Over-7-day injuries must be reported to the regulator within 15 days. Please update SafeTrak when an injured colleague is still off work after 3 days.",
+    "title": "RIDDOR"
+   }
+  ]
+ },
+ {
+  "id": "hss-incident-reports",
+  "type": "series",
+  "site": "hss",
+  "library": "Incident Reports",
+  "folder": "2026/{{row.region}}",
+  "sql": "SELECT i.*, h.gm_name, h.area_director, CASE WHEN i.injury = 1 THEN 'Yes' ELSE 'No' END AS injury_yn, CASE WHEN i.hospital_treatment = 1 THEN 'Yes' ELSE 'No' END AS hospital_yn, CASE i.person_type WHEN 'Colleague' THEN 'a colleague' WHEN 'Guest' THEN 'a guest' WHEN 'Visitor' THEN 'a visitor' WHEN 'Contractor' THEN 'a contractor' ELSE 'no individual (property or premises)' END AS person_text, CASE WHEN i.riddor_reportable = 1 THEN 'Reportable under RIDDOR. Reported on ' || strftime('%d/%m/%Y', i.riddor_reported_date) || ', ' || CAST(julianday(i.riddor_reported_date) - julianday(i.incident_date) AS INTEGER) || ' days after the incident' || CASE WHEN julianday(i.riddor_reported_date) - julianday(i.incident_date) > 15 THEN ' - LATE (beyond the deadline).' ELSE ' - within the deadline.' END ELSE 'Not reportable under RIDDOR.' END AS riddor_text, CASE WHEN i.claim_risk = 1 THEN 'Potential claim: notified to insurers. Do not admit liability; all correspondence via Health, Safety & Security.' ELSE 'No claim expected.' END AS claim_text, CASE i.status WHEN 'Closed' THEN 'Closed on ' || strftime('%d/%m/%Y', i.closed_date) || '.' ELSE i.status || ' at 30/11/2026.' END AS status_text, CASE i.category WHEN 'Slip, trip or fall' THEN 'Review floor cleaning times, signage and matting in the area; check lighting and footwear.' WHEN 'Burn or scald' THEN 'Check equipment condition and lock-out tags; confirm equipment-specific training and two-person procedures.' WHEN 'Manual handling' THEN 'Review the manual handling assessment; provide trolleys or lifting aids; refresher training.' WHEN 'Allergic reaction' THEN 'Check allergen matrix, PPDS labels and supplier specifications; retrain the team; notify the Food Safety & Allergen Manager.' WHEN 'Lift entrapment' THEN 'Check Liftcare response time against contract; review engineering log for earlier faults.' WHEN 'Aggressive or abusive behaviour' THEN 'Review security cover and conflict training; consider banning the individual.' WHEN 'Fire alarm activation' THEN 'Identify the cause (detector, cooking, steam); review detector type and false alarm actions.' ELSE 'Review the risk assessment for the activity and brief the team on the findings.' END AS lesson FROM incidents i JOIN hotels h USING (hotel_id) WHERE i.incident_date >= '2026-01-01' AND i.severity IN ('Major', 'Moderate') ORDER BY i.incident_date",
+  "filename": "Incident report - {{row.incident_id}} {{row.hotel_name}}",
+  "author": "P039",
+  "classification": "Confidential",
+  "category": "Incident report",
+  "tags": [
+   "incident",
+   "{{row.category}}",
+   "{{row.severity}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Incident investigation report {{row.incident_id}}: {{row.category}} at {{row.hotel_name}}",
+   "created": "{{row.incident_date}}",
+   "modified": "{{row.incident_date}}",
+   "summary": "{{row.severity}} {{row.category}} at {{row.hotel_name}} on {{row.incident_date|date}} involving {{row.person_text}}; {{row.status}}.",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Incident",
+       "{{row.incident_id}}"
+      ],
+      [
+       "Hotel",
+       "{{row.hotel_name}} ({{row.operating_model}}), {{row.region}}"
+      ],
+      [
+       "Date and time",
+       "{{row.incident_date|date}} at {{row.incident_time}}"
+      ],
+      [
+       "Location",
+       "{{row.location}}"
+      ],
+      [
+       "Category",
+       "{{row.category}}"
+      ],
+      [
+       "Severity",
+       "{{row.severity}}"
+      ],
+      [
+       "Person involved",
+       "{{row.person_text}}"
+      ],
+      [
+       "Investigator",
+       "{{row.investigator}}"
+      ],
+      [
+       "General manager",
+       "{{row.gm_name}}"
+      ]
+     ]
+    },
+    {
+     "h1": "What happened"
+    },
+    {
+     "p": "{{row.description}}"
+    },
+    {
+     "h1": "Immediate action"
+    },
+    {
+     "p": "{{row.immediate_action}}"
+    },
+    {
+     "h1": "Outcome"
+    },
+    {
+     "kv": [
+      [
+       "Injury",
+       "{{row.injury_yn}}"
+      ],
+      [
+       "Hospital treatment",
+       "{{row.hospital_yn}}"
+      ],
+      [
+       "Days lost",
+       "{{row.days_lost}}"
+      ]
+     ]
+    },
+    {
+     "h1": "Root cause"
+    },
+    {
+     "p": "{{row.root_cause}}"
+    },
+    {
+     "h1": "Regulatory and claims"
+    },
+    {
+     "bullets": [
+      "{{row.riddor_text}}",
+      "{{row.claim_text}}"
+     ]
+    },
+    {
+     "h1": "Learning and actions"
+    },
+    {
+     "p": "{{row.lesson}}"
+    },
+    {
+     "h1": "Status"
+    },
+    {
+     "p": "{{row.status_text}}"
+    },
+    {
+     "h1": "Other incidents at this hotel in 2026"
+    },
+    {
+     "table": {
+      "columns": [
+       "Incident",
+       "Date",
+       "Category",
+       "Severity",
+       "Status"
+      ],
+      "sql": "SELECT incident_id, strftime('%d/%m/%Y', incident_date), category, severity, status FROM incidents WHERE hotel_id = '{{row.hotel_id}}' AND incident_date >= '2026-01-01' AND incident_id <> '{{row.incident_id}}' ORDER BY incident_date"
+     }
+    }
+   ]
+  }
+ }
+]

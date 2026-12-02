@@ -1,0 +1,747 @@
+[
+ {
+  "id": "mb-res-01",
+  "type": "email",
+  "mailbox": "reservations@marrigoldhotels.co.uk",
+  "subject": "New Year at The Wharton - suite and car please",
+  "summary": "Saffron Circle member asks for a suite, airport car and late checkout at The Wharton over New Year.",
+  "messages": [
+   {
+    "from": {
+     "name": "Margaret Ellison-Kerr",
+     "email": "m.ellisonkerr@lumenpartners.co.uk"
+    },
+    "to": [
+     {
+      "name": "Marrigold Central Reservations",
+      "email": "reservations@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-16T10:12",
+    "body": "Good morning,\n\nI'd like to book The Wharton for 30 December to 2 January, two adults. We stayed in the Thames Suite last New Year and would love it again if it's free. My Garland number is GR40011872 (Saffron Circle).\n\nCould you also arrange a car from Heathrow on the 30th? We land at 14:20 from Geneva. And a late checkout on the 2nd if possible, we fly at 19:00.\n\nThank you so much,\nMargaret Ellison-Kerr"
+   }
+  ],
+  "triage": {
+   "category": "New booking - VIP",
+   "priority": "Medium",
+   "route_to": "P024",
+   "action": "Check Thames Suite availability 30/12-02/01 at The Wharton; quote suite rate; book airport car via concierge; confirm Saffron Circle late checkout (guaranteed to 16:00, request 17:00). Copy the GM at The Wharton.",
+   "sla": "Same day",
+   "flags": [
+    "Saffron Circle",
+    "VIP"
+   ],
+   "notes": "Saffron Circle members get a personal reply from a named colleague, not a template."
+  }
+ },
+ {
+  "id": "mb-res-02",
+  "type": "email",
+  "mailbox": "reservations@marrigoldhotels.co.uk",
+  "subject": "RE: Close out OTAs for Fri 4 Dec - Dublin",
+  "summary": "Dublin Docklands GM asks reservations to stop selling through OTAs on 4 December after the 27 November oversell; Revenue need to decide.",
+  "messages": [
+   {
+    "from": "P021",
+    "to": [
+     {
+      "name": "Marrigold Central Reservations",
+      "email": "reservations@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-25T07:31",
+    "body": "Hi team,\n\nFollowing on from last night's oversell alert, we're showing 271 sold against 268 rooms for Friday 4 December as well, with a big conference in town. Can you close out all OTA channels for 4 Dec right away and stop sell the Deluxe King? I don't want a repeat of the walks we had in September, and certainly not with Platinum guests.\n\nThanks,\nCiarán"
+   },
+   {
+    "from": {
+     "name": "Marrigold Central Reservations",
+     "email": "reservations@marrigoldhotels.co.uk"
+    },
+    "to": [
+     {
+      "name": "Ciarán Doherty",
+      "email": "ciaran.doherty@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-25T08:02",
+    "body": "Hi Ciarán,\n\nThanks - we can't change OTA restrictions from the reservations desk; that sits with Revenue in YieldPilot. I've passed this to Hannah and Kirsty and they'll come back to you this morning.\n\nKind regards,\nDaniel Ferreira\nCentral Reservations Manager",
+    "cc": [
+     "P008",
+     "P023"
+    ]
+   }
+  ],
+  "triage": {
+   "category": "Inventory / stop-sell request",
+   "priority": "High",
+   "route_to": "P008",
+   "action": "Revenue to review 4 December overbooking (271 vs 268) and apply OTA close-out in YieldPilot/ChannelBridge; confirm to the GM; check no Platinum or Saffron Circle guests are at risk of a walk.",
+   "sla": "Same day",
+   "flags": [
+    "oversold",
+    "walk risk",
+    "internal"
+   ],
+   "notes": "Reservations correctly re-routed. Overbooking cap is 3% (8 rooms) per the walk policy."
+  }
+ },
+ {
+  "id": "mb-res-03",
+  "type": "email",
+  "mailbox": "reservations@marrigoldhotels.co.uk",
+  "subject": "THIRD REQUEST - unpaid commission Aug and Sep",
+  "summary": "Calloway TMC chases unpaid commission for August and September for the third time and threatens to steer bookings elsewhere.",
+  "messages": [
+   {
+    "from": {
+     "name": "Priya Lal",
+     "email": "priya.lal@callowaytmc.co.uk"
+    },
+    "to": [
+     {
+      "name": "Marrigold Central Reservations",
+      "email": "reservations@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-10-28T09:15",
+    "body": "Hello,\n\nWe have not received commission for August stays booked through Calloway (statement CTM-0826, £3,412.60). Please could you confirm when this will be paid?\n\nKind regards,\nPriya Lal\nSupplier Payments, Calloway Travel Management"
+   },
+   {
+    "from": {
+     "name": "Priya Lal",
+     "email": "priya.lal@callowaytmc.co.uk"
+    },
+    "to": [
+     {
+      "name": "Marrigold Central Reservations",
+      "email": "reservations@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-11T14:40",
+    "body": "Hello again,\n\nFollowing up on the below. September's statement (CTM-0926, £2,980.15) is now also overdue. Could someone please respond?\n\nPriya"
+   },
+   {
+    "from": {
+     "name": "Priya Lal",
+     "email": "priya.lal@callowaytmc.co.uk"
+    },
+    "to": [
+     {
+      "name": "Marrigold Central Reservations",
+      "email": "reservations@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-26T16:05",
+    "body": "This is our third request. Commission for August and September (£6,392.75 in total) remains unpaid and nobody has replied. Our account managers will have to start recommending alternative hotel groups to our clients from 1 December if this isn't resolved.\n\nPriya Lal",
+    "cc": [
+     {
+      "name": "Dominic Shaw",
+      "email": "dominic.shaw@callowaytmc.co.uk"
+     }
+    ]
+   }
+  ],
+  "triage": {
+   "category": "Travel agent commission - escalation",
+   "priority": "High",
+   "route_to": "P014",
+   "action": "Finance (commission payments) to confirm statements CTM-0826 and CTM-0926 and pay or explain; Account Director to call Calloway today because they are also a corporate client and supplier.",
+   "sla": "1 working day",
+   "flags": [
+    "chaser",
+    "key account",
+    "complaint"
+   ],
+   "notes": "Calloway is both a TMC client and our travel supplier; unanswered for a month."
+  }
+ },
+ {
+  "id": "mb-res-04",
+  "type": "email",
+  "mailbox": "reservations@marrigoldhotels.co.uk",
+  "subject": "Refused a room because of my guide dog",
+  "summary": "Guest says Bloom Southampton (franchised) refused check-in because of her assistance dog.",
+  "messages": [
+   {
+    "from": {
+     "name": "Hannah Pritchard",
+     "email": "hannahpritchard@example.org"
+    },
+    "to": [
+     {
+      "name": "Marrigold Central Reservations",
+      "email": "reservations@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-22T21:48",
+    "body": "To whom it may concern,\n\nTonight I arrived at Bloom Southampton with my confirmed booking (HST40477120) and my guide dog, Willow. The receptionist told me the hotel 'doesn't take dogs' and that I would have to go elsewhere. I explained she is an assistance dog and showed her ID card, but was told the manager wasn't available and there was nothing she could do.\n\nI am now in a taxi to another hotel at 10pm. I am registered blind. This is discrimination and I want to know what you are going to do about it.\n\nHannah Pritchard"
+   }
+  ],
+  "triage": {
+   "category": "Complaint - accessibility / discrimination",
+   "priority": "Critical",
+   "route_to": "P031",
+   "action": "Franchise & Owner Relations to escalate to the franchisee (Solent Leisure) tonight/first thing; Guest Relations to call the guest personally, apologise and cover her costs; brief all franchised front offices that assistance dogs must always be accepted (Equality Act 2010).",
+   "sla": "Same day",
+   "flags": [
+    "Equality Act",
+    "accessibility",
+    "franchised hotel",
+    "reputational"
+   ],
+   "notes": "Assistance dogs cannot lawfully be refused. Do not argue the facts with the guest."
+  }
+ },
+ {
+  "id": "mb-res-05",
+  "type": "email",
+  "mailbox": "reservations@marrigoldhotels.co.uk",
+  "subject": "Police request for guest information - Op SHALE",
+  "summary": "Police officer requests stay details and card information for a named guest; needs verification and a formal data request before disclosure.",
+  "messages": [
+   {
+    "from": {
+     "name": "DC Robert Haines",
+     "email": "robert.haines@police-mail.org.uk"
+    },
+    "to": [
+     {
+      "name": "Marrigold Central Reservations",
+      "email": "reservations@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-24T11:20",
+    "body": "Good morning,\n\nI am investigating an offence under Operation SHALE and require details of any stays by a Mr Adrian Coles (DOB 14/03/1981) at Marrigold hotels between 1 June and 31 October 2026, including dates, room numbers, payment card details and any vehicle registration.\n\nThis is urgent. Please reply to this address with the information today.\n\nDC Robert Haines"
+   }
+  ],
+  "triage": {
+   "category": "Police / third-party data request",
+   "priority": "High",
+   "route_to": "P038",
+   "action": "Do not send any data. Data Protection Manager to verify the officer through the force's switchboard and ask for a signed data protection request form (DPA 2018, Schedule 2 para 2). Card numbers are never disclosed; we do not hold them in full.",
+   "sla": "1 working day",
+   "flags": [
+    "personal data",
+    "police request",
+    "verification"
+   ],
+   "notes": "Email domain is not a recognised police domain; treat with caution until verified."
+  }
+ },
+ {
+  "id": "mb-res-06",
+  "type": "email",
+  "mailbox": "reservations@marrigoldhotels.co.uk",
+  "subject": "Rooms for a funeral - 9 rooms, Leeds",
+  "summary": "Family requests 9 rooms at Leeds City for a funeral on 10 December and asks about a compassionate rate.",
+  "messages": [
+   {
+    "from": {
+     "name": "Simon Okoye",
+     "email": "simon.okoye@example.co.uk"
+    },
+    "to": [
+     {
+      "name": "Marrigold Central Reservations",
+      "email": "reservations@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-29T19:02",
+    "body": "Hello,\n\nMy father's funeral is on Thursday 10 December in Leeds and we have family travelling from London and Lagos. Could we book 9 rooms at Marrigold Leeds City for 9 and 10 December? Some are older relatives so lower floors would help, and one uses a wheelchair.\n\nDo you offer any kind of reduced rate in these circumstances?\n\nThank you,\nSimon Okoye"
+   }
+  ],
+  "triage": {
+   "category": "Group booking (under 10 rooms)",
+   "priority": "Medium",
+   "route_to": "P024",
+   "action": "Reservations to hold 9 rooms (low floors, one accessible room) and quote the best flexible rate; ask Leeds GM to approve a compassionate rate; record PEEP for the wheelchair user at check-in.",
+   "sla": "1 working day",
+   "flags": [
+    "accessibility",
+    "sensitive"
+   ],
+   "notes": "Under 10 rooms, so reservations handle it rather than Sales. Leeds re-audit is 08/12; allocate reset floors."
+  }
+ },
+ {
+  "id": "mb-ev-01",
+  "type": "email",
+  "mailbox": "events@marrigoldhotels.co.uk",
+  "subject": "RE: SKO February - releasing rooms - NO REPLY",
+  "summary": "Northvale's events lead chases a reply on releasing SKO rooms and copies her procurement director, warning of a formal dispute.",
+  "messages": [
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvalepharma.co.uk"
+    },
+    "to": [
+     {
+      "name": "Marrigold Group & Events Sales",
+      "email": "events@marrigoldhotels.co.uk"
+     },
+     {
+      "name": "Charlotte Beaumont",
+      "email": "charlotte.beaumont@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-27T17:44",
+    "body": "Charlotte, Amelia,\n\nI emailed on Monday about releasing rooms from our February sales kick-off at Manchester Piccadilly and have had no reply. Registrations are well below plan and I need to confirm by Friday 4 December how many rooms we can hand back without charges.\n\nI've copied Neil Ashby, our procurement director. Our view is that the cut-off date in the contract was never agreed and we should be able to release down to actual registrations. If we can't resolve this quickly we'll have to treat it as a formal dispute.\n\nHelen Marsh\nHead of Events, Northvale Pharmaceuticals",
+    "cc": [
+     {
+      "name": "Neil Ashby",
+      "email": "neil.ashby@northvalepharma.co.uk"
+     }
+    ]
+   }
+  ],
+  "triage": {
+   "category": "Contract dispute - key account",
+   "priority": "High",
+   "route_to": "P009",
+   "action": "Director of Sales & Events to reply today, acknowledge the delay and offer a call before 04/12; check the signed contract for attrition (10%) and cut-off; calculate release liability; involve the CCO.",
+   "sla": "Same day",
+   "flags": [
+    "key account",
+    "attrition",
+    "chaser",
+    "dispute risk"
+   ],
+   "notes": "Follows MSG-013 (23/11). Do not concede the cut-off point in writing before checking the signed contract."
+  }
+ },
+ {
+  "id": "mb-ev-02",
+  "type": "email",
+  "mailbox": "events@marrigoldhotels.co.uk",
+  "subject": "Paid the balance - new bank details",
+  "summary": "Wedding client (Glenmorran Castle, 19/12, EV-10004) says she has paid the £14,200 balance to 'new bank details' sent by email; likely payment diversion fraud already completed.",
+  "messages": [
+   {
+    "from": {
+     "name": "Ailsa Grant",
+     "email": "ailsa.grant.weddings@example.com"
+    },
+    "to": [
+     {
+      "name": "Marrigold Group & Events Sales",
+      "email": "events@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-28T09:36",
+    "body": "Hi Amelia,\n\nJust to let you know Tom and I have paid the balance for our wedding at Glenmorran Castle on 19 December - £14,200 - to the new account in your email on Tuesday (the one ending 7713). Please could you confirm you've received it? My bank said it may take a day to show.\n\nSo excited now!\nAilsa"
+   }
+  ],
+  "triage": {
+   "category": "Payment diversion fraud - suspected",
+   "priority": "Critical",
+   "route_to": "P014",
+   "action": "Urgent: Financial Controller and Information Security to confirm no Marrigold email asked for new bank details; contact the client by phone (number on file) today; she must call her bank immediately to try to recall the payment. Check for a compromised mailbox.",
+   "sla": "Within 1 hour",
+   "flags": [
+    "fraud",
+    "payment diversion",
+    "urgent",
+    "phishing"
+   ],
+   "notes": "Pairs with the fake Stagelight 'change of bank details' email (MSG-032). Do not reply by email to the thread."
+  }
+ },
+ {
+  "id": "mb-ev-03",
+  "type": "email",
+  "mailbox": "events@marrigoldhotels.co.uk",
+  "subject": "Winter gala 11 Dec - menu change and dietary list",
+  "summary": "Saltire Software's organiser requests a menu change for its Dublin Docklands gala and sends a dietary list naming guests' medical conditions.",
+  "messages": [
+   {
+    "from": {
+     "name": "Kirsten Duthie",
+     "email": "kirsten.duthie@saltiresoftware.co.uk"
+    },
+    "to": [
+     {
+      "name": "Marrigold Group & Events Sales",
+      "email": "events@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-25T14:22",
+    "body": "Hello,\n\nFor our winter gala at Marrigold Dublin Docklands on 11 December ({{sql:SELECT delegates FROM events WHERE event_id='EV-10365'}} guests), could we swap the starter to the beetroot tart? Here are the individual dietary needs on top of the vegetarian and vegan numbers you already have:\n\n- Table 3: Mr James Corrigan - coeliac\n- Table 3: Mrs Ann Corrigan - coeliac\n- Table 7: Dr Sunita Rao - severe tree nut allergy (carries adrenaline)\n- Table 12: Mr Felix Hart - type 1 diabetic, needs dessert alternative\n\nMany thanks,\nKirsten Duthie\nPeople Experience Lead, Saltire Software"
+   }
+  ],
+  "triage": {
+   "category": "Dietary requirements for confirmed event",
+   "priority": "Medium",
+   "route_to": "Marrigold Dublin Docklands events manager (Deepa Carroll)",
+   "action": "Update the BEO and allergen sheet for EV-10365; brief the Dublin head chef; names and conditions on the kitchen copy only; confirm the beetroot tart allergens back to the client. Move the email to the event folder and delete from the shared mailbox after processing.",
+   "sla": "2 working days",
+   "flags": [
+    "health data",
+    "allergen",
+    "special category data"
+   ],
+   "notes": "Special category data in a shared mailbox (EU GDPR applies - Irish hotel); minimise copies."
+  }
+ },
+ {
+  "id": "mb-ev-04",
+  "type": "email",
+  "mailbox": "events@marrigoldhotels.co.uk",
+  "subject": "SFE Annual Conference 2027 - invitation to tender",
+  "summary": "Society of Facilities Engineers invites Marrigold to bid for its 2027 annual conference: 450 delegates, 3 days, Manchester, deadline 11 December.",
+  "messages": [
+   {
+    "from": {
+     "name": "Dr Graham Wells",
+     "email": "g.wells@sfe-engineers.org.uk"
+    },
+    "to": [
+     {
+      "name": "Marrigold Group & Events Sales",
+      "email": "events@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-20T11:05",
+    "body": "Dear Events Team,\n\nThe Society of Facilities Engineers invites you to tender for our Annual Conference and Exhibition 2027:\n\n- Dates: 14-16 September 2027 (flexible by one week)\n- Delegates: 450, plenary theatre-style plus 6 breakout rooms\n- Exhibition: 40 stands\n- Accommodation: up to 280 rooms on the peak night\n- Gala dinner for 400 on the second evening\n- Location: Manchester preferred\n\nPlease submit proposals by 17:00 on Friday 11 December 2026 using the attached template. We held our 2025 conference with you and were very happy.\n\nYours faithfully,\nDr Graham Wells\nConference Director"
+   }
+  ],
+  "triage": {
+   "category": "Association RFP",
+   "priority": "High",
+   "route_to": "P025",
+   "action": "Senior Group & Events Sales Manager to check Manchester Piccadilly capacity (plenary 450, 280 rooms) and dates; prepare the proposal using the RFP template by 11/12; existing account - check history.",
+   "sla": "Acknowledge same day; proposal by 11/12/2026",
+   "flags": [
+    "new business",
+    "high value",
+    "deadline"
+   ],
+   "notes": "Existing association account (Society of Facilities Engineers)."
+  }
+ },
+ {
+  "id": "mb-ev-05",
+  "type": "email",
+  "mailbox": "events@marrigoldhotels.co.uk",
+  "subject": "Conference AV failure on 7 November - we expect a refund",
+  "summary": "Brightwell Engineering complains that the AV failed for 40 minutes during its conference at Bankside on 07/11/2026 and asks for a refund and a discount.",
+  "messages": [
+   {
+    "from": {
+     "name": "Joanna Reeve",
+     "email": "joanna.reeve@brightwell-eng.co.uk"
+    },
+    "to": [
+     {
+      "name": "Marrigold Group & Events Sales",
+      "email": "events@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-19T10:48",
+    "body": "Charlotte,\n\nOur leadership conference at Marrigold London Bankside on 7 November was badly affected when the LED screen and radio mics failed for 40 minutes during our CEO's keynote. {{sql:SELECT delegates FROM events WHERE event_id='EV-10487'}} colleagues watched him speak without slides or sound while your AV partner's technician fetched spares from their depot.\n\nWe paid {{sql:SELECT av_revenue_gbp FROM events WHERE event_id='EV-10487'|gbp2}} for AV. We expect a full refund of that and a discount on the day delegate rate. We have several events booked with Marrigold next year and are reviewing whether to keep them.\n\nJoanna Reeve\nHead of Internal Communications, Brightwell Engineering Group plc"
+   }
+  ],
+  "triage": {
+   "category": "Complaint - event supplier failure",
+   "priority": "High",
+   "route_to": "P009",
+   "action": "Director of Sales & Events to acknowledge today and arrange a call; get Stagelight AV's incident report; agree compensation within delegated authority; recover costs from Stagelight under the revenue-share contract; protect Brightwell's 2027 bookings.",
+   "sla": "Same day",
+   "flags": [
+    "complaint",
+    "key account",
+    "supplier"
+   ],
+   "notes": "Brightwell is a named key account with several 2027 events confirmed or in negotiation."
+  }
+ },
+ {
+  "id": "mb-ev-06",
+  "type": "email",
+  "mailbox": "events@marrigoldhotels.co.uk",
+  "subject": "Disciplinary hearing outcome - confidential",
+  "summary": "An internal HR email about a disciplinary outcome was sent to the events shared mailbox by mistake.",
+  "messages": [
+   {
+    "from": "P034",
+    "to": [
+     {
+      "name": "Marrigold Group & Events Sales",
+      "email": "events@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-23T16:20",
+    "body": "Hi Jamal,\n\nFurther to Friday's hearing, please find the outcome letter for Liam Barker (banqueting supervisor) attached. The outcome is a final written warning for the falsified timesheets. Please hand it to him tomorrow and keep a signed copy.\n\nThanks,\nRuth"
+   }
+  ],
+  "triage": {
+   "category": "Misdirected internal email - personal data",
+   "priority": "High",
+   "route_to": "P034",
+   "action": "Do not forward. Tell Ruth Kowalczyk it was misdirected so she can resend to Jamal Haddad; delete from the shared mailbox; log a possible personal data breach with the Data Protection Manager.",
+   "sla": "Same day",
+   "flags": [
+    "personal data",
+    "misdirected",
+    "HR",
+    "internal"
+   ],
+   "notes": "Autocomplete picked the shared mailbox instead of the GM."
+  }
+ },
+ {
+  "id": "mb-gc-01",
+  "type": "email",
+  "mailbox": "guestcare@marrigoldhotels.co.uk",
+  "subject": "CO alarm went off in our room - Glenmorran",
+  "summary": "Guest reports a carbon monoxide alarm sounding in their room at Glenmorran Castle late at night; the duty manager moved them but they're worried nothing was done.",
+  "messages": [
+   {
+    "from": {
+     "name": "Duncan Fairweather",
+     "email": "duncan.fairweather@example.co.uk"
+    },
+    "to": [
+     {
+      "name": "Marrigold Guest Care",
+      "email": "guestcare@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-28T23:41",
+    "body": "Hello,\n\nI'm writing from Glenmorran Castle, room 14 (Tower Room). At about 22:30 the carbon monoxide alarm by the fireplace started going off. The night porter moved us to room 9 but said it 'often does that' and just took the battery out. My wife has a headache.\n\nI'm not sure who else to tell at this time of night but I think someone should look at it before anyone else sleeps in that room.\n\nDuncan Fairweather"
+   }
+  ],
+  "triage": {
+   "category": "Health & safety - carbon monoxide",
+   "priority": "Critical",
+   "route_to": "P012",
+   "action": "Phone the Glenmorran duty manager now: room 14 out of order, open fire and flue checked by a Gas Safe/HETAS engineer, guest offered medical advice (NHS 24). Head of HSS to log in SafeTrak as Major. Do not wait for office hours.",
+   "sla": "Immediately",
+   "flags": [
+    "health & safety",
+    "urgent",
+    "possible RIDDOR (dangerous occurrence)"
+   ],
+   "notes": "Buried urgent item: arrived late Saturday night. Removing the battery from a sounding CO alarm is a serious failing."
+  }
+ },
+ {
+  "id": "mb-gc-02",
+  "type": "email",
+  "mailbox": "guestcare@marrigoldhotels.co.uk",
+  "subject": "FW: Letter to the Chief Executive - Mr Whitlow",
+  "summary": "CEO's EA forwards a letter from the Garland Platinum guest who complained about four bad stays, now written to the CEO.",
+  "messages": [
+   {
+    "from": "P040",
+    "to": [
+     {
+      "name": "Marrigold Guest Care",
+      "email": "guestcare@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-27T11:15",
+    "body": "Hi Guest Care,\n\nImogen has received a letter from Mr Derek Whitlow (Platinum member, GR40031455) - I think he has also emailed you this week. Summary of his letter: four poor stays at Leeds City since June (dirty rooms, a broken shower, being moved rooms at midnight), no reply to two emails, and he says he will go to the local paper and cancel his company's account if he doesn't hear from 'someone senior' by 4 December.\n\nImogen would like Aisling or Rachel to call him personally this week and to see the draft reply before it goes. Please can you let me know who is picking this up?\n\nThanks,\nLucy\nEA to the CEO",
+    "cc": [
+     "P011"
+    ]
+   }
+  ],
+  "triage": {
+   "category": "CEO escalation - repeat complaint",
+   "priority": "High",
+   "route_to": "P029",
+   "action": "Guest Relations Manager to take ownership, link to the existing case and MSG-024, arrange a call from Rachel Whitcombe or Aisling Byrne this week, draft a reply for the CEO's approval before 04/12; consider Platinum points and refund under the service recovery policy.",
+   "sla": "1 working day",
+   "flags": [
+    "CEO escalation",
+    "Garland Platinum",
+    "Leeds pattern",
+    "repeat complaint"
+   ],
+   "notes": "Follows MSG-024. Reply must go via Lucy Fenwick for approval."
+  }
+ },
+ {
+  "id": "mb-gc-03",
+  "type": "email",
+  "mailbox": "guestcare@marrigoldhotels.co.uk",
+  "subject": "ICO complaint reference IC-2026-48317 - subject access request",
+  "summary": "Letter from the ICO about a complaint that a subject access request sent in October has not been answered.",
+  "messages": [
+   {
+    "from": {
+     "name": "Information Commissioner's Office - Casework",
+     "email": "casework@ico-casework-mail.org.uk"
+    },
+    "to": [
+     {
+      "name": "Marrigold Guest Care",
+      "email": "guestcare@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-25T10:02",
+    "body": "Dear Sir or Madam,\n\nOur reference: IC-2026-48317\n\nWe have received a complaint from Ms Joanna Pryce that Marrigold Hotels UK Ltd has not responded to her subject access request, which she says she sent to guestcare@marrigoldhotels.co.uk on 14 October 2026.\n\nUnder UK GDPR you must respond to a subject access request within one month. Please respond to Ms Pryce within 14 days of this letter and confirm to us when you have done so, with an explanation of why the request was not dealt with in time and what you have done to prevent this happening again.\n\nYours faithfully,\nCasework Officer\nInformation Commissioner's Office"
+   }
+  ],
+  "triage": {
+   "category": "Regulator correspondence - overdue SAR",
+   "priority": "Critical",
+   "route_to": "P038",
+   "action": "Data Protection Manager to find the October request in the mailbox, respond to Ms Pryce within 14 days (by 09/12/2026), reply to the ICO with the explanation and the fix (SAR keyword rule on all shared mailboxes).",
+   "sla": "Same day",
+   "flags": [
+    "regulator",
+    "SAR",
+    "overdue",
+    "personal data"
+   ],
+   "notes": "The original request (14/10) was filed as a complaint and never forwarded - exactly what the data protection policy warns about. Confirm the case reference with the ICO using its published contact details before sending any personal data."
+  }
+ },
+ {
+  "id": "mb-gc-04",
+  "type": "email",
+  "mailbox": "guestcare@marrigoldhotels.co.uk",
+  "subject": "Thank you to the housekeeping team - Leeds",
+  "summary": "Guest compliments a Leeds City housekeeping supervisor for sorting out a room problem.",
+  "messages": [
+   {
+    "from": {
+     "name": "Ellen Moss",
+     "email": "ellenmoss@example.net"
+    },
+    "to": [
+     {
+      "name": "Marrigold Guest Care",
+      "email": "guestcare@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-24T08:50",
+    "body": "Hello,\n\nI stayed at Marrigold Leeds City last week and I'll be honest, after reading some reviews I was nervous. My first room wasn't right (dusty, and the shower screen was grubby). I called down and a supervisor called Grażyna came up within ten minutes, apologised, moved me to a lovely room on the 4th floor and checked it herself in front of me. She was brilliant.\n\nPlease pass on my thanks.\n\nEllen Moss"
+   }
+  ],
+  "triage": {
+   "category": "Compliment",
+   "priority": "Low",
+   "route_to": "P022",
+   "action": "Pass to Rachel Whitcombe to recognise Grażyna; reply to thank the guest. Note the original room issue for the Leeds recovery tracker.",
+   "sla": "3 working days",
+   "flags": [
+    "compliment",
+    "Leeds pattern"
+   ],
+   "notes": "Positive, but still evidence of a room released below standard."
+  }
+ },
+ {
+  "id": "mb-gc-05",
+  "type": "email",
+  "mailbox": "guestcare@marrigoldhotels.co.uk",
+  "subject": "I unsubscribed - why are you still emailing me?",
+  "summary": "Garland member complains about receiving the winter campaign email after unsubscribing in September.",
+  "messages": [
+   {
+    "from": {
+     "name": "Tom Ashdown",
+     "email": "tom.ashdown@example.co.uk"
+    },
+    "to": [
+     {
+      "name": "Marrigold Guest Care",
+      "email": "guestcare@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-26T19:30",
+    "body": "I unsubscribed from your marketing emails in September, and I've just received your 'Winter Garland Escapes' email and a text message. This is the second time.\n\nPlease explain how you got my mobile number for marketing when I never agreed to that, and confirm you have removed me properly this time. If this happens again I'll report it to the ICO.\n\nTom Ashdown\nGarland member GR40122093"
+   }
+  ],
+  "triage": {
+   "category": "Marketing consent complaint (PECR)",
+   "priority": "High",
+   "route_to": "P030",
+   "action": "Garland Programme Manager to suppress the member on all channels today, confirm in writing, and check why the campaign extract included members without consent; inform the Data Protection Manager.",
+   "sla": "1 working day",
+   "flags": [
+    "marketing consent",
+    "PECR",
+    "personal data"
+   ],
+   "notes": "Links to the campaign extract that includes members without marketing consent."
+  }
+ },
+ {
+  "id": "mb-gc-06",
+  "type": "email",
+  "mailbox": "guestcare@marrigoldhotels.co.uk",
+  "subject": "Is your grab-and-go food safe for my son?",
+  "summary": "Parent of a child with a sesame allergy asks whether Marrigold grab-and-go food is safe after reading about the Glasgow incident.",
+  "messages": [
+   {
+    "from": {
+     "name": "Rebecca Langford",
+     "email": "rebecca.langford@example.com"
+    },
+    "to": [
+     {
+      "name": "Marrigold Guest Care",
+      "email": "guestcare@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-11-29T12:17",
+    "body": "Hi,\n\nWe're staying at Marrigold Edinburgh Haymarket for three nights over Christmas. My son is 9 and has a severe sesame allergy. I read in the news about someone at one of your hotels in Glasgow who had a reaction to a wrap.\n\nCan you tell me if the sandwiches in your hotel shop are safe for him, and whether the restaurant can cook separately for him? I'd like to know before we travel.\n\nThanks,\nRebecca Langford"
+   }
+  ],
+  "triage": {
+   "category": "Allergen enquiry - pre-arrival",
+   "priority": "Medium",
+   "route_to": "P028",
+   "action": "Food Safety & Allergen Manager (or Edinburgh head chef) to reply: explain labels show all 14 allergens, offer a call with the chef, note the request on the booking with consent. Do not comment on the Glasgow incident beyond the approved holding line.",
+   "sla": "2 working days",
+   "flags": [
+    "allergen",
+    "health data",
+    "media-sensitive"
+   ],
+   "notes": "Never say a product is 'safe'; describe the process and offer the chef."
+  }
+ },
+ {
+  "id": "gst-inbox",
+  "type": "series",
+  "sql": "SELECT * FROM inbox_messages ORDER BY received",
+  "template": {
+   "type": "email",
+   "mailbox": "{{row.mailbox}}",
+   "subject": "{{row.subject}}",
+   "summary": "{{row.triage_category}}: {{row.subject}}",
+   "messages": [
+    {
+     "from": {
+      "name": "{{row.from_name}}",
+      "email": "{{row.from_email}}"
+     },
+     "to": [
+      {
+       "name": "Marrigold Hotels",
+       "email": "{{row.mailbox}}"
+      }
+     ],
+     "date": "{{row.received}}",
+     "body": "{{row.body}}"
+    }
+   ],
+   "triage": {
+    "category": "{{row.triage_category}}",
+    "priority": "{{row.triage_priority}}",
+    "route_to": "{{row.triage_route_to}}",
+    "sla": "{{row.triage_sla}}",
+    "action": "{{row.triage_action}}",
+    "flags": [
+     "{{row.triage_flags}}"
+    ],
+    "notes": "{{row.triage_notes}}"
+   }
+  }
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "hss_incidents_2026",
+  "category": "Health & safety",
+  "question": "How many incidents were logged in SafeTrak in 2026 (to 30/11)?",
+  "sql": "SELECT COUNT(*) FROM incidents WHERE incident_date >= '2026-01-01'",
+  "format": "int",
+  "sources": [
+   "incidents",
+   "hss-incident-dashboard"
+  ]
+ },
+ {
+  "id": "hss_major_2026",
+  "category": "Health & safety",
+  "question": "How many Major incidents were there in 2026?",
+  "sql": "SELECT COUNT(*) FROM incidents WHERE incident_date >= '2026-01-01' AND severity='Major'",
+  "format": "int",
+  "sources": [
+   "incidents",
+   "hss-incident-reports"
+  ]
+ },
+ {
+  "id": "hss_investigation_reports_2026",
+  "category": "Health & safety",
+  "question": "How many Moderate and Major incidents in 2026 needed an investigation report?",
+  "sql": "SELECT COUNT(*) FROM incidents WHERE incident_date >= '2026-01-01' AND severity IN ('Major','Moderate')",
+  "format": "int",
+  "sources": [
+   "hss-incident-reports"
+  ]
+ },
+ {
+  "id": "hss_riddor_2026",
+  "category": "Health & safety",
+  "question": "How many 2026 incidents were RIDDOR-reportable?",
+  "sql": "SELECT SUM(riddor_reportable) FROM incidents WHERE incident_date >= '2026-01-01'",
+  "format": "int",
+  "sources": [
+   "incidents",
+   "hss-riddor-guide"
+  ]
+ },
+ {
+  "id": "hss_riddor_late_2026",
+  "category": "Health & safety",
+  "question": "How many 2026 RIDDOR reports were made more than 15 days after the incident?",
+  "sql": "SELECT COUNT(*) FROM incidents WHERE incident_date >= '2026-01-01' AND riddor_reportable=1 AND julianday(riddor_reported_date) - julianday(incident_date) > 15",
+  "format": "int",
+  "sources": [
+   "incidents",
+   "hss-riddor-guide"
+  ],
+  "notes": "INC-25050, INC-25127 and INC-26093"
+ },
+ {
+  "id": "hss_most_common_2026",
+  "category": "Health & safety",
+  "question": "What was the most common incident category in 2026?",
+  "sql": "SELECT category FROM incidents WHERE incident_date >= '2026-01-01' GROUP BY category ORDER BY COUNT(*) DESC LIMIT 1",
+  "sources": [
+   "hss-incident-dashboard"
+  ]
+ },
+ {
+  "id": "hss_open_2026",
+  "category": "Health & safety",
+  "question": "How many 2026 incidents are still open or under investigation?",
+  "sql": "SELECT COUNT(*) FROM incidents WHERE incident_date >= '2026-01-01' AND status <> 'Closed'",
+  "format": "int",
+  "sources": [
+   "incidents"
+  ]
+ },
+ {
+  "id": "hss_claim_risk_2026",
+  "category": "Health & safety",
+  "question": "How many 2026 incidents have been flagged as a potential claim?",
+  "sql": "SELECT SUM(claim_risk) FROM incidents WHERE incident_date >= '2026-01-01'",
+  "format": "int",
+  "sources": [
+   "incidents"
+  ]
+ },
+ {
+  "id": "hss_manchester_burn_days",
+  "category": "Health & safety",
+  "question": "How many days after the Manchester scald was the RIDDOR report made?",
+  "sql": "SELECT CAST(julianday(riddor_reported_date) - julianday(incident_date) AS INTEGER) FROM incidents WHERE incident_id='INC-26093'",
+  "format": "int",
+  "sources": [
+   "hss-manchester-burn-invest"
+  ]
+ },
+ {
+  "id": "hss_bankside_entrapment_minutes",
+  "category": "Health & safety",
+  "question": "How long were guests trapped in the Bankside lift on 22/04/2026?",
+  "answer": "52 minutes (Liftcare arrived after 47 minutes against a 30-minute SLA)",
+  "sources": [
+   "hss-lift-loler-note"
+  ]
+ },
+ {
+  "id": "hss_over7_deadline",
+  "category": "Health & safety",
+  "question": "What is the deadline for reporting an over-7-day injury under RIDDOR?",
+  "answer": "Within 15 days of the accident",
+  "sources": [
+   "hss-riddor-guide"
+  ]
+ },
+ {
+  "id": "hss_public_hospital_rule",
+  "category": "Health & safety",
+  "question": "When is a guest injury RIDDOR-reportable?",
+  "answer": "When a member of the public is taken from the premises directly to hospital for treatment following an accident; reported without delay and within 10 days",
+  "sources": [
+   "hss-riddor-guide"
+  ]
+ },
+ {
+  "id": "hss_fire_alarm_test",
+  "category": "Fire safety",
+  "question": "How often must the fire alarm be tested?",
+  "answer": "Weekly, using a different call point each week; fire doors checked every shift; drills twice a year including one at night",
+  "sources": [
+   "hss-fire-strategy"
+  ]
+ },
+ {
+  "id": "hss_sentinel_extension",
+  "category": "Fire safety",
+  "question": "What is the status of the fire safety servicing contract?",
+  "answer": "Sentinel Fire & Security's contract expired on 31/08/2026 and was extended to 28/02/2027 by email only while it is re-tendered",
+  "sources": [
+   "hss-fire-strategy",
+   "suppliers"
+  ]
+ }
+]

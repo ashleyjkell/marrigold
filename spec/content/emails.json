@@ -1,0 +1,1018 @@
+[
+ {
+  "id": "em-glasgow-allergen-first-24h",
+  "type": "email",
+  "importance": "high",
+  "subject": "URGENT: guest allergic reaction at Calendula Glasgow Merchant City - taken to hospital",
+  "summary": "The first 24 hours of the Glasgow sesame anaphylaxis incident (INC-26118): the franchisee's first report, Gavin Tennant's immediate instructions, Nadia Karim's site visit plan and the COO's decisions on a portfolio-wide PPDS check.",
+  "tags": [
+   "Glasgow",
+   "allergen",
+   "INC-26118",
+   "Natasha's Law",
+   "PPDS",
+   "franchise"
+  ],
+  "sharepoint_copy": {
+   "site": "hss",
+   "library": "Incident Reports",
+   "folder": "INC-26118 Glasgow Merchant City"
+  },
+  "messages": [
+   {
+    "from": {
+     "name": "Stuart Galbraith",
+     "email": "stuart.galbraith@merchantcityhotel.co.uk"
+    },
+    "to": [
+     "P012"
+    ],
+    "date": "2026-10-17T21:52",
+    "body": "Gavin,\n\nI'm sorry to be emailing you on a Saturday night but I was told to report anything serious to you straight away.\n\nAt about 19:40 tonight a guest staying in room 407 had a severe allergic reaction after eating a chicken and pesto wrap she bought from the grab-and-go market in our lobby. She told the duty manager she has a sesame allergy. Her husband used her adrenaline pen and we called 999. The ambulance took her to the Royal Infirmary at about 20:10. Her husband went with her. She is a Garland Gold member.\n\nEwan (our GM) is on site now. We have taken the rest of the wraps off sale. I have to be honest: the wraps did not have a full ingredients label, only a price sticker. We have been buying them from a local deli for about six weeks since our usual supplier had problems.\n\nWhat do you need us to do tonight?\n\nStuart Galbraith\nManaging Director, Merchant City Hotel Ltd",
+    "cc": [
+     "P031"
+    ]
+   },
+   {
+    "from": "P012",
+    "to": [
+     {
+      "name": "Stuart Galbraith",
+      "email": "stuart.galbraith@merchantcityhotel.co.uk"
+     }
+    ],
+    "date": "2026-10-17T22:31",
+    "body": "Stuart,\n\nThank you for calling it in straight away. The guest's welfare comes first, so please make sure Ewan or the duty manager keeps in touch with her husband tonight and offers whatever practical help they need (transport back, a room for the night, belongings).\n\nPlease do the following tonight, in this order:\n\n1. Withdraw **all** pre-packed for direct sale (PPDS) items from the grab-and-go market, not just the wraps. Nothing goes back on sale until Nadia Karim has checked the labels.\n2. Quarantine the remaining wraps from the same batch in a sealed bag in the chiller, labelled 'DO NOT USE - INCIDENT'. Keep the delivery note and any invoice from the deli.\n3. Preserve the CCTV for the lobby and market from 18:00 to 21:00.\n4. Take short written statements from the duty manager and the colleague on the till before they go home.\n5. Log it in SafeTrak tonight as an allergic reaction, severity Major. It should give you an incident number - please send it to me.\n\nTwo important don'ts: please don't discuss the cause with the guest, her family or anyone outside the business, and don't say anything in writing that admits fault. Be kind and apologise that she has been unwell, but leave the investigation to us. If a journalist calls, take a name and number and pass it to me.\n\nOn RIDDOR: from what you describe I don't think this is reportable (a reaction to food isn't treated as a work accident), but I'll confirm once I've seen the facts. Your local authority environmental health team will need to know, and I'll agree with Nadia who calls them on Monday.\n\nI'm on my mobile all night.\n\nGavin",
+    "cc": [
+     "P028",
+     "P003",
+     "P031"
+    ]
+   },
+   {
+    "from": {
+     "name": "Stuart Galbraith",
+     "email": "stuart.galbraith@merchantcityhotel.co.uk"
+    },
+    "to": [
+     "P012"
+    ],
+    "date": "2026-10-17T23:48",
+    "body": "Gavin,\n\nAll done. SafeTrak reference is INC-26118. CCTV saved to a USB and the system copy is locked. Statements taken. All PPDS items are off sale (wraps, salads, pots, cakes). Ewan spoke to the husband at the hospital at 23:15 - she is stable and being kept in overnight.\n\nStuart",
+    "cc": [
+     "P028",
+     "P031"
+    ]
+   },
+   {
+    "from": "P028",
+    "to": [
+     "P012",
+     {
+      "name": "Stuart Galbraith",
+      "email": "stuart.galbraith@merchantcityhotel.co.uk"
+     }
+    ],
+    "date": "2026-10-18T07:40",
+    "body": "Morning both,\n\nI'm on the 08:30 from Birmingham and should be with you by about 13:00, Stuart. When I'm on site I'll need:\n\n- the deli's name, address and any delivery notes or invoices since September;\n- your current allergen matrix and the date it was last updated;\n- the PPDS label template you were using before the supplier change;\n- the training records for whoever was stocking the market.\n\nFrom my first look at the photos Ewan sent, the wraps had a price label and a 'use by' sticker but no name, no ingredients list and no allergens in bold. That is a clear breach of the PPDS rules (Natasha's Law) and I'll say so in my report. I'll also check whether the supplier is on our approved list - I don't recognise the name.\n\nI'll call Glasgow City Council's food team first thing tomorrow and agree what they need from us.\n\nNadia",
+    "cc": [
+     "P003"
+    ]
+   },
+   {
+    "from": "P003",
+    "to": [
+     "P012",
+     "P028"
+    ],
+    "date": "2026-10-18T09:15",
+    "body": "Gavin, Nadia,\n\nThank you both - this has been handled well overnight. I've briefed Imogen.\n\nDecisions for now:\n\n1. Gavin calls Mr Fairlie today to check on his wife and to give him a single named contact. No discussion of cause or compensation on that call.\n2. Jonah drafts a holding statement today in case we get a media enquiry. Nothing goes out without my sign-off.\n3. Every hotel that sells PPDS food - managed and franchised - completes a label check and sends a photo of every PPDS line to Nadia by close of play on Wednesday 21 October. Callum and Sophie to make sure the GMs do it; Harriet to handle the franchisees.\n4. Merchant City Hotel stops buying from the deli with immediate effect. Harriet, please put that in writing to Stuart today under the franchise agreement.\n5. We hold a full incident review on Friday 6 November once Nadia's root cause review is drafted.\n\nSiobhan",
+    "cc": [
+     "P001",
+     "P041",
+     "P031",
+     "P015"
+    ]
+   },
+   {
+    "from": {
+     "name": "Stuart Galbraith",
+     "email": "stuart.galbraith@merchantcityhotel.co.uk"
+    },
+    "to": [
+     "P012"
+    ],
+    "date": "2026-10-18T16:05",
+    "body": "Gavin,\n\nUpdate: the guest was discharged from hospital at lunchtime and she and her husband have gone home. They have checked out and we have refunded the full stay. Nadia has been with us since one o'clock and has the supplier details.\n\nWe will cooperate fully. I'm sorry this happened in one of our hotels.\n\nStuart",
+    "cc": [
+     "P028",
+     "P031"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-leeds-reaudit-slipping",
+  "type": "email",
+  "subject": "Leeds City re-audit - date",
+  "summary": "Grace Mwangi chases the Leeds City brand re-audit due by the 60-day deadline; Rachel Whitcombe asks to defer; QualityLens can't come until 08/12, so the re-audit becomes overdue and needs a COO waiver.",
+  "tags": [
+   "Leeds",
+   "brand audit",
+   "re-audit",
+   "BrightStay",
+   "QualityLens"
+  ],
+  "sharepoint_copy": {
+   "site": "ops",
+   "library": "Brand Audits",
+   "folder": "2026/Leeds City"
+  },
+  "messages": [
+   {
+    "from": "P033",
+    "to": [
+     "P022"
+    ],
+    "date": "2026-11-05T10:12",
+    "body": "Hi Rachel,\n\nA reminder that under the audit methodology the Leeds re-audit has to happen within 60 days of the failed audit on {{sql:SELECT audit_date FROM brand_audits WHERE audit_id = 'BSA-5020'|date}}, so the latest date is {{sql:SELECT reaudit_due FROM brand_audits WHERE audit_id = 'BSA-5020'|date}}.\n\nQualityLens can send M. Okonkwo on Thursday 12 or Friday 13 November. On the tracker I can still see {{sql:SELECT actions_open FROM brand_audits WHERE audit_id = 'BSA-5020'}} of the {{sql:SELECT actions_raised FROM brand_audits WHERE audit_id = 'BSA-5020'}} actions open, mostly cleanliness and bathroom items.\n\nWhich date would you like? I need to confirm with QualityLens by Monday.\n\nThanks,\nGrace",
+    "cc": [
+     "P015"
+    ]
+   },
+   {
+    "from": "P022",
+    "to": [
+     "P033"
+    ],
+    "date": "2026-11-06T08:47",
+    "body": "Hi Grace,\n\nHonestly, neither date works for us. BrightStay changed both floor supervisors two weeks ago and the new ones are still finding their feet. The deep clean of the bathrooms on floors 3-6 hasn't started yet because we're still arguing with BrightStay about who pays for it.\n\nIf they audit us next week we will fail again, and a second fail would be far worse for the owner conversation than a short delay. Could we look at early December instead? By then the deep clean should be done and we'll have four weeks of the new room-check sign-off.\n\nRachel",
+    "cc": [
+     "P015"
+    ]
+   },
+   {
+    "from": "P015",
+    "to": [
+     "P022",
+     "P033"
+    ],
+    "date": "2026-11-06T12:20",
+    "body": "Rachel, Grace,\n\nI understand the reasoning, but we need to be careful. The 60-day rule exists for a reason, and Northpoint will ask about the re-audit date on the owner call on the 12th.\n\nRachel - is there any date before the end of November where you would be genuinely confident? Grace - what does QualityLens have later in November?\n\nCallum"
+   },
+   {
+    "from": "P033",
+    "to": [
+     "P015",
+     "P022"
+    ],
+    "date": "2026-11-09T09:05",
+    "body": "Callum, Rachel,\n\nQualityLens has nothing left in November for a full brand audit. The earliest slot with the same lead auditor is **Tuesday 8 December**. I've pencilled it in.\n\nThat is outside the 60-day window, so the re-audit will show as **overdue** on the audit tracker from 15/11 and it needs a written waiver from Siobhan under section 6 of the methodology. I'd suggest we ask for it now rather than after the date passes.\n\nGrace"
+   },
+   {
+    "from": "P015",
+    "to": [
+     "P033",
+     "P022"
+    ],
+    "date": "2026-11-10T07:58",
+    "body": "Thanks Grace. Go ahead and confirm 8 December with QualityLens. I'll ask Siobhan for the waiver today and I'll explain the date to Greg Lawson on Thursday's call.\n\nRachel - in return I need three things:\n\n1. The bathroom deep clean finished by Friday 4 December, whoever ends up paying.\n2. The action tracker updated every Friday and sent to me and Grace.\n3. A readiness check meeting on the morning of the 8th before the auditor arrives.\n\nCallum",
+    "cc": [
+     "P003"
+    ]
+   },
+   {
+    "from": "P022",
+    "to": [
+     "P015",
+     "P033"
+    ],
+    "date": "2026-11-10T09:30",
+    "body": "Understood and agreed on all three. I'll send the first tracker update this Friday. Thank you both.\n\nRachel"
+   }
+  ]
+ },
+ {
+  "id": "em-birmingham-rerating",
+  "type": "email",
+  "subject": "Calendula Birmingham Jewellery Quarter - food hygiene rating 3 and re-visit request",
+  "summary": "Nadia Karim, Harpreet Sandhu and Luca Moretti work through the FHRS rating of 3 at Calendula Birmingham Jewellery Quarter: corrective actions, the re-visit request to Birmingham City Council and the confirmed re-visit window.",
+  "tags": [
+   "Birmingham",
+   "FHRS",
+   "food hygiene",
+   "Pestguard",
+   "re-rating"
+  ],
+  "sharepoint_copy": {
+   "site": "fnb",
+   "library": "Food Safety & HACCP",
+   "folder": "Birmingham JQ re-rating"
+  },
+  "messages": [
+   {
+    "from": "P028",
+    "to": [
+     {
+      "name": "Harpreet Sandhu",
+      "email": "harpreet.sandhu@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-08-14T09:20",
+    "body": "Hi Harpreet,\n\nThe council's letter has come through. The inspection on {{sql:SELECT inspection_date FROM food_safety_inspections WHERE inspection_id = 'FSI-7045'|date}} gave the hotel a food hygiene rating of **{{sql:SELECT fhrs_rating FROM food_safety_inspections WHERE inspection_id = 'FSI-7045'}}**, with {{sql:SELECT hygiene_points FROM food_safety_inspections WHERE inspection_id = 'FSI-7045'}} points for hygiene, {{sql:SELECT structure_points FROM food_safety_inspections WHERE inspection_id = 'FSI-7045'}} for structure and {{sql:SELECT management_points FROM food_safety_inspections WHERE inspection_id = 'FSI-7045'}} for confidence in management.\n\nThe officer's findings were: \"{{sql:SELECT findings FROM food_safety_inspections WHERE inspection_id = 'FSI-7045'}}\"\n\nThe rating goes on the FSA website within 28 days and must be displayed. We have three options: appeal within 21 days (I don't think we have grounds), use the right to reply (worth doing), and ask for a re-visit once the problems are fixed. I want us to go for the re-visit as soon as we can show the fixes are working.\n\nBefore we ask, I need:\n\n1. Pestguard back on its monthly visits, with an emergency visit and proofing of the dry store this month.\n2. The cleaning schedule signed every day by the duty chef and checked weekly by you.\n3. Your kitchen team retrained on pest sightings and how to report them.\n\nCan we speak on Monday?\n\nNadia",
+    "cc": [
+     "P010"
+    ]
+   },
+   {
+    "from": {
+     "name": "Harpreet Sandhu",
+     "email": "harpreet.sandhu@marrigoldhotels.co.uk"
+    },
+    "to": [
+     "P028"
+    ],
+    "date": "2026-08-20T17:10",
+    "body": "Hi Nadia,\n\nProgress this week:\n\n- Pestguard came on Monday for an emergency visit and did the proofing on Wednesday (gaps behind the dry store shelving and under the goods-in door). Bait stations re-sited. Report attached to the SafeServe record.\n- The cleaning schedule is now on a clipboard in the kitchen, signed every shift, and I'm checking it each Friday.\n- All 11 kitchen colleagues have done the pest awareness toolbox talk.\n\nPestguard admitted they missed the June and July visits because their technician left and they didn't replace him. I've told them that's not acceptable.\n\nElizabeth Arkwright (the owner) has seen the rating on the council website and the local paper ran a short piece. She's not happy.\n\nHarpreet",
+    "cc": [
+     "P010"
+    ]
+   },
+   {
+    "from": "P028",
+    "to": [
+     {
+      "name": "Harpreet Sandhu",
+      "email": "harpreet.sandhu@marrigoldhotels.co.uk"
+     }
+    ],
+    "date": "2026-09-01T11:02",
+    "body": "Thanks Harpreet - that's good evidence.\n\nI've sent the re-visit request to Birmingham City Council today with the Pestguard report, photos of the proofing, the signed cleaning schedules and the training record, and paid the re-visit fee. The council should re-visit within three months of the request, so by the beginning of December at the latest.\n\nI've also asked Stuart Bell in procurement to rate Pestguard Red on the supplier register.\n\nNadia",
+    "cc": [
+     "P010"
+    ]
+   },
+   {
+    "from": "P010",
+    "to": [
+     "P028"
+    ],
+    "date": "2026-11-24T08:15",
+    "body": "Nadia,\n\nAny news from the council? Fiona has the owner on the phone again this week and I'd like to give her a date.\n\nLuca"
+   },
+   {
+    "from": "P028",
+    "to": [
+     "P010"
+    ],
+    "date": "2026-11-25T14:40",
+    "body": "Luca,\n\nYes - the council confirmed this morning that the re-visit will be in the week of 7 December. They won't give us the exact day.\n\nI'll be on site on 3 December for a mock inspection. The pest control visits have been made every month since August and the cleaning records are complete, so I'm cautiously confident of a 4 or a 5. You can tell Fiona the week, but please not a predicted rating.\n\nNadia",
+    "cc": [
+     {
+      "name": "Harpreet Sandhu",
+      "email": "harpreet.sandhu@marrigoldhotels.co.uk"
+     },
+     "P013"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-sentinel-fire-extension",
+  "type": "email",
+  "subject": "Sentinel Fire & Security - contract extension",
+  "summary": "The fire alarm and suppression maintenance contract with Sentinel Fire & Security ended on 31/08/2026 and continues only on an email extension; Kieran Walsh raises the risk and Stuart Bell agrees a formal variation while the re-tender completes.",
+  "tags": [
+   "Sentinel",
+   "fire safety",
+   "contract",
+   "procurement",
+   "supplier risk"
+  ],
+  "sharepoint_copy": {
+   "site": "finance",
+   "library": "Procurement & Contracts",
+   "folder": "Sentinel Fire"
+  },
+  "messages": [
+   {
+    "from": "P037",
+    "to": [
+     {
+      "name": "Mark Doyle",
+      "email": "mark.doyle@sentinelfire.co.uk"
+     }
+    ],
+    "date": "2026-08-28T10:05",
+    "body": "Dear Mark,\n\nOur contract with Sentinel for fire alarm, emergency lighting and suppression maintenance ends on {{sql:SELECT contract_end FROM suppliers WHERE supplier_id = 'SUP14'|date}}. The re-tender has taken longer than planned and we won't have a new contract in place by then.\n\nPlease can you confirm that Sentinel will continue to provide the full service across all hotels on the current terms and rates, month to month, until a new contract is signed or 31 December 2026 at the latest?\n\nKind regards,\nStuart",
+    "cc": [
+     "P039"
+    ]
+   },
+   {
+    "from": {
+     "name": "Mark Doyle",
+     "email": "mark.doyle@sentinelfire.co.uk"
+    },
+    "to": [
+     "P037"
+    ],
+    "date": "2026-08-28T15:42",
+    "body": "Hi Stuart,\n\nHappy to confirm we'll continue on the existing terms and rates on a rolling monthly basis until the end of December. Please treat this email as confirmation.\n\nBest regards,\nMark Doyle\nAccount Director, Sentinel Fire & Security Ltd",
+    "cc": [
+     "P039"
+    ]
+   },
+   {
+    "from": "P039",
+    "to": [
+     "P037"
+    ],
+    "date": "2026-11-12T16:20",
+    "body": "Hi Stuart,\n\nI'm getting uneasy about Sentinel. A few things:\n\n1. We are now ten weeks into an arrangement that rests on a two-line email. There's no restated SLA, no response times and nothing about who is liable if a visit is missed.\n2. Sentinel missed the quarterly alarm service at Marrigold Belfast Lagan in October and the emergency lighting test at Cardiff Bay is three weeks late. When I chased, their coordinator said they were 'prioritising contracted sites'.\n3. Our insurers' surveyor asked for a copy of the current maintenance contract at Edinburgh last week. I didn't have one to give him.\n\nFire safety maintenance is a legal duty under the Fire Safety Order and the Scottish equivalent. If something went wrong at a hotel with a missed service, an email extension isn't a strong position. Where are we with the tender?\n\nKieran"
+   },
+   {
+    "from": "P037",
+    "to": [
+     "P039"
+    ],
+    "date": "2026-11-13T09:35",
+    "body": "Kieran,\n\nFair challenge. Where we are:\n\n- Three bids received (Sentinel, plus two others). Evaluation panel on 4 December, with you on it please. Contract award before Christmas, start 1 February.\n- The email is binding on the existing terms, but I agree it's thin. Today I'm sending Sentinel a formal variation letter, signed by both sides, that restates the SLA, extends to 31 January and lists the missed visits to be completed by 27 November.\n- I'll add it to the corporate risk register as an open supplier risk (annual value {{sql:SELECT annual_value_gbp FROM suppliers WHERE supplier_id = 'SUP14'|gbp}}) and tell David Achebe.\n\nCan you send me the list of missed or late visits by site so I can attach it?\n\nStuart",
+    "cc": [
+     "P014"
+    ]
+   },
+   {
+    "from": "P039",
+    "to": [
+     "P037"
+    ],
+    "date": "2026-11-13T11:50",
+    "body": "Thanks Stuart, that helps. List attached in the shared tracker: Belfast quarterly alarm service (October), Cardiff Bay emergency lighting monthly test (overdue three weeks), and the Glasgow Clyde kitchen suppression six-monthly service due this month. I'll put the evaluation on 4 December in my diary.\n\nKieran",
+    "cc": [
+     "P012"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-copilot-salary-oversharing",
+  "type": "email",
+  "importance": "high",
+  "subject": "Copilot pilot: salary data surfaced from the People & Culture site",
+  "summary": "A Copilot pilot user received colleagues' salaries in an answer because the colleague directory workbook (with salaries) was shared with everyone; Aditi Sharma, Tomasz Wojcik and Nkechi Obi lock it down, log it and plan an oversharing review before the pilot review.",
+  "tags": [
+   "Copilot",
+   "oversharing",
+   "salaries",
+   "data protection",
+   "permissions"
+  ],
+  "sharepoint_copy": {
+   "site": "tech",
+   "library": "Data Protection",
+   "folder": "Breach log 2026"
+  },
+  "messages": [
+   {
+    "from": "P038",
+    "to": [
+     "P007"
+    ],
+    "date": "2026-11-16T10:48",
+    "body": "Tomasz,\n\nAn incident from the Copilot pilot this morning.\n\nA pilot user in the revenue team asked Copilot \"what do revenue analysts get paid here?\". Copilot answered with actual salaries for named colleagues and cited **Colleague directory (contains salaries).xlsx** in the Reward & Benefits library on the People & Culture site. She reported it straight away, which is exactly what we asked people to do.\n\nWhat I've found:\n\n- The file holds every colleague in the directory with job title, hotel, manager and salary.\n- The library inherits the site permissions, and the site is shared with 'Everyone except external users'. So every colleague could open it; Copilot just made it easy to find.\n- Copilot didn't break any permission. The permission was the problem.\n\nWhat I've done (10:20): removed the 'Everyone' access from that library, limited it to the People & Culture team, and applied the Highly Confidential label. The Purview audit log shows seven Copilot interactions that referenced the file since the pilot started on 2 November, from four users.\n\nMy view: this is an internal disclosure with a low risk to individuals, so it's unlikely to be reportable to the ICO, but it goes on the breach log and I'd like Nkechi to decide how we speak to the people affected.\n\nAditi",
+    "cc": [
+     "P005"
+    ]
+   },
+   {
+    "from": "P005",
+    "to": [
+     "P038",
+     "P007"
+    ],
+    "date": "2026-11-16T12:05",
+    "body": "Aditi, Tomasz,\n\nThank you for moving so quickly, and please thank the colleague who reported it.\n\nThat workbook is a working copy that Ruth and Liam pulled from PeopleHive for the reward benchmarking. It should never have sat in a library the whole company can see. That's on my team and I'm sorry.\n\nI agree with removing the access. I don't think we should delete the file until we know who opened it. I'd like the list of the four users so Ruth can speak to each of them personally and remind them the information is confidential. I don't want this to become a witch hunt - they asked a reasonable question.\n\nNkechi"
+   },
+   {
+    "from": "P007",
+    "to": [
+     "P038",
+     "P005"
+    ],
+    "date": "2026-11-17T08:30",
+    "body": "Agreed on both counts.\n\nThe bigger lesson is that the pilot will find whatever is over-shared, and this won't be the only file. Before the pilot review on 10 December I want:\n\n1. A data access governance report across all 11 sites showing anything shared with 'Everyone' or by organisation-wide links.\n2. Restricted content discovery switched on for the People & Culture site while we tidy it.\n3. A check of the Garland Rewards library - I'm told the winter campaign extract is in there.\n4. A one-page reminder to the {{fact:ppl_copilot_pilot_flagged}} pilot users about what to do if Copilot shows them something it shouldn't.\n\nAditi, can you own 1-3? Nkechi, can Liam add the reminder to the training plan?\n\nTomasz",
+    "cc": [
+     "P035"
+    ]
+   },
+   {
+    "from": "P038",
+    "to": [
+     "P007",
+     "P005"
+    ],
+    "date": "2026-11-17T15:10",
+    "body": "All three are with me. The breach log entry is DPB-26-019, risk assessed as low, not reportable, with the actions above. I'll bring the oversharing report to the pilot review.\n\nAditi"
+   }
+  ]
+ },
+ {
+  "id": "em-duplicate-expense-claim",
+  "type": "email",
+  "subject": "Expense claims - possible duplicate EXP-26-635 and three others to query",
+  "summary": "Megan Price flags claim EXP-26-635 as a duplicate of a claim already paid, plus claims where the amount claimed is more than the receipt and an alcoholic drink on a solo lunch; David Achebe sets out what to do.",
+  "tags": [
+   "expenses",
+   "duplicate claim",
+   "audit",
+   "policy"
+  ],
+  "sharepoint_copy": {
+   "site": "finance",
+   "library": "Expenses",
+   "folder": "Q4 2026 checks"
+  },
+  "messages": [
+   {
+    "from": "P036",
+    "to": [
+     "P014"
+    ],
+    "date": "2026-11-27T11:20",
+    "body": "Hi David,\n\nWhile clearing the approval queue I found a likely duplicate.\n\n**EXP-26-635** ({{sql:SELECT claimant_name FROM expense_claims WHERE claim_id = 'EXP-26-635'}}, submitted {{sql:SELECT submitted_date FROM expense_claims WHERE claim_id = 'EXP-26-635'|date}}) is for a lunch at {{sql:SELECT merchant FROM expense_claims WHERE claim_id = 'EXP-26-635'}} on {{sql:SELECT expense_date FROM expense_claims WHERE claim_id = 'EXP-26-635'|date}} for {{sql:SELECT claimed_amount FROM expense_claims WHERE claim_id = 'EXP-26-635'|gbp2}}. **EXP-26-604** is the same person, merchant, date and amount and was paid in October.\n\nWhile I was in there I pulled three more that don't look right:\n\n- **EXP-26-607**: claimed {{sql:SELECT claimed_amount FROM expense_claims WHERE claim_id = 'EXP-26-607'|gbp2}} against a receipt of {{sql:SELECT receipt_total FROM expense_claims WHERE claim_id = 'EXP-26-607'|gbp2}}. Already paid.\n- **EXP-26-631**: client entertainment, claimed {{sql:SELECT claimed_amount FROM expense_claims WHERE claim_id = 'EXP-26-631'|gbp2}} against a receipt of {{sql:SELECT receipt_total FROM expense_claims WHERE claim_id = 'EXP-26-631'|gbp2}}. Already paid.\n- **EXP-26-619**: evening meal, claimed {{sql:SELECT claimed_amount FROM expense_claims WHERE claim_id = 'EXP-26-619'|gbp2}} against a receipt of {{sql:SELECT receipt_total FROM expense_claims WHERE claim_id = 'EXP-26-619'|gbp2}}. Awaiting approval.\n- **EXP-26-612**: a solo lunch that includes a pint of lager. The expenses policy says no alcohol on solo meals.\n\nThe amounts are small but the pattern isn't great. How do you want me to handle them?\n\nMegan"
+   },
+   {
+    "from": "P014",
+    "to": [
+     "P036"
+    ],
+    "date": "2026-11-27T13:05",
+    "body": "Thanks Megan, good spot.\n\n1. EXP-26-635: reject as a duplicate and tell the approver (Hannah Okoro) why. Probably the app crashed and he resubmitted, but let's ask rather than assume.\n2. EXP-26-619: send it back to the claimant asking for the missing receipt or a corrected amount. Don't approve the difference without a receipt.\n3. EXP-26-607 and EXP-26-631: write to each claimant and their approver, explain the difference, and ask for a receipt for the extra or a repayment. If it's not resolved by the December payroll cut-off we recover it through payroll with their agreement.\n4. EXP-26-612: recover the cost of the drink and remind the claimant of the policy.\n\nThen please run a duplicate check (same claimant, date and amount) across all Q4 claims and tell me by 4 December if there are any more. I'll mention the pattern to Rajesh in my month-end note.\n\nDavid"
+   },
+   {
+    "from": "P036",
+    "to": [
+     "P014"
+    ],
+    "date": "2026-11-30T09:40",
+    "body": "Update:\n\n- EXP-26-635: Hannah confirmed he resubmitted after the app showed an error. Rejected.\n- EXP-26-607: Nadia says she paid for a colleague's lunch too and lost the second receipt. She's asked us to recover the difference from her December pay.\n- EXP-26-631: the claimant has found the tip receipt; I'm checking it.\n- EXP-26-619 and EXP-26-612: emails sent, no reply yet.\n\nQ4 duplicate check to follow by Friday.\n\nMegan"
+   }
+  ]
+ },
+ {
+  "id": "em-northvale-attrition",
+  "type": "email",
+  "importance": "high",
+  "subject": "Northvale SKO February 2027 - request to release rooms",
+  "summary": "Northvale asks to release 60 rooms a night from its Sales Kick-off block at Manchester Piccadilly; Amelia Chen works out the attrition position, Charlotte Beaumont chooses a recommended option and Amelia sends Helen Marsh three options ahead of the 03/12 cut-off review.",
+  "tags": [
+   "Northvale",
+   "EV-10001",
+   "attrition",
+   "room block",
+   "events contract",
+   "Manchester Piccadilly"
+  ],
+  "sharepoint_copy": {
+   "site": "sales",
+   "library": "Account Plans",
+   "folder": "Northvale"
+  },
+  "messages": [
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "to": [
+     "P009"
+    ],
+    "date": "2026-11-23T14:10",
+    "body": "Hi Charlotte,\n\nRegistration for our Sales Kick-off is slower than we hoped. Following the restructure of our regional sales team, quite a few people won't be coming. We'd like to release 60 rooms per night from our block for 9-11 February. Can you confirm there will be no charge?\n\nI'll also need the delegate numbers to stay at 420 for catering for now.\n\nHelen Marsh\nHead of Events & Travel, Northvale Pharmaceuticals",
+    "cc": [
+     "P025"
+    ]
+   },
+   {
+    "from": "P025",
+    "to": [
+     "P009"
+    ],
+    "date": "2026-11-23T16:35",
+    "body": "Charlotte,\n\nI've run the numbers on Helen's request (workbook attached).\n\n- Contract EV-10001 is on the 2026 terms: {{fact:sal_northvale_contracted_rn}} room nights (260 rooms on the nights of 9 and 10 February) at {{fact:sal_northvale_rate}}, with 10% attrition.\n- So Northvale must pay for at least {{fact:sal_northvale_floor}} room nights. They can release {{fact:sal_northvale_free_release}} room nights (26 a night) free of charge.\n- The rooming list currently has {{fact:sal_northvale_pickup}} room nights, but Helen expects about 60 names a night to drop out.\n- If they release 60 a night (120 room nights), the block falls to 400, which is 68 below the floor. The attrition charge would be {{fact:sal_northvale_release_liability}}.\n- The cut-off date in the contract is 10 January 2027, 30 days before arrival.\n\nOptions I'd suggest we offer:\n\n(a) Release 26 a night now at no charge.\n(b) Release 60 a night and pay the attrition charge.\n(c) Release 60 a night and we waive the charge if Northvale books at least 68 room nights at the group rate for its Customer Forum at Bankside on 14 January (EV-10405) by 31 December.\n\nI like (c): it keeps the relationship and the room nights.\n\nAmelia",
+    "attachments": [
+     "sal-northvale-attrition-calc"
+    ]
+   },
+   {
+    "from": "P009",
+    "to": [
+     "P025"
+    ],
+    "date": "2026-11-24T09:10",
+    "body": "Thanks Amelia, clear and correct.\n\nGo with (c) as our recommendation but offer all three, so Helen can take them to her procurement team. Jamal thinks Manchester can resell about 30 rooms a night on the 9th and 10th, so we won't lose much either way.\n\nPlease keep catering at 420 as she asked, but remind her the final numbers guarantee is 14 days before the event.\n\nCharlotte",
+    "cc": [
+     "P019"
+    ]
+   },
+   {
+    "from": "P025",
+    "to": [
+     {
+      "name": "Helen Marsh",
+      "email": "helen.marsh@northvale-pharma.co.uk"
+     }
+    ],
+    "date": "2026-11-27T10:20",
+    "body": "Dear Helen,\n\nThank you for letting us know early - it really helps.\n\nYour contract allows Northvale to reduce the room block by up to 10% without charge, so you can release up to 26 rooms a night now at no cost. Releasing 60 rooms a night takes the block below that allowance, and the contract would apply an attrition charge of {{fact:sal_northvale_release_liability}} (68 room nights at the group rate).\n\nWe'd like to find a way that works for you, so here are three options:\n\n1. Release 26 rooms a night now, at no charge, and review again at the cut-off date of 10 January.\n2. Release 60 rooms a night now, with the attrition charge above.\n3. Release 60 rooms a night now, and we will **waive the charge** if Northvale books at least 68 room nights at the same group rate for your Customer Forum at Marrigold London Bankside on 14 January, confirmed by 31 December.\n\nWe've kept your catering numbers at 420 as asked. Final numbers are needed 14 days before the event.\n\nCould we go through this on our call on Thursday 3 December?\n\nKind regards,\nAmelia",
+    "cc": [
+     "P009"
+    ]
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "to": [
+     "P025"
+    ],
+    "date": "2026-11-27T15:55",
+    "body": "Hi Amelia,\n\nThanks, that's really helpful and fair. Option 3 looks workable - we were going to book rooms for the Customer Forum anyway. I need to run it past procurement but I'll aim to confirm on Thursday.\n\nHelen",
+    "cc": [
+     "P009"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-fenmoor-leeds",
+  "type": "email",
+  "importance": "high",
+  "subject": "Fenmoor - room standards at Marrigold Leeds City",
+  "summary": "Fenmoor Insurance complains for the second time about dirty rooms at Leeds City and puts its 2027 Leeds volume at risk; Hamish Grant, Rachel Whitcombe and Marcus Delaney-Shaw agree commitments and a rate hold.",
+  "tags": [
+   "Fenmoor",
+   "Leeds",
+   "key account",
+   "cleanliness",
+   "at risk",
+   "EV-10008"
+  ],
+  "sharepoint_copy": {
+   "site": "sales",
+   "library": "Account Plans",
+   "folder": "Fenmoor Insurance"
+  },
+  "messages": [
+   {
+    "from": {
+     "name": "Adam Pickering",
+     "email": "adam.pickering@fenmoor.co.uk"
+    },
+    "to": [
+     "P044"
+    ],
+    "date": "2026-11-09T08:55",
+    "body": "Hamish,\n\nI'm sorry to be writing again. Two of our underwriters stayed at Marrigold Leeds City on 3 and 4 November. One found hair in the bath and a used towel behind the door; the other's room hadn't been serviced on the second day. That's the second time I've had to raise this since June.\n\nOur procurement team is reviewing the 2027 hotel programme now and, frankly, they are minded to move our Leeds volume to another hotel. I'm also nervous about the Christmas party on 11 December - 260 of our people and 30 rooms.\n\nWhat are you going to do about it?\n\nAdam Pickering\nProcurement Lead - Travel, Fenmoor Insurance plc"
+   },
+   {
+    "from": "P044",
+    "to": [
+     "P022"
+    ],
+    "date": "2026-11-09T10:15",
+    "body": "Rachel,\n\nSee below from Fenmoor. They're our biggest corporate account at Leeds - {{fact:sal_fenmoor_rn_ytd}} room nights so far this year against a target of {{fact:sal_fenmoor_rn_target}} - and the 2027 RFP is now marked at risk.\n\nWhat can we honestly promise them? I'd rather under-promise than have a third complaint.\n\nHamish",
+    "cc": [
+     "P004"
+    ]
+   },
+   {
+    "from": "P022",
+    "to": [
+     "P044"
+    ],
+    "date": "2026-11-10T07:40",
+    "body": "Hamish,\n\nYou're right to be worried, and Adam is right to complain. Where we are:\n\n- BrightStay is about to get a formal performance notice, and every room is being checked by one of my managers before it's released.\n- The bathroom deep clean starts this month and the brand re-audit is on 8 December.\n\nWhat I can promise Fenmoor:\n\n1. A named housekeeping supervisor for every Fenmoor booking, and those rooms inspected by a Marrigold manager (not BrightStay) before check-in.\n2. A walk-round with Adam and me on Monday 7 December to see the rooms and the function suite before the party.\n3. My mobile number for any Fenmoor guest with a problem, day or night.\n\nI'd also like to apologise to Adam directly.\n\nRachel",
+    "cc": [
+     "P004"
+    ]
+   },
+   {
+    "from": "P004",
+    "to": [
+     "P044",
+     "P022"
+    ],
+    "date": "2026-11-10T12:30",
+    "body": "Both,\n\nGood. Hamish, you can also offer to hold Fenmoor's 2026 Leeds rate of {{sql:SELECT lnr_regional_gbp FROM corporate_accounts WHERE account_id = 'CA006'|gbp}} for 2027 if they renew - I'll take the yield hit. Don't offer anything else on price until after the re-audit.\n\nI'm happy to call Adam's boss if it would help, but let's see how he responds first.\n\nMarcus"
+   },
+   {
+    "from": "P044",
+    "to": [
+     {
+      "name": "Adam Pickering",
+      "email": "adam.pickering@fenmoor.co.uk"
+     }
+    ],
+    "date": "2026-11-11T09:00",
+    "body": "Adam,\n\nThank you for telling us, and I'm sorry. Your colleagues should not have found their rooms like that, and it shouldn't have happened twice.\n\nRachel Whitcombe, the general manager, has asked me to pass on her personal apology, and she'll call you this week. Here's what we're doing for Fenmoor:\n\n- A named housekeeping supervisor for every Fenmoor booking, with each room checked by a Marrigold manager before check-in.\n- A walk-round with Rachel on Monday 7 December to see the rooms and the function suite ahead of your party.\n- A direct line to Rachel for any Fenmoor guest with a problem.\n- If you renew for 2027, we'll hold your 2026 Leeds rate for the year.\n\nThe hotel also has a full deep clean and an independent brand re-audit in early December.\n\nHamish",
+    "cc": [
+     "P022"
+    ]
+   },
+   {
+    "from": {
+     "name": "Adam Pickering",
+     "email": "adam.pickering@fenmoor.co.uk"
+    },
+    "to": [
+     "P044"
+    ],
+    "date": "2026-11-12T16:45",
+    "body": "Hamish,\n\nThank you - that's the response I needed, and Rachel's call this morning helped. The Christmas party goes ahead and I'll see you both on the 7th.\n\nI'll be straight with you though: procurement won't decide on the 2027 Leeds volume until after the party and the re-audit result.\n\nAdam",
+    "cc": [
+     "P022"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-northpoint-escalation",
+  "type": "email",
+  "importance": "high",
+  "subject": "Northpoint letter re Leeds City - handling",
+  "summary": "Fiona McCallum, Alasdair Fraser and Imogen Hartley-Rowe agree how to handle Northpoint Real Estate Fund II's formal complaint about Leeds City, through to the exec committee decision (no fee credit; Marrigold funds a deep clean and the re-audit) and the recovery plan v2 being sent.",
+  "tags": [
+   "Northpoint",
+   "Leeds",
+   "owner relations",
+   "management agreement",
+   "performance test"
+  ],
+  "sharepoint_copy": {
+   "site": "owners",
+   "library": "Owner Correspondence",
+   "folder": "Northpoint RE Fund II"
+  },
+  "messages": [
+   {
+    "from": "P013",
+    "to": [
+     "P006"
+    ],
+    "date": "2026-11-03T09:25",
+    "body": "Alasdair,\n\nGreg Lawson's letter dated 2 November arrived this morning (attached). In short, Northpoint wants:\n\n1. A written recovery plan for Leeds City within 14 days.\n2. BrightStay removed and housekeeping brought back in-house or re-tendered.\n3. A credit of the base management fee for June to November.\n4. Confirmation of where Leeds stands against the performance test, which he says he is 'reserving the right to rely on'.\n\nThe numbers behind his anger: since May Leeds has paid {{fact:own_leeds_base_fee_may_nov}} in base fees, while GOP for May-November is {{fact:own_leeds_gop_may_nov}} against a budget of {{fact:own_leeds_budget_gop_may_nov}}. RGI since May is {{fact:rev_leeds_rgi_may_nov}}.\n\nOn the performance test: it needs RGI below 92 for two consecutive full years. Leeds is at {{fact:rev_leeds_rgi_ytd}} for the year to date, so it isn't triggered - but if 2027 runs at the current rate he'll start counting.\n\nI suggest we acknowledge within 48 hours, offer a call next week and send a proper reply after that.\n\nFiona",
+    "cc": [
+     "P001"
+    ],
+    "attachments": [
+     "own-northpoint-letter"
+    ]
+   },
+   {
+    "from": "P006",
+    "to": [
+     "P013"
+    ],
+    "date": "2026-11-03T13:40",
+    "body": "Fiona,\n\nAgree with all of that. Please acknowledge today and offer Thursday 12 November for a call with Greg - you, me, Rachel and Callum.\n\nStart a draft reply but don't send it. Tone: we accept the service failure, we own the fix, but we don't concede on fees before the exec has discussed it, and we don't comment on the performance test beyond the facts.\n\nAlasdair",
+    "cc": [
+     "P001"
+    ]
+   },
+   {
+    "from": "P001",
+    "to": [
+     "P006",
+     "P013"
+    ],
+    "date": "2026-11-04T08:10",
+    "body": "Thanks both.\n\nI'd like to join the call with Greg, at least for the first ten minutes. He needs to hear from me that this has our full attention.\n\nOn fees, no credit without an exec discussion; I'll put Leeds on the agenda for the 18th. My instinct is that we should fund something tangible that fixes the problem rather than hand back fees. Remember Northpoint plans to exit the fund in 2028, so Greg cares about the hotel's trading record and its value, not just this year's cash.\n\nAnd please - no promises in the reply that Rachel can't deliver.\n\nImogen"
+   },
+   {
+    "from": "P006",
+    "to": [
+     "P013"
+    ],
+    "date": "2026-11-19T08:30",
+    "body": "Fiona,\n\nThe exec agreed Leeds yesterday:\n\n- **No base fee credit.**\n- Marrigold will fund a deep clean of all 220 rooms (£38,500 from the central brand fund) and the cost of the re-audit on 8 December.\n- BrightStay gets a formal performance notice on Friday 20 November: 30 days to cure, and termination for cause if January's KPIs are missed.\n- Recovery plan v2 to Greg by Friday 27 November.\n- Monthly owner calls until RGI is back above 100.\n\nPlease update the draft reply to reflect this and send it to me and Imogen by Tuesday.\n\nAlasdair",
+    "cc": [
+     "P001"
+    ],
+    "attachments": [
+     "own-northpoint-reply"
+    ]
+   },
+   {
+    "from": "P013",
+    "to": [
+     "P006"
+    ],
+    "date": "2026-11-26T17:05",
+    "body": "Alasdair,\n\nThe letter and recovery plan v2 went to Greg this afternoon, a day early. He's acknowledged and says he'll 'reserve judgement until the re-audit'. Monthly calls are in the diary from 10 December.\n\nFiona",
+    "cc": [
+     "P001"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-dublin-walked-guests",
+  "type": "email",
+  "subject": "Dublin Docklands - walked guests",
+  "summary": "Dublin Docklands' GM pushes back on walking guests; the cluster revenue manager explains the YieldPilot overbooking settings and proposes a 2% cap; the Director of Revenue keeps an interim weekend cap, signs off a permanent cap from 01/12 and asks for a full review; the 27/11 oversell is handled.",
+  "tags": [
+   "Dublin",
+   "overbooking",
+   "walked guests",
+   "YieldPilot",
+   "Garland"
+  ],
+  "sharepoint_copy": {
+   "site": "revenue",
+   "library": "Revenue Strategy",
+   "folder": "Dublin overbooking"
+  },
+  "messages": [
+   {
+    "from": "P021",
+    "to": [
+     "P023"
+    ],
+    "date": "2026-11-16T09:10",
+    "body": "Kirsty,\n\nWe walked four more guests on Saturday night, even with the manual 2% you put on the November weekends. That makes 31 since the start of September. One of Saturday's was a Garland Gold member who stays with us every month, and she was not shy about telling the front desk what she thought.\n\nI've read your draft cap. I'm not against it, but I don't want a blanket rule either: midweek we still get late cancellations from the conference crowd, and overbooking earns us real money on those nights. My team is taking the abuse at 11 o'clock at night, though, so something has to change at weekends.\n\nCan you show me what overbooking actually earned against what the walks cost before we lock anything in?\n\nCiaran",
+    "cc": [
+     "P008"
+    ]
+   },
+   {
+    "from": "P023",
+    "to": [
+     "P021"
+    ],
+    "date": "2026-11-16T14:25",
+    "body": "Ciaran,\n\nFair challenge. Here's what's going on.\n\nYieldPilot sets the overbooking level from the no-show and late-cancellation history. On peak nights Dublin was set to overbook by up to 4% (11 rooms), based on 2025 patterns. This year the mix has changed: more prepaid and Garland bookings, and those guests almost always turn up. So on the busy nights the model is overbooking for no-shows that aren't happening. Midweek you're right, the late cancellations are still there.\n\nThe hotel is running at RGI {{fact:rev_dublin_rgi_ytd}} for the year with occupancy of {{fact:rev_dublin_occ_oct}} in October, so there's very little slack on the nights that matter.\n\nSo the cap I'm proposing only bites on the busy nights:\n\n1. Cap overbooking at 2% (5 rooms) on any night forecast above 95%. Other nights stay as they are.\n2. No overbooking on nights where Garland Platinum and Saffron Circle arrivals are above 10% of rooms.\n3. Two agreed walk partners, with a rate agreed in advance and taxis booked by us.\n\nI'll put the walk costs against the overbooking revenue in the review for Hannah.\n\nKirsty",
+    "cc": [
+     "P008"
+    ]
+   },
+   {
+    "from": "P008",
+    "to": [
+     "P023",
+     "P021"
+    ],
+    "date": "2026-11-17T08:05",
+    "body": "Both,\n\nKeep the manual 2% on the remaining November weekends. I'll talk it through with you and Callum on Friday, and I want Kirsty's final proposal by Tuesday 24th so I can sign it off.\n\nCiaran - in the meantime please make sure every walk is logged in Hostara with the reason code and Garland tier, and that we follow the walk policy every time: paid room, transport and points. Platinum and above should only ever be walked as a last resort, with the duty manager's sign-off.\n\nKirsty - the full review (walks by night, cost, who was walked and what overbooking actually earned) by 30 November please. If the overbooking isn't paying for the walks and the damage, we stop it.\n\nHannah"
+   },
+   {
+    "from": "P008",
+    "to": [
+     "P023",
+     "P021"
+    ],
+    "date": "2026-11-23T17:40",
+    "body": "Kirsty, Ciaran,\n\nThanks for Friday. Signed off: from 1 December, a 2% cap (5 rooms) on any Dublin night forecast above 95%, no overbooking on Garland-heavy nights, and the two walk partners. Midweek nights below 95% stay on the YieldPilot setting. We'll review it at the end of January.\n\nKirsty, please make the change in YieldPilot and confirm.\n\nHannah",
+    "cc": [
+     "P004"
+    ]
+   },
+   {
+    "from": "P021",
+    "to": [
+     "P023"
+    ],
+    "date": "2026-11-25T07:20",
+    "body": "Kirsty,\n\nHeads-up for Friday 27th. We're showing 274 rooms sold against 268 after Emerald Isle Medtech picked up late, and a ChannelBridge sync delay meant two OTAs kept selling for about an hour last night. I've asked reservations to close all channels for Friday. Both walk partners are on standby.\n\nCiaran",
+    "cc": [
+     "P008",
+     "P024"
+    ]
+   },
+   {
+    "from": "P021",
+    "to": [
+     "P023",
+     "P008"
+    ],
+    "date": "2026-11-28T10:15",
+    "body": "Update: we walked 6 on Friday night. None were Garland Platinum or above, all six went to the walk partner with taxis paid, and the night manager called each of them on Saturday morning.\n\nThat makes 38 walked on 12 nights since 1 September.\n\nCiaran"
+   },
+   {
+    "from": "P023",
+    "to": [
+     "P008",
+     "P021"
+    ],
+    "date": "2026-11-30T08:45",
+    "body": "Hannah, Ciaran,\n\nThe review is attached. Headlines: 38 guests walked on 12 nights since 1 September, 3 of them Platinum or above, and a walk cost of about EUR 9,870. On the nights we walked, the extra rooms sold through overbooking barely covered the cost before you count the guest damage.\n\nRecommendation: keep the 2% cap permanently on nights above 95%, no overbooking on Garland-heavy nights, and a ChannelBridge sync alert for Dublin.\n\nKirsty",
+    "attachments": [
+     "rev-dublin-overbooking-review"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-glasgow-claim-insurers",
+  "type": "email",
+  "subject": "GC-24061 - Mr Fairlie's email and insurers",
+  "summary": "Guest Relations agrees a careful reply to the husband of the guest who had an allergic reaction at Glasgow Merchant City: the case is with insurers, no admission of liability, and a named contact.",
+  "tags": [
+   "Glasgow",
+   "GC-24061",
+   "insurers",
+   "claim",
+   "allergen",
+   "guest case"
+  ],
+  "sharepoint_copy": {
+   "site": "guest",
+   "library": "Guest Cases & Letters",
+   "folder": "GC-24061 Glasgow"
+  },
+  "messages": [
+   {
+    "from": "P029",
+    "to": [
+     "P011"
+    ],
+    "date": "2026-11-23T10:05",
+    "body": "Aisling,\n\nJames Fairlie (husband of Mrs Morven Fairlie, case GC-24061) emailed Guest Care this morning. He wants to know what went wrong, says nobody has told him anything since October and that the family is 'considering legal action'.\n\nWhere the case stands: status is '{{sql:SELECT status FROM guest_cases WHERE case_id = 'GC-24061'}}', and we refunded the full stay ({{sql:SELECT refund_gbp FROM guest_cases WHERE case_id = 'GC-24061'|gbp2}}) in October.\n\nI'd like to reply today. Draft:\n\n'Dear Mr Fairlie, I'm so sorry to hear you feel you've been left without information. We have investigated what happened and the hotel has accepted that the wrap was not properly labelled...'\n\nCan you and Gavin check it before it goes?\n\nZoe",
+    "cc": [
+     "P012"
+    ]
+   },
+   {
+    "from": "P012",
+    "to": [
+     "P029",
+     "P011"
+    ],
+    "date": "2026-11-23T11:30",
+    "body": "Zoe,\n\nPlease don't send that draft. The second sentence accepts fault, and the root cause review isn't finished.\n\nWhere things are:\n\n- The claim is being handled by Merchant City Hotel Ltd's public liability insurer, Northern Shield Insurance, because the franchisee operates the hotel. Their claims handler is the right contact for Mr Fairlie on anything to do with compensation.\n- Our broker, Ashdown Risk Partners, was notified on 19 October so that Marrigold's own cover is protected.\n- If a solicitor's letter of claim arrives, it goes to me and to the insurers unanswered.\n\nThe reply should: say we're sorry she was so unwell, confirm a full investigation is under way with the local authority involved, explain that the claim is with the hotel operator's insurers and give the claims handler's details, and give him you as his named contact for anything else. Nothing about the cause, the label or the supplier.\n\nGavin",
+    "cc": [
+     "P011"
+    ]
+   },
+   {
+    "from": "P011",
+    "to": [
+     "P029",
+     "P012"
+    ],
+    "date": "2026-11-24T08:50",
+    "body": "Agree with Gavin. Two more things, Zoe:\n\n- Please don't offer Garland points or any other goodwill gesture at this stage. It could look like a settlement offer.\n- Write it warmly. He's frightened and angry, and he has every right to be. Short sentences, his wife's name, and your direct number.\n\nOnce it's sent, add a note to the case file and put a reminder to call him in two weeks.\n\nAisling",
+    "attachments": [
+     "gst-glasgow-case-file"
+    ]
+   },
+   {
+    "from": "P029",
+    "to": [
+     "P011",
+     "P012"
+    ],
+    "date": "2026-11-24T15:20",
+    "body": "Sent at 15:05 with your changes. Case file updated and a call-back booked for Tuesday 8 December. I've also asked Guest Care to route anything else from Mr Fairlie straight to me.\n\nZoe"
+   }
+  ]
+ },
+ {
+  "id": "em-campaign-extract-consent",
+  "type": "email",
+  "importance": "high",
+  "subject": "Winter Bloom campaign - extract check before send",
+  "summary": "Aditi Sharma finds Garland members without marketing consent in the Winter Bloom campaign extract; Patrick Nolan halts the send, the agency deletes its copy and the extract is re-cut with the consent filter.",
+  "tags": [
+   "Garland Rewards",
+   "campaign",
+   "marketing consent",
+   "PECR",
+   "data protection",
+   "Saffron Digital"
+  ],
+  "sharepoint_copy": {
+   "site": "guest",
+   "library": "Garland Rewards",
+   "folder": "Winter Bloom campaign"
+  },
+  "messages": [
+   {
+    "from": "P030",
+    "to": [
+     "P038"
+    ],
+    "date": "2026-11-25T11:30",
+    "body": "Hi Aditi,\n\nQuick one before the Winter Bloom email goes out on 1 December via Saffron Digital. Could you give the extract a once-over from a data protection point of view? It's {{fact:gst_extract_rows}} members (a test cut for the first wave) and it's already with the agency so they can build the personalised versions.\n\nCampaign brief attached.\n\nThanks,\nPatrick",
+    "attachments": [
+     "gst-campaign-brief"
+    ]
+   },
+   {
+    "from": "P038",
+    "to": [
+     "P030"
+    ],
+    "date": "2026-11-26T09:15",
+    "body": "Patrick,\n\nPlease stop the send.\n\n{{fact:gst_extract_no_consent}} of the members in the extract ({{fact:gst_extract_no_consent_pct}}) have marketing_consent = 0. Under PECR we can't send them a marketing email, and some of them will have opted out explicitly. Sending would be a breach and a likely complaint to the ICO.\n\nTwo other things:\n\n1. The extract includes mobile numbers and year of birth, which the campaign doesn't need. Please drop them from the re-cut.\n2. The agency holds a copy. Please ask Saffron Digital to delete it and confirm in writing.\n\nSharing the file with the agency isn't a breach in itself (they're our processor under contract), but I'll log it.\n\nAditi",
+    "cc": [
+     "P011"
+    ]
+   },
+   {
+    "from": "P030",
+    "to": [
+     "P038"
+    ],
+    "date": "2026-11-26T10:40",
+    "body": "Aditi,\n\nSend halted - Saffron confirmed nothing has gone out. Sorry, that's a bad miss.\n\nRoot cause: the consent field in the Garland platform was renamed in the October release and the saved extract query was still filtering on the old field name, so the filter silently did nothing.\n\nI'll re-cut the extract with the consent filter, without mobile and year of birth, by Monday 30 November, and move the send to Thursday 3 December.\n\nPatrick",
+    "cc": [
+     "P011"
+    ]
+   },
+   {
+    "from": "P038",
+    "to": [
+     "P030"
+    ],
+    "date": "2026-11-27T09:00",
+    "body": "Thanks Patrick, that's the right fix. Please also:\n\n- add a consent check sign-off to the campaign brief template, so somebody checks the count before every send;\n- move the extract out of the Garland Rewards library (it's visible to the whole Loyalty site, and the Copilot pilot will find it) into a restricted folder.\n\nI've logged it as DPB-26-020, low risk, not reportable, as nothing was sent.\n\nAditi",
+    "attachments": [
+     "gst-campaign-extract-note"
+    ]
+   },
+   {
+    "from": "P030",
+    "to": [
+     "P038"
+    ],
+    "date": "2026-11-30T12:10",
+    "body": "All done. Saffron Digital confirmed deletion in writing this morning. The re-cut extract has {{sql:SELECT COUNT(*) FROM garland_campaign_extract WHERE marketing_consent = 1|int}} members, all with consent, and is now in a restricted folder. The send is on for Thursday.\n\nPatrick",
+    "cc": [
+     "P011"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "em-leeds-tupe-agency",
+  "type": "email",
+  "subject": "Leeds housekeeping - TUPE questions and the contract labour line",
+  "summary": "Rachel Whitcombe asks the HR Business Partner about rehiring a transferred room attendant, what happens under TUPE if BrightStay is terminated, and why the agency and contract labour line has jumped since May.",
+  "tags": [
+   "Leeds",
+   "TUPE",
+   "BrightStay",
+   "agency labour",
+   "housekeeping"
+  ],
+  "sharepoint_copy": {
+   "site": "people",
+   "library": "HR Policies",
+   "folder": "Leeds housekeeping TUPE"
+  },
+  "messages": [
+   {
+    "from": "P022",
+    "to": [
+     "P034"
+    ],
+    "date": "2026-11-12T13:30",
+    "body": "Hi Ruth,\n\nThree questions after this morning's owner call:\n\n1. One of the room attendants who transferred to BrightStay in May has asked if she can come back to work for us directly. Can we take her back?\n2. If we terminate BrightStay (the exec may serve a performance notice), what happens to the BrightStay staff working at Leeds? Do they come back to us?\n3. Will Kelly in finance keeps asking about the agency and contract labour line. It was {{fact:ppl_leeds_agency_jan_apr}} for January to April and {{fact:ppl_leeds_agency_may_nov}} for May to November. Northpoint will ask me the same question. How should I explain it?\n\nThanks,\nRachel"
+   },
+   {
+    "from": "P034",
+    "to": [
+     "P022"
+    ],
+    "date": "2026-11-13T10:10",
+    "body": "Hi Rachel,\n\n1. **Rehiring**: she is now a BrightStay employee, so she'd have to resign from BrightStay and apply to us through the normal process. Please check with Stuart Bell first - the BrightStay contract has a clause stopping either side from poaching the other's staff for six months, which may still apply. If we hire her, she starts a new contract with us.\n\n2. **If BrightStay goes**: if the work comes back in-house or goes to a new contractor, that is very likely another 'service provision change' under TUPE. The BrightStay colleagues who are mainly assigned to Leeds would transfer on their current terms, including any changes BrightStay has made since May. We'd need their employee liability information at least 28 days before the transfer, and we'd have to inform and consult. It's doable, but it takes about two months to do properly, so we should start planning now if termination is likely.\n\n3. **The labour line**: it isn't really 'agency' any more. From May it includes BrightStay's monthly invoice for the outsourced service, plus StaffBridge agency cover when BrightStay was short. Against that, the hotel's own payroll fell when the 31 colleagues transferred: average monthly payroll was {{sql:SELECT ROUND(AVG(payroll_gbp)) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-01' AND '2026-04'|gbp}} in January to April and {{sql:SELECT ROUND(AVG(payroll_gbp)) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-05' AND '2026-11'|gbp}} since May. So the fair comparison is payroll plus contract labour together, not the labour line on its own. Even on that basis housekeeping costs more than it did before, which is worth saying plainly to the owner.\n\nI've attached the TUPE briefing from the spring.\n\nRuth",
+    "attachments": [
+     "ppl-tupe-briefing",
+     "ppl-agency-usage"
+    ]
+   },
+   {
+    "from": "P022",
+    "to": [
+     "P034"
+    ],
+    "date": "2026-11-16T08:20",
+    "body": "That's really clear, thank you. Could you join the readiness meeting on 8 December? If the re-audit goes badly the TUPE timeline will matter.\n\nRachel"
+   },
+   {
+    "from": "P034",
+    "to": [
+     "P022"
+    ],
+    "date": "2026-11-16T09:05",
+    "body": "Yes, I'll be there. Before then I'll write a short note on the insourcing option: who would transfer, the timeline working back from a 1 February termination, and the cost of bringing the team back.\n\nRuth",
+    "cc": [
+     "P005"
+    ]
+   }
+  ]
+ }
+]

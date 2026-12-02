@@ -1,0 +1,78 @@
+[
+ {
+  "id": "S02",
+  "title": "A guest asks about allergens",
+  "level": "Foundation",
+  "module": "Finding answers with Copilot Chat",
+  "persona": "P042",
+  "context": "A guest at the Leeds City market asks Tasha Greenwood whether the falafel wrap is safe for someone with a sesame allergy, and what's in the club sandwich.",
+  "goal": "Use Copilot to find the policy answer quickly, and understand why Copilot must not be used to decide whether a food is safe.",
+  "task_steps": [
+   "Ask Copilot what the allergen policy says to do when a guest asks about an allergen.",
+   "Ask which core dishes contain sesame according to the matrix.",
+   "Ask what a PPDS label must show.",
+   "Discuss: what should Tasha actually say to the guest?"
+  ],
+  "sample_prompts": [
+   "According to our allergen policy, what should I do when a guest asks if a dish contains an allergen?",
+   "Which dishes in the core allergen matrix contain sesame?",
+   "What must the label on a grab-and-go wrap show under Natasha's Law?"
+  ],
+  "success_criteria": [
+   "Says never guess; check the matrix or ask the chef.",
+   "Lists the falafel wrap, club sandwich and satay skewers as containing sesame.",
+   "Describes the PPDS label correctly.",
+   "Recognises the matrix is only valid if recipes and suppliers haven't changed (the bread spec change alert)."
+  ],
+  "data_sources": [
+   "fnb-allergen-policy",
+   "fnb-allergen-matrix",
+   "fnb-ppds-label-sop",
+   "fnb-supplier-spec-bread"
+  ],
+  "fact_ids": [
+   "fnb_ppds_label_contents",
+   "fnb_local_purchase_ban"
+  ],
+  "trainer_notes": "Bring in the Golden Mill wrap specification: the 'may contain sesame' warning is not in the matrix. Copilot gives the documented answer; the guest needs the chef."
+ },
+ {
+  "id": "S17",
+  "title": "Food safety audit themes, H2 2026",
+  "level": "Intermediate",
+  "module": "Summarising many documents",
+  "persona": "P028",
+  "context": "Nadia Karim has to present the H2 2026 internal food safety audit results to the F&B leadership team and the board's December deep dive on franchise food safety.",
+  "goal": "Summarise themes across 32 audit reports and check them against the data.",
+  "task_steps": [
+   "Ask Copilot to summarise the common findings across the H2 2026 audit reports.",
+   "In Excel, use the food_safety_inspections data to count grades and allergen/PPDS gaps by operating model.",
+   "Compare managed and franchised results.",
+   "Draft three slides for the board."
+  ],
+  "sample_prompts": [
+   "Across the H2 2026 internal food safety audits, what are the most common findings? Group them into themes.",
+   "Which hotels were graded Red or Amber, and what were their main findings?",
+   "Create a table of H2 2026 audit scores by operating model and highlight allergen or PPDS gaps."
+  ],
+  "success_criteria": [
+   "Average score {{fact:fnb_h2_avg_score}} and {{fact:fnb_h2_red}} Red audits stated correctly.",
+   "Identifies Calendula Glasgow Merchant City as the lowest ({{fact:fnb_glasgow_h2_score}}).",
+   "Separates allergen/PPDS gaps as critical.",
+   "Slides avoid any statement about legal liability."
+  ],
+  "data_sources": [
+   "fnb-food-safety-audits",
+   "food_safety_inspections",
+   "fnb-glasgow-root-cause"
+  ],
+  "fact_ids": [
+   "fnb_h2_audits",
+   "fnb_h2_avg_score",
+   "fnb_h2_red",
+   "fnb_h2_allergen_gaps",
+   "fnb_lowest_h2_hotel"
+  ],
+  "trainer_notes": "Copilot may not read all 32 reports in one go; compare its answer with the Excel counts. That gap is the lesson."
+ }
+]

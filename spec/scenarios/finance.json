@@ -1,0 +1,127 @@
+[
+ {
+  "id": "S15",
+  "title": "Check expense claims against the policy",
+  "level": "Intermediate",
+  "module": "Copilot in Excel and reasoning over images",
+  "persona": "P036",
+  "context": "Megan Price has 35 expense claims from October and November to check before month-end, with receipt photos in the Expenses library.",
+  "goal": "Find every claim that breaks the expenses policy and draft the queries back to claimants.",
+  "task_steps": [
+   "Open the claims workbook and ask Copilot in Excel to flag claims where the claimed amount differs from the receipt total.",
+   "Add checks for the evening meal cap, entertainment per head and missing attendees.",
+   "Look for duplicates (same claimant, date, merchant and amount).",
+   "Open some receipt images to check alcohol on solo meals; note that Copilot may not read images in the library.",
+   "Draft a short query email for each claimant."
+  ],
+  "sample_prompts": [
+   "Add a column that flags any claim where Claimed is greater than Receipt total.",
+   "Which client entertainment claims have no attendees, or cost more than £60 per head?",
+   "Find any duplicate claims - same claimant, expense date, merchant and amount.",
+   "Draft a polite email to Chris Young asking about claim EXP-26-619."
+  ],
+  "success_criteria": [
+   "Over-claims found: {{fact:fin_claims_mismatch}}.",
+   "Evening meals over cap: {{fact:fin_claims_evening_over_cap}}.",
+   "Entertainment without attendees: {{fact:fin_claims_no_attendees}}; over £60 a head: {{fact:fin_claims_over_per_head}}.",
+   "Duplicate EXP-26-635 identified.",
+   "Alcohol on solo meals found from the receipts: {{fact:fin_claims_alcohol_solo}}."
+  ],
+  "data_sources": [
+   "fin-expense-claims-review",
+   "fin-claim-receipts",
+   "hub-expenses-policy-v2",
+   "expense_claims"
+  ],
+  "fact_ids": [
+   "fin_claims_mismatch",
+   "fin_claims_evening_over_cap",
+   "fin_claims_no_attendees",
+   "fin_claims_over_per_head",
+   "fin_claims_alcohol_solo",
+   "fin_duplicate_claim"
+  ],
+  "trainer_notes": "The alcohol check needs the receipt line items, which are only on the images. Good discussion of what Copilot can and can't see."
+ },
+ {
+  "id": "S16",
+  "title": "Which contracts expire by the end of the year?",
+  "level": "Intermediate",
+  "module": "Copilot in Excel",
+  "persona": "P037",
+  "context": "The board wants a signed position on every expired and expiring national contract by its December meeting. Stuart Bell has the contract register and 26 contract summaries.",
+  "goal": "Produce an accurate list of expired and expiring contracts, their value, risk and recommended action.",
+  "task_steps": [
+   "Filter the contract register for contracts that have expired or end by 31/12/2026.",
+   "Ask Copilot to total the annual value and highlight Red and Amber suppliers.",
+   "Cross-check one or two with the contract summaries and the board minutes.",
+   "Draft a table for the board: supplier, end date, value, issue, recommendation."
+  ],
+  "sample_prompts": [
+   "Which contracts have expired or expire by 31 December 2026? Show supplier, end date, annual value and RAG.",
+   "What's the total annual value of those contracts?",
+   "Which of these are safety-critical or handle personal data?",
+   "Draft a board table recommending an action for each one."
+  ],
+  "success_criteria": [
+   "{{fact:fin_contracts_expired}} expired and {{fact:fin_contracts_expiring_dec}} expiring contracts listed.",
+   "Total value {{fact:fin_expiring_value}}.",
+   "Sentinel Fire's email-only extension flagged against the procurement policy.",
+   "Recommendations are specific (sign roll-over, tender, switch)."
+  ],
+  "data_sources": [
+   "fin-contract-register",
+   "fin-supplier-contracts",
+   "fin-board-minutes-sep26",
+   "fin-procurement-policy",
+   "suppliers"
+  ],
+  "fact_ids": [
+   "fin_contracts_expired",
+   "fin_contracts_expiring_dec",
+   "fin_expiring_value",
+   "fin_email_extension_rule",
+   "fin_red_suppliers"
+  ]
+ },
+ {
+  "id": "S24",
+  "title": "Automate the expense pre-check with an agent flow",
+  "level": "Advanced",
+  "module": "Agent flows and automation",
+  "persona": "P014",
+  "context": "David Achebe wants every new expense claim checked against the policy before it reaches an approver, so that approvers stop paying over-claims.",
+  "goal": "Design (and if licensed, build) a flow that checks each claim and routes exceptions to Finance.",
+  "task_steps": [
+   "Write the rules from the expenses policy as plain checks (caps, alcohol, attendees, receipt match, duplicates, 30-day deadline).",
+   "Build a flow triggered when a row is added to the claims list.",
+   "Use conditions for the numeric checks and a Copilot prompt for reading the purpose and attendees.",
+   "Send exceptions to the Finance channel with the reason; let clean claims through to the approver.",
+   "Test with the October-November claims."
+  ],
+  "sample_prompts": [
+   "Turn the expenses policy into a checklist of rules a flow could test automatically.",
+   "For this claim, does it comply with the expenses policy? Give a yes/no and the reason.",
+   "Write the Teams message the flow should send when a claim fails a check."
+  ],
+  "success_criteria": [
+   "All six checks represented.",
+   "Duplicate detection compares claimant, date, merchant and amount.",
+   "Exceptions include the claim ID and the policy rule broken.",
+   "Test run flags the planted anomalies, including EXP-26-635."
+  ],
+  "data_sources": [
+   "hub-expenses-policy-v2",
+   "expense_claims",
+   "fin-expense-claims-review"
+  ],
+  "fact_ids": [
+   "fin_claims_mismatch",
+   "fin_duplicate_claim",
+   "hub_evening_meal_cap",
+   "hub_entertainment_cap"
+  ],
+  "agent_instructions": "You check expense claims for Marrigold Hotels against the Expenses policy v2.0. For each claim return: Compliant (Yes/No), the rule(s) broken, and a one-line note for the approver. Rules: breakfast £12, lunch £15, evening meal £35 per person; no alcohol on meals eaten alone or with colleagues; client entertainment £60 per head including drinks, with the name and organisation of every attendee; claimed amount must not exceed the receipt total; claims must be submitted within 30 days of the expense; flag possible duplicates (same claimant, date, merchant and amount). Do not approve or reject claims yourself; you only advise. Never include card numbers in your output.",
+  "trainer_notes": "Learners without Power Automate licences can do steps 1 and 3 in Copilot Chat."
+ }
+]

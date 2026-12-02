@@ -1,0 +1,107 @@
+[
+ {
+  "id": "EM-S01",
+  "title": "Catch up on the Northvale room release and reply",
+  "level": "Intermediate",
+  "module": "Copilot in Outlook",
+  "persona": "P009",
+  "context": "Charlotte Beaumont has been away and has a call with Northvale on Thursday 3 December about the Sales Kick-off room block.",
+  "goal": "Use Copilot to summarise the email thread, check the maths against the contract terms and draft a short follow-up.",
+  "task_steps": [
+   "Open the Northvale thread and ask Copilot to summarise it.",
+   "Ask what the attrition allowance is and how the charge was calculated.",
+   "Check the figures against the attrition workbook and the 2026 events contract terms.",
+   "Draft a short email to Helen Marsh confirming the agenda for Thursday."
+  ],
+  "sample_prompts": [
+   "Summarise the Northvale SKO email thread. What did Helen ask for, what did we offer and what did she say?",
+   "How was the attrition charge for Northvale worked out? Show the calculation.",
+   "Draft a short, friendly email to Helen Marsh confirming Thursday's call and the three options."
+  ],
+  "success_criteria": [
+   "States 520 contracted room nights, a floor of 468 and a free release of 52 (26 a night).",
+   "Gives the charge for releasing 60 a night as £9,588 (68 x £141).",
+   "Names option 3 (waiver linked to the 14/01 Customer Forum) as the recommendation.",
+   "Draft does not promise a waiver unconditionally."
+  ],
+  "data_sources": [
+   "em-northvale-attrition",
+   "sal-northvale-attrition-calc",
+   "sal-events-contract-terms-v2"
+  ],
+  "fact_ids": [
+   "em_northvale_options",
+   "sal_northvale_release_liability",
+   "sal_northvale_floor"
+  ],
+  "trainer_notes": "Good for showing Copilot summarising a thread and then checking numbers against a source document. Point out that the contract terms, not the email, are the authority on attrition."
+ },
+ {
+  "id": "EM-S02",
+  "title": "Where are we with the Glasgow claim?",
+  "level": "Foundation",
+  "module": "Copilot Chat (work)",
+  "persona": "P011",
+  "context": "Aisling Byrne has been asked by the COO for a two-line status on the Glasgow allergen claim.",
+  "goal": "Find the current status of case GC-24061 and the rules for replying to the guest's family.",
+  "task_steps": [
+   "Ask Copilot for the latest on GC-24061.",
+   "Ask who is handling the claim and who our broker is.",
+   "Ask what must not be said in replies."
+  ],
+  "sample_prompts": [
+   "What's the latest on the Glasgow allergen claim, GC-24061? Who's handling it?",
+   "What did Gavin say we must not put in a reply to Mr Fairlie?",
+   "Write a two-line status update for Siobhan."
+  ],
+  "success_criteria": [
+   "Names Northern Shield Insurance (franchisee's insurer) and Ashdown Risk Partners (broker).",
+   "States no admission of liability and no goodwill offers.",
+   "Mentions the call-back booked for 08/12/2026."
+  ],
+  "data_sources": [
+   "em-glasgow-claim-insurers",
+   "em-glasgow-allergen-first-24h",
+   "gst-glasgow-case-file"
+  ],
+  "fact_ids": [
+   "em_glasgow_claim_handling"
+  ],
+  "trainer_notes": "Sensitive matter: discuss why the first draft reply was stopped and how Copilot drafts need human judgement on legal wording."
+ },
+ {
+  "id": "EM-S03",
+  "title": "What should never be in an email?",
+  "level": "Intermediate",
+  "module": "Responsible use of Copilot",
+  "persona": "P038",
+  "context": "Aditi Sharma wants examples for the Copilot pilot review of sensitive data turning up where it shouldn't.",
+  "goal": "Use Copilot to find recent emails where personal or sensitive data was exposed or nearly exposed, and the lessons from each.",
+  "task_steps": [
+   "Ask Copilot for emails about data protection incidents in November 2026.",
+   "Summarise the salary file and campaign extract incidents.",
+   "List the controls each one led to."
+  ],
+  "sample_prompts": [
+   "Find emails from November about data protection problems and summarise what happened in each.",
+   "What controls did we add after the Winter Bloom extract issue?",
+   "Why did Copilot show salary data to a pilot user?"
+  ],
+  "success_criteria": [
+   "Covers the salary directory (DPB-26-019) and the campaign extract (DPB-26-020).",
+   "Explains that Copilot follows existing permissions.",
+   "Lists the consent check sign-off and restricted folder controls."
+  ],
+  "data_sources": [
+   "em-copilot-salary-oversharing",
+   "em-campaign-extract-consent",
+   "ppl-employee-directory"
+  ],
+  "fact_ids": [
+   "em_salary_file",
+   "em_extract_root_cause",
+   "gst_extract_no_consent"
+  ],
+  "trainer_notes": "Pairs with the oversharing sweep scenario. Learners should notice that Copilot can only surface what users can already open."
+ }
+]

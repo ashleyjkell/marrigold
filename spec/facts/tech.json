@@ -1,0 +1,110 @@
+[
+ {
+  "id": "tech_garland_extract_rows",
+  "category": "Data protection",
+  "question": "How many members are in the Garland campaign extract?",
+  "sql": "SELECT COUNT(*) FROM garland_campaign_extract",
+  "format": "int",
+  "sources": [
+   "garland_campaign_extract",
+   "tech-copilot-governance"
+  ]
+ },
+ {
+  "id": "tech_garland_no_consent",
+  "category": "Data protection",
+  "question": "How many members in the Garland campaign extract have not given marketing consent?",
+  "sql": "SELECT COUNT(*) FROM garland_campaign_extract WHERE marketing_consent = 0",
+  "format": "int",
+  "sources": [
+   "garland_campaign_extract",
+   "tech-copilot-governance"
+  ]
+ },
+ {
+  "id": "tech_directory_rows",
+  "category": "Data protection",
+  "question": "How many colleagues' salaries are in the colleague directory export?",
+  "sql": "SELECT COUNT(*) FROM employees WHERE salary_gbp IS NOT NULL",
+  "format": "int",
+  "sources": [
+   "employees",
+   "tech-copilot-governance"
+  ]
+ },
+ {
+  "id": "tech_channelbridge_expiry",
+  "category": "Technology",
+  "question": "When does the ChannelBridge contract expire?",
+  "sql": "SELECT contract_end FROM suppliers WHERE supplier_id = 'SUP04'",
+  "format": "date",
+  "sources": [
+   "suppliers",
+   "tech-channel-manager-options"
+  ]
+ },
+ {
+  "id": "tech_breach_deadline",
+  "category": "Data protection",
+  "question": "How long do we have to report a notifiable personal data breach?",
+  "answer": "72 hours from becoming aware - to the ICO for UK data, the Data Protection Commission for Irish hotels",
+  "sources": [
+   "tech-data-protection-policy"
+  ]
+ },
+ {
+  "id": "tech_sar_deadline",
+  "category": "Data protection",
+  "question": "How long do we have to respond to a subject access request?",
+  "answer": "One month, extendable by two further months if complex",
+  "sources": [
+   "tech-data-protection-policy"
+  ]
+ },
+ {
+  "id": "tech_card_email_rule",
+  "category": "Data protection",
+  "question": "What should you do if a guest emails their card number?",
+  "answer": "Don't forward or reply with it; send a PayVault secure payment link, reply with the template, permanently delete the email and log a 'Card data received' ticket",
+  "sources": [
+   "tech-pci-standard"
+  ]
+ },
+ {
+  "id": "tech_cctv_retention",
+  "category": "Data protection",
+  "question": "How long is CCTV kept?",
+  "answer": "31 days unless needed for an incident",
+  "sources": [
+   "tech-data-protection-policy",
+   "hss-security-plan"
+  ]
+ },
+ {
+  "id": "tech_campaign_extract_retention",
+  "category": "Data protection",
+  "question": "How long may a Garland campaign extract be kept?",
+  "answer": "30 days after the campaign; extracts must be filtered on marketing consent",
+  "sources": [
+   "tech-data-protection-policy"
+  ]
+ },
+ {
+  "id": "tech_breaches_reported_2026",
+  "category": "Data protection",
+  "question": "How many 2026 personal data breaches were reported to a regulator?",
+  "answer": "2 (BR-26-004 and BR-26-005); two more are under assessment",
+  "sources": [
+   "tech-breach-log"
+  ]
+ },
+ {
+  "id": "tech_oversharing_tickets",
+  "category": "Technology",
+  "question": "How many 'Oversharing' service desk tickets were raised from September to November 2026?",
+  "answer": "58 (12 in September, 27 in October, 19 in November)",
+  "sources": [
+   "tech-service-desk-stats"
+  ]
+ }
+]

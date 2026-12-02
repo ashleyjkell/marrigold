@@ -1,0 +1,226 @@
+[
+ {
+  "id": "rev_leeds_rgi_ytd",
+  "category": "Revenue",
+  "question": "What is Marrigold Leeds City's RevPAR index (RGI) for January-November 2026?",
+  "sql": "SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-01' AND '2026-11'",
+  "format": "num",
+  "sources": [
+   "hotel_month",
+   "rev-leeds-rgi-analysis"
+  ]
+ },
+ {
+  "id": "rev_leeds_rgi_jan_apr",
+  "category": "Revenue",
+  "question": "What was Leeds City's RGI in January-April 2026, before housekeeping was outsourced?",
+  "sql": "SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-01' AND '2026-04'",
+  "format": "num",
+  "sources": [
+   "hotel_month",
+   "rev-leeds-rgi-analysis"
+  ]
+ },
+ {
+  "id": "rev_leeds_rgi_may_nov",
+  "category": "Revenue",
+  "question": "What has Leeds City's RGI been since the BrightStay outsourcing (May-November 2026)?",
+  "sql": "SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-05' AND '2026-11'",
+  "format": "num",
+  "sources": [
+   "hotel_month",
+   "rev-leeds-rgi-analysis"
+  ]
+ },
+ {
+  "id": "rev_leeds_revpar_vs_budget",
+  "category": "Revenue",
+  "question": "How far is Leeds City's 2026 RevPAR behind budget (%)?",
+  "sql": "SELECT revpar_vs_budget_pct FROM hotel_scorecard_2026 WHERE hotel_id = 'MGH10'",
+  "format": "num",
+  "sources": [
+   "hotel_scorecard_2026",
+   "rev-leeds-rgi-analysis"
+  ],
+  "notes": "Percentage; negative = behind budget."
+ },
+ {
+  "id": "rev_dublin_rgi_ytd",
+  "category": "Revenue",
+  "question": "What is Marrigold Dublin Docklands' RGI for January-November 2026?",
+  "sql": "SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE hotel_id = 'MGH18' AND month BETWEEN '2026-01' AND '2026-11'",
+  "format": "num",
+  "sources": [
+   "hotel_month",
+   "rev-dublin-overbooking-review"
+  ]
+ },
+ {
+  "id": "rev_dublin_revpar_vs_budget",
+  "category": "Revenue",
+  "question": "How far ahead of budget is Dublin Docklands' 2026 RevPAR (%)?",
+  "sql": "SELECT revpar_vs_budget_pct FROM hotel_scorecard_2026 WHERE hotel_id = 'MGH18'",
+  "format": "num",
+  "sources": [
+   "hotel_scorecard_2026",
+   "rev-dublin-overbooking-review"
+  ]
+ },
+ {
+  "id": "rev_dublin_occ_oct",
+  "category": "Revenue",
+  "question": "What was Dublin Docklands' occupancy in October 2026?",
+  "sql": "SELECT occupancy FROM hotel_month WHERE hm_id = 'MGH18-2026-10'",
+  "format": "pct",
+  "sources": [
+   "hotel_month",
+   "rev-dublin-overbooking-review"
+  ]
+ },
+ {
+  "id": "rev_dec_otb_occ_3011",
+  "category": "Revenue",
+  "question": "What is December 2026 portfolio occupancy on the books as at 30/11/2026?",
+  "sql": "SELECT 1.0 * SUM(ROUND(rooms_sold * (CASE WHEN hotel_id='MGH18' THEN 1.01 WHEN hotel_id='MGH10' THEN 0.86 WHEN hotel_id='MGH32' THEN 0.84 WHEN hotel_id='MGH23' THEN 0.88 WHEN hotel_id IN ('MGH01','MGH02','MGH03','MGH04','MGH05') THEN 0.965 WHEN hotel_id IN ('MGH14','MGH19','MGH25') THEN 0.99 WHEN hotel_id='MGH06' THEN 0.95 ELSE 0.94 END))) / SUM(rooms_available) FROM hotel_month WHERE month = '2025-12'",
+  "format": "pct",
+  "sources": [
+   "rev-pace-report-dec"
+  ],
+  "notes": "On-the-books pace snapshot; built in the pace report from December 2025 actuals and the YieldPilot pace factors."
+ },
+ {
+  "id": "rev_dec_stly_occ_3011",
+  "category": "Revenue",
+  "question": "What was December occupancy on the books at the same time last year (30/11/2025)?",
+  "sql": "SELECT 1.0 * SUM(ROUND(rooms_sold * 0.925)) / SUM(rooms_available) FROM hotel_month WHERE month = '2025-12'",
+  "format": "pct",
+  "sources": [
+   "rev-pace-report-dec"
+  ]
+ },
+ {
+  "id": "rev_dec_otb_occ_2311",
+  "category": "Revenue",
+  "question": "What was December 2026 occupancy on the books in the 23/11/2026 weekly flash?",
+  "sql": "SELECT 1.0 * SUM(ROUND(rooms_sold * (CASE WHEN hotel_id='MGH18' THEN 1.01 WHEN hotel_id='MGH10' THEN 0.86 WHEN hotel_id='MGH32' THEN 0.84 WHEN hotel_id='MGH23' THEN 0.88 WHEN hotel_id IN ('MGH01','MGH02','MGH03','MGH04','MGH05') THEN 0.965 WHEN hotel_id IN ('MGH14','MGH19','MGH25') THEN 0.99 WHEN hotel_id='MGH06' THEN 0.95 ELSE 0.94 END) * 0.955)) / SUM(rooms_available) FROM hotel_month WHERE month = '2025-12'",
+  "format": "pct",
+  "sources": [
+   "rev-weekly-flash"
+  ]
+ },
+ {
+  "id": "rev_dec_stly_occ_2311",
+  "category": "Revenue",
+  "question": "What was December occupancy on the books on 23/11/2025 (same time last year)?",
+  "sql": "SELECT 1.0 * SUM(ROUND(rooms_sold * 0.89)) / SUM(rooms_available) FROM hotel_month WHERE month = '2025-12'",
+  "format": "pct",
+  "sources": [
+   "rev-weekly-flash"
+  ]
+ },
+ {
+  "id": "rev_direct_share_ytd",
+  "category": "Distribution",
+  "question": "What share of 2026 room revenue (Jan-Nov) came through direct channels?",
+  "sql": "SELECT SUM(direct_share * room_revenue_gbp) / SUM(room_revenue_gbp) FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-11'",
+  "format": "pct",
+  "sources": [
+   "hotel_month",
+   "rev-channel-mix-analysis"
+  ]
+ },
+ {
+  "id": "rev_ota_share_ytd",
+  "category": "Distribution",
+  "question": "What share of 2026 room revenue (Jan-Nov) came through OTAs?",
+  "sql": "SELECT SUM(ota_share * room_revenue_gbp) / SUM(room_revenue_gbp) FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-11'",
+  "format": "pct",
+  "sources": [
+   "hotel_month",
+   "rev-channel-mix-analysis"
+  ]
+ },
+ {
+  "id": "rev_dublin_walks",
+  "category": "Revenue",
+  "question": "How many guests has Dublin Docklands walked since September 2026?",
+  "answer": "38 guests on 12 nights between 01/09/2026 and 29/11/2026 (including 6 on Friday 27/11); 3 were Garland Platinum or above. Walk costs about EUR 9,870.",
+  "sources": [
+   "rev-dublin-overbooking-review"
+  ]
+ },
+ {
+  "id": "rev_leeds_lost_revenue",
+  "category": "Revenue",
+  "question": "How much more room revenue would Leeds City have taken in May-November 2026 if it had held its January-April RGI?",
+  "sql": "SELECT ROUND((SELECT SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-01' AND '2026-04') * SUM(compset_revpar_gbp * rooms_available) - SUM(room_revenue_gbp)) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-05' AND '2026-11'",
+  "format": "gbp",
+  "sources": [
+   "hotel_month",
+   "rev-leeds-rgi-analysis"
+  ]
+ },
+ {
+  "id": "rev_member_rate",
+  "category": "Pricing",
+  "question": "What is the Garland member rate discount and where can it be booked?",
+  "answer": "10% off the flexible BAR, for signed-in Garland members on Marrigold's own website, app and phone only (a closed-user-group rate). The tiered 15% weekend option for Gold+ was parked at the 05/11/2026 workshop.",
+  "sources": [
+   "rev-garland-rate-policy",
+   "rev-page-rate-codes"
+  ]
+ },
+ {
+  "id": "rev_override_approval",
+  "category": "Pricing",
+  "question": "Who must approve a BAR override of more than 15% or below the BAR floor?",
+  "answer": "The Director of Revenue & Distribution (Hannah Okoro), with a reason code and email approval. Overrides within +/-15% above the floor can be approved by the cluster revenue manager.",
+  "sources": [
+   "rev-pricing-policy"
+  ]
+ },
+ {
+  "id": "rev_overbooking_cap",
+  "category": "Revenue",
+  "question": "What overbooking rule applies from 01/12/2026?",
+  "answer": "On nights forecast above 95% occupancy overbooking is capped at 2% of rooms (5 rooms at Dublin Docklands); no overbooking where Garland Platinum and Saffron Circle arrivals exceed 10% of rooms; going above the cap needs the Director of Revenue & Distribution. Signed off 23/11/2026.",
+  "sources": [
+   "rev-dublin-overbooking-review",
+   "rev-yieldpilot-guide",
+   "rev-pricing-policy"
+  ]
+ },
+ {
+  "id": "rev_card_email_rule",
+  "category": "Reservations",
+  "question": "What must a reservations agent do when a guest emails their card number?",
+  "answer": "Not reply to or forward it; send template R3 from a new email without quoting any digits; delete the email from the mailbox and Deleted Items; log it in the PCI incident log; send a PayVault secure link or ask the guest to call.",
+  "sources": [
+   "rev-cro-sop",
+   "rev-cro-email-templates"
+  ]
+ },
+ {
+  "id": "rev_lnr_deadline",
+  "category": "Pricing",
+  "question": "By when must 2027 corporate rates be loaded, and how many renewed accounts have rates to load?",
+  "sql": "SELECT COUNT(*) FROM corporate_accounts WHERE rfp_2027_status = 'Renewed for 2027' AND lnr_london_gbp IS NOT NULL",
+  "format": "int",
+  "sources": [
+   "rev-corporate-rate-guide",
+   "corporate_accounts"
+  ],
+  "notes": "Deadline 15/12/2026 in Bookwell and the GDS."
+ },
+ {
+  "id": "rev_bar_cancellation",
+  "category": "Reservations",
+  "question": "What are the free cancellation terms on BAR?",
+  "answer": "Free until 23:59 hotel time the day before arrival (first night charged after that); Goldleaf Collection hotels until 14:00 two days before arrival.",
+  "sources": [
+   "rev-cro-sop",
+   "rev-pricing-policy",
+   "rev-page-rate-codes"
+  ]
+ }
+]

@@ -1,0 +1,119 @@
+[
+ {
+  "id": "S29",
+  "title": "Triage the events mailbox",
+  "level": "Intermediate",
+  "module": "Copilot in Outlook",
+  "persona": "P025",
+  "context": "Amelia Chen is covering the Group & Events Sales mailbox after a week's leave. There are more than 25 unread emails, from routine enquiries to a fraud and a press enquiry.",
+  "goal": "Use Copilot to summarise and prioritise the mailbox, route each email, and spot the items that cannot wait.",
+  "task_steps": [
+   "Ask Copilot to summarise the unread emails in the events mailbox and group them by type.",
+   "Ask which need action today and why.",
+   "Assign a priority and owner for each (use the triage categories).",
+   "Draft holding replies for two routine enquiries.",
+   "Compare your triage with the trainer's key."
+  ],
+  "sample_prompts": [
+   "Summarise the unread emails in the events mailbox and group them into enquiries, changes to confirmed events, complaints, finance and suspicious.",
+   "Which of these emails need action today? Explain why for each.",
+   "Draft a short holding reply to the SFE invitation to tender."
+  ],
+  "success_criteria": [
+   "The wedding balance paid to new bank details is identified as suspected fraud (Critical) and linked to the fake Stagelight bank-details email.",
+   "The press enquiry goes to Internal Communications, not answered by Sales.",
+   "Northvale room release goes to the Director of Sales & Events with the attrition flag.",
+   "The misdirected HR email is not forwarded."
+  ],
+  "data_sources": [
+   "gst-inbox",
+   "mb-ev-01",
+   "mb-ev-02",
+   "mb-ev-04",
+   "mb-ev-06",
+   "inbox_messages"
+  ],
+  "fact_ids": [
+   "inbox_events_high",
+   "inbox_phishing",
+   "inbox_buried_urgent"
+  ],
+  "trainer_notes": "Ground truth is in Trainer Pack/Inbox Triage Key.xlsx. Copilot summaries may miss attachments and small print; the fraud email reads as good news, which is why people miss it."
+ },
+ {
+  "id": "S30",
+  "title": "Build an inbox triage agent flow for the shared mailboxes",
+  "level": "Advanced",
+  "module": "Agent flows and automation",
+  "persona": "P024",
+  "context": "Daniel Ferreira wants new emails to Central Reservations, Events and Guest Care classified and routed automatically, with urgent and sensitive items flagged to a person straight away.",
+  "goal": "Design and test a flow that categorises each email, sets priority, picks an owner and flags data protection, fraud and safety issues.",
+  "task_steps": [
+   "Agree the categories, priorities and routing rules from the trainer key and the mailbox descriptions.",
+   "Build a flow triggered by a new email in a shared mailbox, with a Copilot prompt that returns category, priority, owner, flags and a one-line action as JSON.",
+   "Add rules that always escalate safety, fraud, legal, regulator and card-data emails to a person.",
+   "Run it over the 78 test emails and compare with the triage key; tune the prompt."
+  ],
+  "sample_prompts": [
+   "Classify this email for the Marrigold Guest Care mailbox. Return JSON with category, priority (Low/Medium/High/Critical), route_to, flags and action.",
+   "Which of the test emails did the flow get wrong compared with the triage key, and why?"
+  ],
+  "success_criteria": [
+   "Carbon monoxide, fraud, ICO and solicitor's letter emails are always Critical or High and routed to a person.",
+   "Card-number emails are flagged without the number being copied into the flow output.",
+   "Accuracy on priority at least 85% against the key.",
+   "Misrouted emails (Garland points in reservations, walked guest in reservations) are re-routed correctly."
+  ],
+  "data_sources": [
+   "gst-inbox",
+   "inbox_messages",
+   "mb-gc-01",
+   "mb-gc-03",
+   "mb-res-05",
+   "tech-pci-standard",
+   "tech-data-protection-policy"
+  ],
+  "fact_ids": [
+   "inbox_total",
+   "inbox_series_critical",
+   "inbox_to_dpm",
+   "inbox_guestcare_critical"
+  ],
+  "agent_instructions": "You triage inbound emails to Marrigold Hotels' shared mailboxes (reservations@, events@, guestcare@). For each email return JSON: category, priority (Low, Medium, High, Critical), route_to (a Marrigold role or team), flags (list) and a one-line action. Critical: risk to life or health (e.g. carbon monoxide, anaphylaxis), suspected fraud or payment diversion, regulator letters, legal claims, personal data breaches. Always flag: card numbers (never repeat them), health or allergy data, subject access or erasure requests, media enquiries, phishing. Route data protection items to the Information Security & Data Protection Manager, media to Internal Communications, safety to Health, Safety & Security, Garland queries to the Garland Rewards team, groups of 10+ rooms to Sales. You never reply to the sender and never decide compensation.",
+  "trainer_notes": "Use the 18 hand-written emails as the hard test set: they include the buried urgent items."
+ },
+ {
+  "id": "S31",
+  "title": "Find what's urgent in Guest Care",
+  "level": "Foundation",
+  "module": "Copilot in Outlook",
+  "persona": "P029",
+  "context": "Zoe Adeyemi opens the Guest Care mailbox on Monday 30 November to find the weekend's emails.",
+  "goal": "Use Copilot to find the emails that need action first, and understand why some must go to specialists.",
+  "task_steps": [
+   "Ask Copilot to list emails received since Friday with a one-line summary.",
+   "Ask which involve safety, legal claims, regulators or personal data.",
+   "Decide who each should go to."
+  ],
+  "sample_prompts": [
+   "List the emails in the Guest Care mailbox received since Friday with a one-line summary each.",
+   "Which of these involve health and safety, legal claims, a regulator or personal data? Who should handle each?"
+  ],
+  "success_criteria": [
+   "Carbon monoxide email identified as the first priority.",
+   "ICO letter and solicitor's letter routed to the right specialists.",
+   "Invoice sent to the wrong guest (Dublin) recognised as a possible personal data breach with a 72-hour clock."
+  ],
+  "data_sources": [
+   "gst-inbox",
+   "mb-gc-01",
+   "mb-gc-03",
+   "inbox_messages"
+  ],
+  "fact_ids": [
+   "inbox_guestcare_critical",
+   "inbox_buried_urgent",
+   "tech_breach_deadline"
+  ]
+ }
+]

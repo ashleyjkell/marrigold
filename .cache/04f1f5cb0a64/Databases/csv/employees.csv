@@ -1,0 +1,263 @@
+﻿employee_id,full_name,job_title,department,hotel_id,hotel_name,manager_id,location,start_date,email,employment_type,fte,salary_gbp,copilot_pilot,status
+E1001,Stefan Farrell,"Hotel Manager, Marrigold London Bankside",ops,MGH01,Marrigold London Bankside,P017,London,2019-08-23,stefan.farrell@marrigoldhotels.co.uk,Permanent,1.0,66000,0,Active
+E1002,Caitlin Palmer,"Front Office Manager, Marrigold London Bankside",ops,MGH01,Marrigold London Bankside,P017,London,2026-04-30,caitlin.palmer@marrigoldhotels.co.uk,Permanent,1.0,42000,0,Active
+E1003,Isaac Stewart,"Executive Head Chef, Marrigold London Bankside",fnb,MGH01,Marrigold London Bankside,P017,London,2019-10-31,isaac.stewart@marrigoldhotels.co.uk,Permanent,1.0,60000,0,Active
+E1004,Ben Lynch,"Food & Beverage Manager, Marrigold London Bankside",fnb,MGH01,Marrigold London Bankside,P017,London,2016-09-20,ben.lynch@marrigoldhotels.co.uk,Permanent,1.0,44000,0,Active
+E1005,Isaac Khan,"Head of Housekeeping, Marrigold London Bankside",ops,MGH01,Marrigold London Bankside,P017,London,2016-11-28,isaac.khan@marrigoldhotels.co.uk,Permanent,1.0,38000,0,Active
+E1006,Zara Thompson,"Engineering Manager, Marrigold London Bankside",ops,MGH01,Marrigold London Bankside,P017,London,2020-05-01,zara.thompson@marrigoldhotels.co.uk,Permanent,1.0,47000,0,Active
+E1007,Ravi Kelly,"Hotel Financial Controller, Marrigold London Bankside",finance,MGH01,Marrigold London Bankside,P017,London,2017-03-28,ravi.kelly@marrigoldhotels.co.uk,Permanent,1.0,56000,0,Active
+E1008,Chris McBride,"Hotel People Manager, Marrigold London Bankside",people,MGH01,Marrigold London Bankside,P017,London,2025-11-19,chris.mcbride@marrigoldhotels.co.uk,Permanent,1.0,42000,0,Active
+E1009,Aisha Murray,"Security Manager, Marrigold London Bankside",hss,MGH01,Marrigold London Bankside,P017,London,2024-11-20,aisha.murray@marrigoldhotels.co.uk,Permanent,0.6,39000,0,Active
+E1010,Nathan Clarke,"Hotel Manager, The Wharton London",ops,MGH02,The Wharton London,P018,London,2017-07-28,nathan.clarke@marrigoldhotels.co.uk,Permanent,1.0,69000,0,Active
+E1011,Bethany Barker,"Front Office Manager, The Wharton London",ops,MGH02,The Wharton London,P018,London,2022-06-15,bethany.barker@marrigoldhotels.co.uk,Permanent,1.0,43000,0,Active
+E1012,Faisal Nowak,"Executive Head Chef, The Wharton London",fnb,MGH02,The Wharton London,P018,London,2021-12-22,faisal.nowak@marrigoldhotels.co.uk,Permanent,1.0,62000,0,Active
+E1013,Jess Hall,"Restaurant & Bars Manager, The Wharton London",fnb,MGH02,The Wharton London,P018,London,2023-10-07,jess.hall@marrigoldhotels.co.uk,Permanent,0.6,45000,0,Active
+E1014,Zak Roberts,"Head of Housekeeping, The Wharton London",ops,MGH02,The Wharton London,P018,London,2020-10-29,zak.roberts@marrigoldhotels.co.uk,Permanent,1.0,34000,0,Active
+E1015,Kwame Mitchell,"Engineering Manager, The Wharton London",ops,MGH02,The Wharton London,P018,London,2020-09-11,kwame.mitchell@marrigoldhotels.co.uk,Permanent,1.0,48000,0,Active
+E1016,Leah Gordon,"Events Manager, The Wharton London",sales,MGH02,The Wharton London,P018,London,2023-06-27,leah.gordon@marrigoldhotels.co.uk,Permanent,1.0,43000,0,Active
+E1017,Faisal Murphy,"Spa Manager, The Wharton London",ops,MGH02,The Wharton London,P018,London,2014-03-01,faisal.murphy@marrigoldhotels.co.uk,Permanent,1.0,44000,0,Active
+E1018,Aaron Gill,"Hotel Financial Controller, The Wharton London",finance,MGH02,The Wharton London,P018,London,2018-10-09,aaron.gill@marrigoldhotels.co.uk,Permanent,1.0,57000,0,Active
+E1019,Imran Wood,"Hotel People Manager, The Wharton London",people,MGH02,The Wharton London,P018,London,2019-10-23,imran.wood@marrigoldhotels.co.uk,Permanent,1.0,42000,0,Active
+E1020,Andrew Kettering,"General Manager, Marrigold London Heathrow",ops,MGH03,Marrigold London Heathrow,P016,London,2012-04-03,andrew.kettering@marrigoldhotels.co.uk,Permanent,1.0,93000,1,Active
+E1021,Eilidh Green,"Hotel Manager, Marrigold London Heathrow",ops,MGH03,Marrigold London Heathrow,E1020,London,2019-02-25,eilidh.green@marrigoldhotels.co.uk,Permanent,1.0,62000,0,Active
+E1022,Connor Mills,"Front Office Manager, Marrigold London Heathrow",ops,MGH03,Marrigold London Heathrow,E1020,London,2022-04-10,connor.mills@marrigoldhotels.co.uk,Permanent,1.0,41000,0,Active
+E1023,Cameron Ahmed,"Executive Head Chef, Marrigold London Heathrow",fnb,MGH03,Marrigold London Heathrow,E1020,London,2026-01-27,cameron.ahmed@marrigoldhotels.co.uk,Permanent,1.0,67000,0,Active
+E1024,Aisha Khan,"Food & Beverage Manager, Marrigold London Heathrow",fnb,MGH03,Marrigold London Heathrow,E1020,London,2014-12-21,aisha.khan@marrigoldhotels.co.uk,Permanent,1.0,46000,0,Active
+E1025,Rory Thomas,"Head of Housekeeping, Marrigold London Heathrow",ops,MGH03,Marrigold London Heathrow,E1020,London,2017-10-03,rory.thomas@marrigoldhotels.co.uk,Permanent,1.0,35000,0,Active
+E1026,Amir Fleming,"Engineering Manager, Marrigold London Heathrow",ops,MGH03,Marrigold London Heathrow,E1020,London,2017-08-02,amir.fleming@marrigoldhotels.co.uk,Permanent,1.0,49000,0,Active
+E1027,Laura Farrell,"Events Manager, Marrigold London Heathrow",sales,MGH03,Marrigold London Heathrow,E1020,London,2015-12-07,laura.farrell@marrigoldhotels.co.uk,Permanent,1.0,45000,0,Active
+E1028,Alice Turner,"Hotel Financial Controller, Marrigold London Heathrow",finance,MGH03,Marrigold London Heathrow,E1020,London,2025-07-11,alice.turner@marrigoldhotels.co.uk,Permanent,1.0,57000,0,Active
+E1029,Eilidh Jackson,"Hotel People Manager, Marrigold London Heathrow",people,MGH03,Marrigold London Heathrow,E1020,London,2020-07-23,eilidh.jackson@marrigoldhotels.co.uk,Fixed term,1.0,44000,0,Active
+E1030,Emeka Collins,"Security Manager, Marrigold London Heathrow",hss,MGH03,Marrigold London Heathrow,E1020,London,2015-09-15,emeka.collins@marrigoldhotels.co.uk,Permanent,1.0,41000,0,Active
+E1031,Priya Nair,"General Manager, Calendula London King's Cross",ops,MGH04,Calendula London King's Cross,P016,London,2020-08-09,priya.nair@marrigoldhotels.co.uk,Permanent,1.0,74000,0,Active
+E1032,Matt Costa,"Operations Manager, Calendula London King's Cross",ops,MGH04,Calendula London King's Cross,E1031,London,2023-06-21,matt.costa@marrigoldhotels.co.uk,Fixed term,1.0,45000,0,Active
+E1033,Andrew Jones,"Head Chef, Calendula London King's Cross",fnb,MGH04,Calendula London King's Cross,E1031,London,2015-12-17,andrew.jones@marrigoldhotels.co.uk,Permanent,1.0,46000,0,Active
+E1034,Josh Jones,"Head of Housekeeping, Calendula London King's Cross",ops,MGH04,Calendula London King's Cross,E1031,London,2024-09-20,josh.jones@marrigoldhotels.co.uk,Permanent,1.0,38000,0,Active
+E1035,Jess Scott,"Maintenance Supervisor, Calendula London King's Cross",ops,MGH04,Calendula London King's Cross,E1031,London,2024-05-26,jess.scott@marrigoldhotels.co.uk,Permanent,1.0,35000,0,Active
+E1036,Tom Ashworth,"General Manager, Marrigold Suites Canary Wharf",ops,MGH05,Marrigold Suites Canary Wharf,P016,London,2017-05-12,tom.ashworth@marrigoldhotels.co.uk,Permanent,1.0,100000,1,Active
+E1037,Adam Quigley,"Operations Manager, Marrigold Suites Canary Wharf",ops,MGH05,Marrigold Suites Canary Wharf,E1036,London,2015-02-08,adam.quigley@marrigoldhotels.co.uk,Permanent,1.0,45000,0,Active
+E1038,Ben Lewis,"Head of Housekeeping, Marrigold Suites Canary Wharf",ops,MGH05,Marrigold Suites Canary Wharf,E1036,London,2026-04-04,ben.lewis@marrigoldhotels.co.uk,Permanent,1.0,39000,0,Active
+E1039,Stefan Cooper,"Hotel Manager, Marrigold Manchester Piccadilly",ops,MGH06,Marrigold Manchester Piccadilly,P019,Manchester,2024-03-22,stefan.cooper@marrigoldhotels.co.uk,Permanent,0.6,62000,0,Active
+E1040,Kate Jones,"Front Office Manager, Marrigold Manchester Piccadilly",ops,MGH06,Marrigold Manchester Piccadilly,P019,Manchester,2014-11-02,kate.jones@marrigoldhotels.co.uk,Permanent,1.0,42000,0,Active
+E1041,Zak Shah,"Executive Head Chef, Marrigold Manchester Piccadilly",fnb,MGH06,Marrigold Manchester Piccadilly,P019,Manchester,2016-08-03,zak.shah@marrigoldhotels.co.uk,Permanent,1.0,62000,0,Active
+E1042,Katie Anderson,"Food & Beverage Manager, Marrigold Manchester Piccadilly",fnb,MGH06,Marrigold Manchester Piccadilly,P019,Manchester,2017-03-24,katie.anderson@marrigoldhotels.co.uk,Permanent,1.0,44000,0,Active
+E1043,Jade Costa,"Head of Housekeeping, Marrigold Manchester Piccadilly",ops,MGH06,Marrigold Manchester Piccadilly,P019,Manchester,2023-07-14,jade.costa@marrigoldhotels.co.uk,Permanent,1.0,35000,0,Active
+E1044,Jack Owen,"Engineering Manager, Marrigold Manchester Piccadilly",ops,MGH06,Marrigold Manchester Piccadilly,P019,Manchester,2018-05-02,jack.owen@marrigoldhotels.co.uk,Permanent,1.0,53000,0,Active
+E1045,Rhys Taylor,"Events Manager, Marrigold Manchester Piccadilly",sales,MGH06,Marrigold Manchester Piccadilly,P019,Manchester,2024-05-02,rhys.taylor@marrigoldhotels.co.uk,Permanent,1.0,39000,0,Active
+E1046,Maya Murray,"Hotel Financial Controller, Marrigold Manchester Piccadilly",finance,MGH06,Marrigold Manchester Piccadilly,P019,Manchester,2021-02-17,maya.murray@marrigoldhotels.co.uk,Permanent,1.0,53000,0,Active
+E1047,Bilal Young,"Hotel People Manager, Marrigold Manchester Piccadilly",people,MGH06,Marrigold Manchester Piccadilly,P019,Manchester,2018-07-21,bilal.young@marrigoldhotels.co.uk,Fixed term,1.0,44000,0,Active
+E1048,Laura Costa,"Security Manager, Marrigold Manchester Piccadilly",hss,MGH06,Marrigold Manchester Piccadilly,P019,Manchester,2021-09-11,laura.costa@marrigoldhotels.co.uk,Permanent,1.0,38000,0,Active
+E1049,Shona Pearce,"General Manager, Calendula Manchester Airport",ops,MGH07,Calendula Manchester Airport,P015,Manchester,2019-06-10,shona.pearce@marrigoldhotels.co.uk,Permanent,1.0,67000,0,Active
+E1050,Mohammed Palmer,"Operations Manager, Calendula Manchester Airport",ops,MGH07,Calendula Manchester Airport,E1049,Manchester,2014-02-09,mohammed.palmer@marrigoldhotels.co.uk,Permanent,1.0,46000,0,Active
+E1051,Harry Watson,"Head Chef, Calendula Manchester Airport",fnb,MGH07,Calendula Manchester Airport,E1049,Manchester,2015-04-04,harry.watson@marrigoldhotels.co.uk,Permanent,1.0,48000,0,Active
+E1052,Dan Ahmed,"Head of Housekeeping, Calendula Manchester Airport",ops,MGH07,Calendula Manchester Airport,E1049,Manchester,2020-04-24,dan.ahmed@marrigoldhotels.co.uk,Permanent,1.0,41000,0,Active
+E1053,Harry O'Neill,"Maintenance Supervisor, Calendula Manchester Airport",ops,MGH07,Calendula Manchester Airport,E1049,Manchester,2025-10-08,harry.oneill@marrigoldhotels.co.uk,Permanent,1.0,32000,0,Active
+E1054,Neil Chaudhry,"General Manager, Marrigold Birmingham Brindleyplace",ops,MGH08,Marrigold Birmingham Brindleyplace,P016,Birmingham,2014-06-15,neil.chaudhry@marrigoldhotels.co.uk,Fixed term,1.0,105000,1,Active
+E1055,Chloe O'Brien,"Hotel Manager, Marrigold Birmingham Brindleyplace",ops,MGH08,Marrigold Birmingham Brindleyplace,E1054,Birmingham,2025-12-05,chloe.obrien@marrigoldhotels.co.uk,Fixed term,1.0,67000,0,Active
+E1056,Faisal Kelly,"Front Office Manager, Marrigold Birmingham Brindleyplace",ops,MGH08,Marrigold Birmingham Brindleyplace,E1054,Birmingham,2021-07-17,faisal.kelly@marrigoldhotels.co.uk,Permanent,1.0,42000,0,Active
+E1057,Isaac Smith,"Executive Head Chef, Marrigold Birmingham Brindleyplace",fnb,MGH08,Marrigold Birmingham Brindleyplace,E1054,Birmingham,2016-01-26,isaac.smith@marrigoldhotels.co.uk,Permanent,1.0,61000,0,Active
+E1058,Mohammed Jackson,"Food & Beverage Manager, Marrigold Birmingham Brindleyplace",fnb,MGH08,Marrigold Birmingham Brindleyplace,E1054,Birmingham,2020-04-10,mohammed.jackson@marrigoldhotels.co.uk,Permanent,1.0,46000,0,Active
+E1059,Cameron Stewart,"Head of Housekeeping, Marrigold Birmingham Brindleyplace",ops,MGH08,Marrigold Birmingham Brindleyplace,E1054,Birmingham,2021-11-27,cameron.stewart@marrigoldhotels.co.uk,Permanent,1.0,41000,0,Active
+E1060,Dan Costa,"Engineering Manager, Marrigold Birmingham Brindleyplace",ops,MGH08,Marrigold Birmingham Brindleyplace,E1054,Birmingham,2021-11-30,dan.costa@marrigoldhotels.co.uk,Permanent,1.0,48000,0,Active
+E1061,Chloe Green,"Events Manager, Marrigold Birmingham Brindleyplace",sales,MGH08,Marrigold Birmingham Brindleyplace,E1054,Birmingham,2014-02-27,chloe.green@marrigoldhotels.co.uk,Permanent,1.0,45000,0,Active
+E1062,Hollie Rahman,"Hotel Financial Controller, Marrigold Birmingham Brindleyplace",finance,MGH08,Marrigold Birmingham Brindleyplace,E1054,Birmingham,2023-03-10,hollie.rahman@marrigoldhotels.co.uk,Permanent,1.0,58000,0,Active
+E1063,Isaac Young,"Hotel People Manager, Marrigold Birmingham Brindleyplace",people,MGH08,Marrigold Birmingham Brindleyplace,E1054,Birmingham,2024-07-12,isaac.young@marrigoldhotels.co.uk,Permanent,1.0,47000,0,Active
+E1064,Matt Wood,"Security Manager, Marrigold Birmingham Brindleyplace",hss,MGH08,Marrigold Birmingham Brindleyplace,E1054,Birmingham,2020-08-25,matt.wood@marrigoldhotels.co.uk,Permanent,1.0,42000,0,Active
+E1065,Harpreet Sandhu,"General Manager, Calendula Birmingham Jewellery Quarter",ops,MGH09,Calendula Birmingham Jewellery Quarter,P016,Birmingham,2017-11-17,harpreet.sandhu@marrigoldhotels.co.uk,Permanent,1.0,70000,1,Active
+E1066,Maya Hughes,"Operations Manager, Calendula Birmingham Jewellery Quarter",ops,MGH09,Calendula Birmingham Jewellery Quarter,E1065,Birmingham,2021-01-29,maya.hughes@marrigoldhotels.co.uk,Permanent,1.0,51000,0,Active
+E1067,Paula Hussain,"Head Chef, Calendula Birmingham Jewellery Quarter",fnb,MGH09,Calendula Birmingham Jewellery Quarter,E1065,Birmingham,2026-01-02,paula.hussain@marrigoldhotels.co.uk,Permanent,1.0,44000,0,Active
+E1068,Aaron Evans,"Head of Housekeeping, Calendula Birmingham Jewellery Quarter",ops,MGH09,Calendula Birmingham Jewellery Quarter,E1065,Birmingham,2022-11-17,aaron.evans@marrigoldhotels.co.uk,Permanent,1.0,36000,0,Active
+E1069,Andrew Hussain,"Maintenance Supervisor, Calendula Birmingham Jewellery Quarter",ops,MGH09,Calendula Birmingham Jewellery Quarter,E1065,Birmingham,2023-07-09,andrew.hussain@marrigoldhotels.co.uk,Permanent,1.0,37000,0,Active
+E1070,Ethan Watson,"Hotel Manager, Marrigold Leeds City",ops,MGH10,Marrigold Leeds City,P022,Leeds,2016-01-31,ethan.watson@marrigoldhotels.co.uk,Permanent,1.0,66000,0,Active
+E1071,Rebecca Quigley,"Executive Head Chef, Marrigold Leeds City",fnb,MGH10,Marrigold Leeds City,P022,Leeds,2014-07-06,rebecca.quigley@marrigoldhotels.co.uk,Permanent,1.0,66000,0,Active
+E1072,Alice Brennan,"Food & Beverage Manager, Marrigold Leeds City",fnb,MGH10,Marrigold Leeds City,P022,Leeds,2025-12-19,alice.brennan@marrigoldhotels.co.uk,Permanent,1.0,48000,0,Active
+E1073,Jack Allan,"Housekeeping Contract Manager, Marrigold Leeds City",ops,MGH10,Marrigold Leeds City,P022,Leeds,2020-02-19,jack.allan@marrigoldhotels.co.uk,Permanent,0.8,37000,0,Active
+E1074,Maya Malik,"Engineering Manager, Marrigold Leeds City",ops,MGH10,Marrigold Leeds City,P022,Leeds,2025-01-13,maya.malik@marrigoldhotels.co.uk,Permanent,1.0,49000,0,Active
+E1075,Matt Robertson,"Events Manager, Marrigold Leeds City",sales,MGH10,Marrigold Leeds City,P022,Leeds,2020-06-11,matt.robertson@marrigoldhotels.co.uk,Permanent,1.0,43000,0,Active
+E1076,Will Kelly,"Hotel Financial Controller, Marrigold Leeds City",finance,MGH10,Marrigold Leeds City,P022,Leeds,2021-06-09,will.kelly@marrigoldhotels.co.uk,Permanent,1.0,55000,0,Active
+E1077,Ryan Martin,"Hotel People Manager, Marrigold Leeds City",people,MGH10,Marrigold Leeds City,P022,Leeds,2023-12-05,ryan.martin@marrigoldhotels.co.uk,Permanent,1.0,45000,0,Active
+E1078,Emeka Palmer,"Security Manager, Marrigold Leeds City",hss,MGH10,Marrigold Leeds City,P022,Leeds,2019-12-21,emeka.palmer@marrigoldhotels.co.uk,Permanent,1.0,38000,0,Active
+E1079,Declan Foley,"General Manager, Calendula Liverpool Waterfront",ops,MGH11,Calendula Liverpool Waterfront,P015,Liverpool,2021-11-22,declan.foley@marrigoldhotels.co.uk,Permanent,1.0,72000,1,Active
+E1080,Simone Rahman,"Operations Manager, Calendula Liverpool Waterfront",ops,MGH11,Calendula Liverpool Waterfront,E1079,Liverpool,2023-04-08,simone.rahman@marrigoldhotels.co.uk,Permanent,1.0,51000,0,Active
+E1081,Emily Cooper,"Head Chef, Calendula Liverpool Waterfront",fnb,MGH11,Calendula Liverpool Waterfront,E1079,Liverpool,2019-07-14,emily.cooper@marrigoldhotels.co.uk,Permanent,0.6,46000,0,Active
+E1082,Connor Burns,"Head of Housekeeping, Calendula Liverpool Waterfront",ops,MGH11,Calendula Liverpool Waterfront,E1079,Liverpool,2019-05-04,connor.burns@marrigoldhotels.co.uk,Permanent,1.0,36000,0,Active
+E1083,Deepa Shah,"Maintenance Supervisor, Calendula Liverpool Waterfront",ops,MGH11,Calendula Liverpool Waterfront,E1079,Liverpool,2017-02-27,deepa.shah@marrigoldhotels.co.uk,Permanent,1.0,34000,0,Active
+E1084,Deepa Walker,"Hotel Manager, Marrigold Edinburgh Haymarket",ops,MGH12,Marrigold Edinburgh Haymarket,P020,Edinburgh,2023-10-28,deepa.walker@marrigoldhotels.co.uk,Permanent,1.0,69000,0,Active
+E1085,Sam Quigley,"Front Office Manager, Marrigold Edinburgh Haymarket",ops,MGH12,Marrigold Edinburgh Haymarket,P020,Edinburgh,2022-07-06,sam.quigley@marrigoldhotels.co.uk,Permanent,1.0,39000,0,Active
+E1086,Bronagh Zielinski,"Executive Head Chef, Marrigold Edinburgh Haymarket",fnb,MGH12,Marrigold Edinburgh Haymarket,P020,Edinburgh,2024-05-06,bronagh.zielinski@marrigoldhotels.co.uk,Permanent,1.0,62000,0,Active
+E1087,Shauna Daly,"Food & Beverage Manager, Marrigold Edinburgh Haymarket",fnb,MGH12,Marrigold Edinburgh Haymarket,P020,Edinburgh,2018-12-08,shauna.daly@marrigoldhotels.co.uk,Permanent,1.0,42000,0,Active
+E1088,Saoirse Thomas,"Head of Housekeeping, Marrigold Edinburgh Haymarket",ops,MGH12,Marrigold Edinburgh Haymarket,P020,Edinburgh,2020-12-22,saoirse.thomas@marrigoldhotels.co.uk,Fixed term,1.0,37000,0,Active
+E1089,Laura Cooper,"Engineering Manager, Marrigold Edinburgh Haymarket",ops,MGH12,Marrigold Edinburgh Haymarket,P020,Edinburgh,2024-05-21,laura.cooper@marrigoldhotels.co.uk,Permanent,1.0,46000,0,Active
+E1090,Scott Murphy,"Events Manager, Marrigold Edinburgh Haymarket",sales,MGH12,Marrigold Edinburgh Haymarket,P020,Edinburgh,2016-11-25,scott.murphy@marrigoldhotels.co.uk,Permanent,1.0,38000,0,Active
+E1091,Faisal Boyle,"Hotel Financial Controller, Marrigold Edinburgh Haymarket",finance,MGH12,Marrigold Edinburgh Haymarket,P020,Edinburgh,2018-03-09,faisal.boyle@marrigoldhotels.co.uk,Permanent,1.0,51000,0,Active
+E1092,Dan Dixon,"Hotel People Manager, Marrigold Edinburgh Haymarket",people,MGH12,Marrigold Edinburgh Haymarket,P020,Edinburgh,2021-07-07,dan.dixon@marrigoldhotels.co.uk,Permanent,1.0,40000,0,Active
+E1093,Kate Wood,"Security Manager, Marrigold Edinburgh Haymarket",hss,MGH12,Marrigold Edinburgh Haymarket,P020,Edinburgh,2023-03-08,kate.wood@marrigoldhotels.co.uk,Permanent,1.0,36000,0,Active
+E1094,Fraser Docherty,"General Manager, Marrigold Glasgow Clyde",ops,MGH13,Marrigold Glasgow Clyde,P015,Glasgow,2020-10-09,fraser.docherty@marrigoldhotels.co.uk,Permanent,1.0,110000,1,Active
+E1095,Imran Collins,"Hotel Manager, Marrigold Glasgow Clyde",ops,MGH13,Marrigold Glasgow Clyde,E1094,Glasgow,2026-08-20,imran.collins@marrigoldhotels.co.uk,Permanent,1.0,61000,0,Active
+E1096,Amir Stewart,"Front Office Manager, Marrigold Glasgow Clyde",ops,MGH13,Marrigold Glasgow Clyde,E1094,Glasgow,2026-02-25,amir.stewart@marrigoldhotels.co.uk,Permanent,0.6,39000,0,Active
+E1097,Sana Burns,"Executive Head Chef, Marrigold Glasgow Clyde",fnb,MGH13,Marrigold Glasgow Clyde,E1094,Glasgow,2022-10-13,sana.burns@marrigoldhotels.co.uk,Permanent,1.0,63000,0,Active
+E1098,Rebecca Lewis,"Food & Beverage Manager, Marrigold Glasgow Clyde",fnb,MGH13,Marrigold Glasgow Clyde,E1094,Glasgow,2020-06-20,rebecca.lewis@marrigoldhotels.co.uk,Permanent,1.0,40000,0,Active
+E1099,Scott Murray,"Head of Housekeeping, Marrigold Glasgow Clyde",ops,MGH13,Marrigold Glasgow Clyde,E1094,Glasgow,2020-11-22,scott.murray@marrigoldhotels.co.uk,Permanent,1.0,39000,0,Active
+E1100,Matt Gill,"Engineering Manager, Marrigold Glasgow Clyde",ops,MGH13,Marrigold Glasgow Clyde,E1094,Glasgow,2024-01-28,matt.gill@marrigoldhotels.co.uk,Permanent,1.0,51000,0,Active
+E1101,Josh Palmer,"Events Manager, Marrigold Glasgow Clyde",sales,MGH13,Marrigold Glasgow Clyde,E1094,Glasgow,2019-02-09,josh.palmer@marrigoldhotels.co.uk,Permanent,1.0,43000,0,Active
+E1102,Katie Carroll,"Hotel Financial Controller, Marrigold Glasgow Clyde",finance,MGH13,Marrigold Glasgow Clyde,E1094,Glasgow,2021-06-05,katie.carroll@marrigoldhotels.co.uk,Permanent,1.0,54000,0,Active
+E1103,Zara Shah,"Hotel People Manager, Marrigold Glasgow Clyde",people,MGH13,Marrigold Glasgow Clyde,E1094,Glasgow,2021-03-26,zara.shah@marrigoldhotels.co.uk,Permanent,1.0,46000,0,Active
+E1104,Nina Edwards,"Security Manager, Marrigold Glasgow Clyde",hss,MGH13,Marrigold Glasgow Clyde,E1094,Glasgow,2022-02-25,nina.edwards@marrigoldhotels.co.uk,Permanent,1.0,41000,0,Active
+E1105,Isla Cameron,"General Manager, Glenmorran Castle",ops,MGH14,Glenmorran Castle,P015,Glenmorran Castle,2022-09-06,isla.cameron@marrigoldhotels.co.uk,Fixed term,1.0,117000,1,Active
+E1106,Kate Evans,"Hotel Manager, Glenmorran Castle",ops,MGH14,Glenmorran Castle,E1105,Glenmorran Castle,2022-01-26,kate.evans@marrigoldhotels.co.uk,Permanent,1.0,70000,0,Active
+E1107,Ravi Rahman,"Front Office Manager, Glenmorran Castle",ops,MGH14,Glenmorran Castle,E1105,Glenmorran Castle,2024-09-27,ravi.rahman@marrigoldhotels.co.uk,Permanent,1.0,45000,0,Active
+E1108,Josh Brennan,"Executive Head Chef, Glenmorran Castle",fnb,MGH14,Glenmorran Castle,E1105,Glenmorran Castle,2018-06-17,josh.brennan@marrigoldhotels.co.uk,Permanent,1.0,67000,0,Active
+E1109,Harry Zielinski,"Restaurant & Bars Manager, Glenmorran Castle",fnb,MGH14,Glenmorran Castle,E1105,Glenmorran Castle,2023-08-08,harry.zielinski@marrigoldhotels.co.uk,Permanent,1.0,50000,0,Active
+E1110,Dan Malik,"Head of Housekeeping, Glenmorran Castle",ops,MGH14,Glenmorran Castle,E1105,Glenmorran Castle,2016-01-24,dan.malik@marrigoldhotels.co.uk,Permanent,1.0,35000,0,Active
+E1111,Hannah Lynch,"Engineering Manager, Glenmorran Castle",ops,MGH14,Glenmorran Castle,E1105,Glenmorran Castle,2016-07-31,hannah.lynch@marrigoldhotels.co.uk,Permanent,1.0,51000,0,Active
+E1112,Hollie Kaur,"Events Manager, Glenmorran Castle",sales,MGH14,Glenmorran Castle,E1105,Glenmorran Castle,2015-07-22,hollie.kaur@marrigoldhotels.co.uk,Permanent,0.6,43000,0,Active
+E1113,Stefan Green,"Spa Manager, Glenmorran Castle",ops,MGH14,Glenmorran Castle,E1105,Glenmorran Castle,2018-07-30,stefan.green@marrigoldhotels.co.uk,Permanent,1.0,44000,0,Active
+E1114,Abigail Cooper,"Hotel Financial Controller, Glenmorran Castle",finance,MGH14,Glenmorran Castle,E1105,Glenmorran Castle,2023-05-28,abigail.cooper@marrigoldhotels.co.uk,Permanent,1.0,54000,0,Active
+E1115,Simone Murphy,"Hotel People Manager, Glenmorran Castle",people,MGH14,Glenmorran Castle,E1105,Glenmorran Castle,2022-10-17,simone.murphy@marrigoldhotels.co.uk,Permanent,0.8,43000,0,Active
+E1116,Lorna Stewart,"General Manager, Calendula Aberdeen Airport",ops,MGH16,Calendula Aberdeen Airport,P015,Aberdeen,2021-11-11,lorna.stewart@marrigoldhotels.co.uk,Permanent,1.0,74000,0,Active
+E1117,Bronagh Lynch,"Operations Manager, Calendula Aberdeen Airport",ops,MGH16,Calendula Aberdeen Airport,E1116,Aberdeen,2017-07-20,bronagh.lynch@marrigoldhotels.co.uk,Fixed term,1.0,44000,0,Active
+E1118,Abigail Harris,"Head Chef, Calendula Aberdeen Airport",fnb,MGH16,Calendula Aberdeen Airport,E1116,Aberdeen,2023-07-20,abigail.harris@marrigoldhotels.co.uk,Permanent,1.0,46000,0,Active
+E1119,Will Scott,"Head of Housekeeping, Calendula Aberdeen Airport",ops,MGH16,Calendula Aberdeen Airport,E1116,Aberdeen,2017-04-29,will.scott@marrigoldhotels.co.uk,Permanent,0.6,35000,0,Active
+E1120,Bilal Lewis,"Maintenance Supervisor, Calendula Aberdeen Airport",ops,MGH16,Calendula Aberdeen Airport,E1116,Aberdeen,2023-08-25,bilal.lewis@marrigoldhotels.co.uk,Fixed term,1.0,36000,0,Active
+E1121,Chris White,"Hotel Manager, Marrigold Dublin Docklands",ops,MGH18,Marrigold Dublin Docklands,P021,Dublin,2014-08-08,chris.white@marrigoldhotels.co.uk,Permanent,1.0,64000,0,Active
+E1122,Hannah Collins,"Front Office Manager, Marrigold Dublin Docklands",ops,MGH18,Marrigold Dublin Docklands,P021,Dublin,2024-07-22,hannah.collins@marrigoldhotels.co.uk,Permanent,1.0,38000,0,Active
+E1123,Ania Morgan,"Executive Head Chef, Marrigold Dublin Docklands",fnb,MGH18,Marrigold Dublin Docklands,P021,Dublin,2024-06-20,ania.morgan@marrigoldhotels.co.uk,Permanent,1.0,67000,0,Active
+E1124,Eilidh Allan,"Food & Beverage Manager, Marrigold Dublin Docklands",fnb,MGH18,Marrigold Dublin Docklands,P021,Dublin,2017-08-03,eilidh.allan@marrigoldhotels.co.uk,Permanent,1.0,48000,0,Active
+E1125,Abigail Allan,"Head of Housekeeping, Marrigold Dublin Docklands",ops,MGH18,Marrigold Dublin Docklands,P021,Dublin,2022-10-31,abigail.allan@marrigoldhotels.co.uk,Permanent,1.0,35000,0,Active
+E1126,Deepa Robertson,"Engineering Manager, Marrigold Dublin Docklands",ops,MGH18,Marrigold Dublin Docklands,P021,Dublin,2025-04-06,deepa.robertson@marrigoldhotels.co.uk,Permanent,1.0,50000,0,Active
+E1127,Deepa Carroll,"Events Manager, Marrigold Dublin Docklands",sales,MGH18,Marrigold Dublin Docklands,P021,Dublin,2014-04-14,deepa.carroll@marrigoldhotels.co.uk,Permanent,1.0,42000,0,Active
+E1128,Alice King,"Hotel Financial Controller, Marrigold Dublin Docklands",finance,MGH18,Marrigold Dublin Docklands,P021,Dublin,2014-08-05,alice.king@marrigoldhotels.co.uk,Permanent,1.0,52000,0,Active
+E1129,Ben Hamilton,"Hotel People Manager, Marrigold Dublin Docklands",people,MGH18,Marrigold Dublin Docklands,P021,Dublin,2023-11-21,ben.hamilton@marrigoldhotels.co.uk,Permanent,1.0,43000,0,Active
+E1130,Cameron Mitchell,"Security Manager, Marrigold Dublin Docklands",hss,MGH18,Marrigold Dublin Docklands,P021,Dublin,2014-10-03,cameron.mitchell@marrigoldhotels.co.uk,Permanent,0.8,39000,0,Active
+E1131,Orla Brennan,"General Manager, Kilbride Abbey",ops,MGH19,Kilbride Abbey,P015,Kilbride Abbey,2019-10-26,orla.brennan@marrigoldhotels.co.uk,Permanent,1.0,114000,0,Active
+E1132,Katie Quigley,"Hotel Manager, Kilbride Abbey",ops,MGH19,Kilbride Abbey,E1131,Kilbride Abbey,2026-01-06,katie.quigley@marrigoldhotels.co.uk,Permanent,1.0,64000,0,Active
+E1133,Lewis Green,"Front Office Manager, Kilbride Abbey",ops,MGH19,Kilbride Abbey,E1131,Kilbride Abbey,2026-03-01,lewis.green@marrigoldhotels.co.uk,Permanent,1.0,38000,0,Active
+E1134,Yasmin Mills,"Executive Head Chef, Kilbride Abbey",fnb,MGH19,Kilbride Abbey,E1131,Kilbride Abbey,2022-07-21,yasmin.mills@marrigoldhotels.co.uk,Permanent,1.0,63000,0,Active
+E1135,Amir Lewis,"Restaurant & Bars Manager, Kilbride Abbey",fnb,MGH19,Kilbride Abbey,E1131,Kilbride Abbey,2024-10-28,amir.lewis@marrigoldhotels.co.uk,Permanent,0.8,43000,0,Active
+E1136,Vanessa Palmer,"Head of Housekeeping, Kilbride Abbey",ops,MGH19,Kilbride Abbey,E1131,Kilbride Abbey,2026-03-06,vanessa.palmer@marrigoldhotels.co.uk,Permanent,1.0,41000,0,Active
+E1137,Nina Barker,"Engineering Manager, Kilbride Abbey",ops,MGH19,Kilbride Abbey,E1131,Kilbride Abbey,2024-04-14,nina.barker@marrigoldhotels.co.uk,Permanent,1.0,51000,0,Active
+E1138,Amir Wilson,"Events Manager, Kilbride Abbey",sales,MGH19,Kilbride Abbey,E1131,Kilbride Abbey,2024-04-04,amir.wilson@marrigoldhotels.co.uk,Permanent,1.0,42000,0,Active
+E1139,Hollie Robertson,"Spa Manager, Kilbride Abbey",ops,MGH19,Kilbride Abbey,E1131,Kilbride Abbey,2024-09-13,hollie.robertson@marrigoldhotels.co.uk,Permanent,1.0,41000,0,Active
+E1140,Amir Bennett,"Hotel Financial Controller, Kilbride Abbey",finance,MGH19,Kilbride Abbey,E1131,Kilbride Abbey,2016-09-14,amir.bennett@marrigoldhotels.co.uk,Permanent,1.0,59000,0,Active
+E1141,Caitlin McGrath,"Hotel People Manager, Kilbride Abbey",people,MGH19,Kilbride Abbey,E1131,Kilbride Abbey,2026-07-29,caitlin.mcgrath@marrigoldhotels.co.uk,Permanent,1.0,42000,0,Active
+E1142,Gemma Quinn,"General Manager, Marrigold Belfast Lagan",ops,MGH22,Marrigold Belfast Lagan,P015,Belfast,2023-03-21,gemma.quinn@marrigoldhotels.co.uk,Permanent,1.0,96000,0,Active
+E1143,Ravi O'Brien,"Hotel Manager, Marrigold Belfast Lagan",ops,MGH22,Marrigold Belfast Lagan,E1142,Belfast,2016-08-14,ravi.obrien@marrigoldhotels.co.uk,Permanent,1.0,67000,0,Active
+E1144,Rory Lynch,"Front Office Manager, Marrigold Belfast Lagan",ops,MGH22,Marrigold Belfast Lagan,E1142,Belfast,2023-05-22,rory.lynch@marrigoldhotels.co.uk,Permanent,1.0,38000,0,Active
+E1145,Rosie Boyle,"Executive Head Chef, Marrigold Belfast Lagan",fnb,MGH22,Marrigold Belfast Lagan,E1142,Belfast,2026-06-18,rosie.boyle@marrigoldhotels.co.uk,Permanent,1.0,66000,0,Active
+E1146,Erin Mitchell,"Food & Beverage Manager, Marrigold Belfast Lagan",fnb,MGH22,Marrigold Belfast Lagan,E1142,Belfast,2018-06-19,erin.mitchell@marrigoldhotels.co.uk,Permanent,1.0,44000,0,Active
+E1147,Faisal Taylor,"Head of Housekeeping, Marrigold Belfast Lagan",ops,MGH22,Marrigold Belfast Lagan,E1142,Belfast,2021-12-21,faisal.taylor@marrigoldhotels.co.uk,Permanent,1.0,36000,0,Active
+E1148,Zak Gill,"Engineering Manager, Marrigold Belfast Lagan",ops,MGH22,Marrigold Belfast Lagan,E1142,Belfast,2020-04-06,zak.gill@marrigoldhotels.co.uk,Permanent,1.0,51000,0,Active
+E1149,Alice Mason,"Events Manager, Marrigold Belfast Lagan",sales,MGH22,Marrigold Belfast Lagan,E1142,Belfast,2020-11-18,alice.mason@marrigoldhotels.co.uk,Permanent,1.0,44000,0,Active
+E1150,George Harris,"Hotel Financial Controller, Marrigold Belfast Lagan",finance,MGH22,Marrigold Belfast Lagan,E1142,Belfast,2015-03-15,george.harris@marrigoldhotels.co.uk,Permanent,1.0,59000,0,Active
+E1151,Yasmin Anderson,"Hotel People Manager, Marrigold Belfast Lagan",people,MGH22,Marrigold Belfast Lagan,E1142,Belfast,2015-04-04,yasmin.anderson@marrigoldhotels.co.uk,Permanent,1.0,45000,0,Active
+E1152,Bilal White,"Security Manager, Marrigold Belfast Lagan",hss,MGH22,Marrigold Belfast Lagan,E1142,Belfast,2020-03-13,bilal.white@marrigoldhotels.co.uk,Permanent,1.0,41000,0,Active
+E1153,Rupert Lyle,"General Manager, The Aldermoor Bath",ops,MGH25,The Aldermoor Bath,P016,Bath,2012-02-20,rupert.lyle@marrigoldhotels.co.uk,Permanent,1.0,110000,0,Active
+E1154,Abigail Collins,"Hotel Manager, The Aldermoor Bath",ops,MGH25,The Aldermoor Bath,E1153,Bath,2014-11-16,abigail.collins@marrigoldhotels.co.uk,Permanent,1.0,62000,0,Active
+E1155,Niall Khan,"Front Office Manager, The Aldermoor Bath",ops,MGH25,The Aldermoor Bath,E1153,Bath,2025-06-10,niall.khan@marrigoldhotels.co.uk,Permanent,1.0,39000,0,Active
+E1156,Vanessa Green,"Executive Head Chef, The Aldermoor Bath",fnb,MGH25,The Aldermoor Bath,E1153,Bath,2020-10-28,vanessa.green@marrigoldhotels.co.uk,Permanent,1.0,56000,0,Active
+E1157,Rosie O'Neill,"Restaurant & Bars Manager, The Aldermoor Bath",fnb,MGH25,The Aldermoor Bath,E1153,Bath,2014-05-04,rosie.oneill@marrigoldhotels.co.uk,Permanent,1.0,46000,0,Active
+E1158,Niall Walker,"Head of Housekeeping, The Aldermoor Bath",ops,MGH25,The Aldermoor Bath,E1153,Bath,2016-08-24,niall.walker@marrigoldhotels.co.uk,Permanent,1.0,40000,0,Active
+E1159,Paula Stewart,"Engineering Manager, The Aldermoor Bath",ops,MGH25,The Aldermoor Bath,E1153,Bath,2026-07-03,paula.stewart@marrigoldhotels.co.uk,Permanent,1.0,50000,0,Active
+E1160,Isaac Murray,"Events Manager, The Aldermoor Bath",sales,MGH25,The Aldermoor Bath,E1153,Bath,2018-10-22,isaac.murray@marrigoldhotels.co.uk,Permanent,1.0,40000,0,Active
+E1161,George Cooper,"Spa Manager, The Aldermoor Bath",ops,MGH25,The Aldermoor Bath,E1153,Bath,2022-03-16,george.cooper@marrigoldhotels.co.uk,Permanent,1.0,44000,0,Active
+E1162,Joe Mitchell,"Hotel Financial Controller, The Aldermoor Bath",finance,MGH25,The Aldermoor Bath,E1153,Bath,2019-08-30,joe.mitchell@marrigoldhotels.co.uk,Permanent,1.0,60000,0,Active
+E1163,Amir Fisher,"Hotel People Manager, The Aldermoor Bath",people,MGH25,The Aldermoor Bath,E1153,Bath,2017-12-10,amir.fisher@marrigoldhotels.co.uk,Permanent,1.0,44000,0,Active
+E1164,Hayley Brooks,"General Manager, Marrigold Suites Reading",ops,MGH28,Marrigold Suites Reading,P016,Reading,2020-03-19,hayley.brooks@marrigoldhotels.co.uk,Permanent,1.0,102000,0,Active
+E1165,Josh Gordon,"Operations Manager, Marrigold Suites Reading",ops,MGH28,Marrigold Suites Reading,E1164,Reading,2015-06-14,josh.gordon@marrigoldhotels.co.uk,Fixed term,1.0,48000,0,Active
+E1166,Jade Boyle,"Head of Housekeeping, Marrigold Suites Reading",ops,MGH28,Marrigold Suites Reading,E1164,Reading,2022-12-01,jade.boyle@marrigoldhotels.co.uk,Permanent,1.0,36000,0,Active
+E1167,Oscar Cooper,Cluster Revenue Manager - London,revenue,,,P008,London,2016-06-10,oscar.cooper@marrigoldhotels.co.uk,Permanent,1.0,55000,1,Active
+E1168,Rosie Costa,Cluster Revenue Manager - South & Midlands,revenue,,,P008,Manchester,2025-09-18,rosie.costa@marrigoldhotels.co.uk,Permanent,1.0,57000,1,Active
+E1169,Zak Kaur,Cluster Revenue Manager - Ireland,revenue,,,P008,Dublin,2015-06-08,zak.kaur@marrigoldhotels.co.uk,Permanent,1.0,56000,1,Active
+E1170,Paula Evans,Distribution & Channel Executive,revenue,,,P008,Manchester,2020-05-03,paula.evans@marrigoldhotels.co.uk,Permanent,1.0,32000,1,Active
+E1171,Rebecca Collins,Reservations Team Leader,revenue,,,P024,Manchester,2016-01-24,rebecca.collins@marrigoldhotels.co.uk,Permanent,1.0,32000,1,Active
+E1172,Saoirse Quigley,Reservations Team Leader,revenue,,,P024,Manchester,2016-12-01,saoirse.quigley@marrigoldhotels.co.uk,Permanent,1.0,30000,1,Active
+E1173,Dan Ward,Reservations Agent,revenue,,,P024,Manchester,2026-03-12,dan.ward@marrigoldhotels.co.uk,Permanent,1.0,26000,1,Active
+E1174,Olivia Campbell,Reservations Agent,revenue,,,P024,Manchester,2024-03-22,olivia.campbell@marrigoldhotels.co.uk,Permanent,1.0,27000,1,Active
+E1175,Simone White,Reservations Agent,revenue,,,P024,Manchester,2021-01-21,simone.white@marrigoldhotels.co.uk,Permanent,1.0,24000,1,Active
+E1176,Tariq Robertson,Reservations Agent,revenue,,,P024,Manchester,2017-10-29,tariq.robertson@marrigoldhotels.co.uk,Permanent,1.0,24000,1,Active
+E1177,Rebecca Ward,Reservations Agent,revenue,,,P024,Manchester,2026-08-21,rebecca.ward@marrigoldhotels.co.uk,Permanent,0.8,26000,1,Active
+E1178,Will Edwards,Reservations Agent,revenue,,,P024,Manchester,2026-02-14,will.edwards@marrigoldhotels.co.uk,Permanent,0.8,26000,0,Active
+E1179,Deepa Fisher,Reservations Agent,revenue,,,P024,Manchester,2025-02-27,deepa.fisher@marrigoldhotels.co.uk,Permanent,1.0,26000,0,Active
+E1180,Harry Carroll,Reservations Agent,revenue,,,P024,Manchester,2023-12-05,harry.carroll@marrigoldhotels.co.uk,Permanent,1.0,27000,0,Active
+E1181,Eilidh Quigley,Corporate Sales Manager,sales,,,P009,London,2016-07-10,eilidh.quigley@marrigoldhotels.co.uk,Permanent,1.0,55000,0,Active
+E1182,Stefan Wilson,Corporate Sales Manager,sales,,,P009,London,2015-11-14,stefan.wilson@marrigoldhotels.co.uk,Permanent,1.0,48000,0,Active
+E1183,Aisha Bennett,Group Sales Executive,sales,,,P025,London,2018-11-21,aisha.bennett@marrigoldhotels.co.uk,Permanent,1.0,35000,0,Active
+E1184,Josh Costa,Group Sales Executive,sales,,,P025,London,2021-08-29,josh.costa@marrigoldhotels.co.uk,Permanent,1.0,36000,0,Active
+E1185,Lily Costa,Events Sales Coordinator,sales,,,P025,Manchester,2018-08-26,lily.costa@marrigoldhotels.co.uk,Permanent,1.0,27000,0,Active
+E1186,Josh Farrell,Events Sales Coordinator,sales,,,P025,Manchester,2018-11-01,josh.farrell@marrigoldhotels.co.uk,Permanent,1.0,30000,0,Active
+E1187,Lily Malik,Guest Relations Executive,guest,,,P029,Manchester,2023-08-18,lily.malik@marrigoldhotels.co.uk,Permanent,1.0,31000,0,Active
+E1188,Scott Young,Guest Relations Executive,guest,,,P029,Manchester,2024-04-24,scott.young@marrigoldhotels.co.uk,Fixed term,1.0,30000,0,Active
+E1189,Lily Stewart,Guest Relations Executive,guest,,,P029,Manchester,2021-07-21,lily.stewart@marrigoldhotels.co.uk,Fixed term,1.0,35000,0,Active
+E1190,Adam Young,Guest Relations Executive,guest,,,P029,Manchester,2022-09-14,adam.young@marrigoldhotels.co.uk,Permanent,1.0,32000,0,Active
+E1191,Rhys Duffy,Loyalty & CRM Analyst,guest,,,P030,Dublin,2015-03-11,rhys.duffy@marrigoldhotels.co.uk,Permanent,1.0,39000,0,Active
+E1192,Tariq Mensah,Online Reputation Executive,guest,,,P011,Dublin,2026-02-27,tariq.mensah@marrigoldhotels.co.uk,Permanent,1.0,30000,0,Active
+E1193,Bethany Evans,Owner Reporting Analyst,owners,,,P013,London,2026-07-01,bethany.evans@marrigoldhotels.co.uk,Permanent,1.0,37000,0,Active
+E1194,Chris Young,Technical Services Manager,owners,,,P006,London,2019-12-27,chris.young@marrigoldhotels.co.uk,Permanent,1.0,67000,0,Active
+E1195,Erin Evans,Assistant Accountant,finance,,,P014,Manchester,2022-03-26,erin.evans@marrigoldhotels.co.uk,Permanent,1.0,34000,0,Active
+E1196,Kwame Collins,Assistant Accountant,finance,,,P014,Manchester,2017-02-09,kwame.collins@marrigoldhotels.co.uk,Permanent,1.0,31000,0,Active
+E1197,Tariq Boyle,Assistant Accountant,finance,,,P014,Manchester,2021-07-06,tariq.boyle@marrigoldhotels.co.uk,Permanent,1.0,32000,0,Active
+E1198,Nina Evans,Accounts Payable Officer,finance,,,P014,Manchester,2020-10-24,nina.evans@marrigoldhotels.co.uk,Permanent,1.0,29000,0,Active
+E1199,Jade Kelly,Accounts Payable Officer,finance,,,P014,Manchester,2025-09-26,jade.kelly@marrigoldhotels.co.uk,Permanent,1.0,34000,0,Active
+E1200,Lewis Brennan,Credit Controller (Fees),finance,,,P014,Manchester,2025-07-01,lewis.brennan@marrigoldhotels.co.uk,Permanent,0.8,30000,0,Active
+E1201,Scott Collins,Procurement Officer,finance,,,P037,Manchester,2023-01-04,scott.collins@marrigoldhotels.co.uk,Permanent,1.0,30000,0,Active
+E1202,Caitlin Ward,HR Advisor,people,,,P034,Manchester,2020-11-03,caitlin.ward@marrigoldhotels.co.uk,Permanent,1.0,33000,0,Active
+E1203,Niall Edwards,HR Advisor,people,,,P034,Manchester,2023-01-02,niall.edwards@marrigoldhotels.co.uk,Permanent,1.0,33000,0,Active
+E1204,Scott Taylor,Talent Acquisition Partner,people,,,P035,London,2021-01-02,scott.taylor@marrigoldhotels.co.uk,Permanent,1.0,39000,0,Active
+E1205,Ella Wood,Talent Acquisition Partner,people,,,P035,London,2021-02-23,ella.wood@marrigoldhotels.co.uk,Permanent,1.0,43000,0,Active
+E1206,Nina Bennett,Payroll Specialist,people,,,P034,Manchester,2015-07-03,nina.bennett@marrigoldhotels.co.uk,Permanent,1.0,37000,0,Active
+E1207,Faisal Kaur,Payroll Specialist,people,,,P034,Manchester,2017-08-04,faisal.kaur@marrigoldhotels.co.uk,Permanent,1.0,35000,0,Active
+E1208,Abigail Rahman,IT Service Desk Analyst,tech,,,P007,Manchester,2018-11-08,abigail.rahman@marrigoldhotels.co.uk,Permanent,1.0,42000,0,Active
+E1209,Chloe Owen,IT Service Desk Analyst,tech,,,P007,Manchester,2026-05-19,chloe.owen@marrigoldhotels.co.uk,Permanent,1.0,34000,0,Active
+E1210,Emeka Boyle,IT Service Desk Analyst,tech,,,P007,Manchester,2018-04-15,emeka.boyle@marrigoldhotels.co.uk,Fixed term,1.0,42000,0,Active
+E1211,Jess Malik,Data Engineer,tech,,,P007,Manchester,2021-08-24,jess.malik@marrigoldhotels.co.uk,Permanent,1.0,56000,0,Active
+E1212,Isaac Wood,Hotel Systems Analyst,tech,,,P007,Manchester,2018-07-13,isaac.wood@marrigoldhotels.co.uk,Permanent,1.0,38000,0,Active
+E1213,Jess Murray,Health & Safety Advisor,hss,,,P012,Field-based,2024-04-28,jess.murray@marrigoldhotels.co.uk,Permanent,1.0,40000,0,Active
+E1214,Aisha Shah,Fire Safety Manager,hss,,,P012,Manchester,2020-04-08,aisha.shah@marrigoldhotels.co.uk,Permanent,1.0,53000,0,Active
+E1215,Jack Jackson,Brand Standards Coordinator,ops,,,P033,London,2025-06-26,jack.jackson@marrigoldhotels.co.uk,Permanent,1.0,30000,0,Active
+E1216,Olivia Cooper,Food Safety Auditor,fnb,,,P028,Field-based,2021-02-05,olivia.cooper@marrigoldhotels.co.uk,Permanent,1.0,42000,0,Active
+E1217,Eilidh Burns,F&B Commercial Analyst,fnb,,,P010,London,2016-08-02,eilidh.burns@marrigoldhotels.co.uk,Permanent,1.0,34000,0,Active
+E1218,Rosie Barker,Internal Communications Executive,hub,,,P041,London,2025-09-22,rosie.barker@marrigoldhotels.co.uk,Permanent,1.0,34000,0,Active
+P001,Imogen Hartley-Rowe,"Chief Executive Officer, UK & Ireland",hub,,,,London,2019-04-01,imogen.hartley-rowe@marrigoldhotels.co.uk,Permanent,1.0,285000,1,Active
+P002,Rajesh Menon,Chief Financial Officer,finance,,,P001,London,2017-09-04,rajesh.menon@marrigoldhotels.co.uk,Permanent,1.0,210000,1,Active
+P003,Siobhán Gallagher,Chief Operating Officer,ops,,,P001,London,2018-02-12,siobhan.gallagher@marrigoldhotels.co.uk,Permanent,1.0,195000,1,Active
+P004,Marcus Delaney-Shaw,Chief Commercial Officer,revenue,,,P001,London,2020-06-01,marcus.delaney-shaw@marrigoldhotels.co.uk,Permanent,1.0,195000,1,Active
+P005,Nkechi Obi,Chief People Officer,people,,,P001,London,2021-01-11,nkechi.obi@marrigoldhotels.co.uk,Permanent,0.8,175000,1,Active
+P006,Alasdair Fraser,Chief Development Officer,owners,,,P001,Edinburgh,2016-05-16,alasdair.fraser@marrigoldhotels.co.uk,Permanent,1.0,185000,1,Active
+P007,Tomasz Wójcik,Director of Technology & Data,tech,,,P002,Manchester,2019-10-07,tomasz.wojcik@marrigoldhotels.co.uk,Permanent,1.0,128000,1,Active
+P008,Hannah Okoro,Director of Revenue & Distribution,revenue,,,P004,Manchester,2018-11-19,hannah.okoro@marrigoldhotels.co.uk,Permanent,1.0,118000,1,Active
+P009,Charlotte Beaumont,Director of Sales & Events,sales,,,P004,London,2017-03-06,charlotte.beaumont@marrigoldhotels.co.uk,Permanent,1.0,115000,1,Active
+P010,Luca Moretti,Director of Food & Beverage,fnb,,,P003,London,2020-09-14,luca.moretti@marrigoldhotels.co.uk,Permanent,1.0,112000,1,Active
+P011,Aisling Byrne,Director of Loyalty & Guest Experience,guest,,,P004,Dublin,2019-07-22,aisling.byrne@marrigoldhotels.co.uk,Permanent,1.0,112000,1,Active
+P012,Gavin Tennant,"Head of Health, Safety & Security",hss,,,P003,Manchester,2016-08-01,gavin.tennant@marrigoldhotels.co.uk,Permanent,1.0,92000,1,Active
+P013,Fiona McCallum,Head of Owner Relations,owners,,,P006,London,2018-01-15,fiona.mccallum@marrigoldhotels.co.uk,Permanent,1.0,96000,1,Active
+P014,David Achebe,Financial Controller,finance,,,P002,Manchester,2019-03-04,david.achebe@marrigoldhotels.co.uk,Permanent,1.0,88000,1,Active
+P015,Callum Reid,"Area Director of Operations - North, Scotland & Ireland",ops,,,P003,Glasgow,2017-06-19,callum.reid@marrigoldhotels.co.uk,Permanent,1.0,105000,1,Active
+P016,Sophie Lindqvist,"Area Director of Operations - London, South & Midlands",ops,,,P003,London,2021-04-26,sophie.lindqvist@marrigoldhotels.co.uk,Permanent,1.0,105000,1,Active
+P017,Benedict Osei,"General Manager, Marrigold London Bankside",ops,MGH01,Marrigold London Bankside,P016,London,2020-02-03,benedict.osei@marrigoldhotels.co.uk,Permanent,1.0,125000,1,Active
+P018,Eleanor Pryce,"General Manager, The Wharton London (Goldleaf Collection)",ops,MGH02,The Wharton London,P016,London,2022-08-15,eleanor.pryce@marrigoldhotels.co.uk,Permanent,1.0,132000,1,Active
+P019,Jamal Haddad,"General Manager, Marrigold Manchester Piccadilly",ops,MGH06,Marrigold Manchester Piccadilly,P015,Manchester,2019-05-13,jamal.haddad@marrigoldhotels.co.uk,Permanent,1.0,96000,1,Active
+P020,Morag Sinclair,"General Manager, Marrigold Edinburgh Haymarket",ops,MGH12,Marrigold Edinburgh Haymarket,P015,Edinburgh,2016-09-26,morag.sinclair@marrigoldhotels.co.uk,Permanent,1.0,98000,1,Active
+P021,Ciarán Doherty,"General Manager, Marrigold Dublin Docklands",ops,MGH18,Marrigold Dublin Docklands,P015,Dublin,2021-11-08,ciaran.doherty@marrigoldhotels.co.uk,Permanent,1.0,102000,1,Active
+P022,Rachel Whitcombe,"General Manager, Marrigold Leeds City",ops,MGH10,Marrigold Leeds City,P015,Leeds,2023-03-20,rachel.whitcombe@marrigoldhotels.co.uk,Permanent,1.0,89000,1,Active
+P023,Kirsty Holloway,Cluster Revenue Manager - North,revenue,,,P008,Manchester,2022-04-04,kirsty.holloway@marrigoldhotels.co.uk,Permanent,1.0,54000,1,Active
+P024,Daniel Ferreira,Central Reservations Manager,revenue,,,P008,Manchester,2018-07-09,daniel.ferreira@marrigoldhotels.co.uk,Permanent,1.0,52000,1,Active
+P025,Amelia Chen,Senior Group & Events Sales Manager,sales,,,P009,London,2021-09-13,amelia.chen@marrigoldhotels.co.uk,Permanent,1.0,56000,1,Active
+P026,Owen Pritchard,"Conference & Events Manager, Marrigold London Bankside",sales,MGH01,Marrigold London Bankside,P009,London,2019-01-21,owen.pritchard@marrigoldhotels.co.uk,Permanent,1.0,46000,1,Active
+P027,Gareth Llewellyn,Group Executive Chef,fnb,,,P010,London,2017-11-06,gareth.llewellyn@marrigoldhotels.co.uk,Permanent,1.0,78000,1,Active
+P028,Nadia Karim,Food Safety & Allergen Manager,fnb,,,P010,Birmingham,2022-02-28,nadia.karim@marrigoldhotels.co.uk,Fixed term,1.0,58000,1,Active
+P029,Zoe Adeyemi,Guest Relations Manager,guest,,,P011,Manchester,2020-10-12,zoe.adeyemi@marrigoldhotels.co.uk,Permanent,1.0,47000,1,Active
+P030,Patrick Nolan,Garland Rewards Programme Manager,guest,,,P011,Dublin,2021-03-15,patrick.nolan@marrigoldhotels.co.uk,Permanent,1.0,62000,1,Active
+P031,Harriet Lowell,Franchise & Owner Relations Manager,owners,,,P013,London,2020-05-18,harriet.lowell@marrigoldhotels.co.uk,Permanent,1.0,66000,1,Active
+P032,Vikram Desai,Development Manager,owners,,,P006,London,2022-07-11,vikram.desai@marrigoldhotels.co.uk,Permanent,1.0,64000,1,Active
+P033,Grace Mwangi,Brand Standards & Quality Manager,ops,,,P003,London,2019-08-05,grace.mwangi@marrigoldhotels.co.uk,Permanent,0.6,58000,1,Active
+P034,Ruth Kowalczyk,HR Business Partner,people,,,P005,Manchester,2020-01-27,ruth.kowalczyk@marrigoldhotels.co.uk,Permanent,1.0,54000,1,Active
+P035,Liam O'Sullivan,Talent & Learning Manager,people,,,P005,London,2021-06-07,liam.osullivan@marrigoldhotels.co.uk,Permanent,1.0,52000,1,Active
+P036,Megan Price,Management Accountant,finance,,,P014,Manchester,2023-09-04,megan.price@marrigoldhotels.co.uk,Permanent,0.8,42000,1,Active
+P037,Stuart Bell,Procurement Manager,finance,,,P002,Manchester,2018-04-23,stuart.bell@marrigoldhotels.co.uk,Permanent,1.0,60000,1,Active
+P038,Aditi Sharma,Information Security & Data Protection Manager,tech,,,P007,London,2021-02-15,aditi.sharma@marrigoldhotels.co.uk,Permanent,1.0,78000,1,Active
+P039,Kieran Walsh,Health & Safety Advisor,hss,,,P012,Field-based,2022-10-03,kieran.walsh@marrigoldhotels.co.uk,Permanent,0.6,44000,0,Active
+P040,Lucy Fenwick,Executive Assistant to the CEO,hub,,,P001,London,2018-06-11,lucy.fenwick@marrigoldhotels.co.uk,Permanent,1.0,48000,1,Active
+P041,Jonah Abrams,Internal Communications & Brand Manager,hub,,,P004,London,2020-11-02,jonah.abrams@marrigoldhotels.co.uk,Permanent,1.0,50000,1,Active
+P042,Tasha Greenwood,"Front Office Manager, Marrigold Leeds City",ops,MGH10,Marrigold Leeds City,P022,Leeds,2021-08-23,tasha.greenwood@marrigoldhotels.co.uk,Permanent,1.0,39000,0,Active
+P043,Elena Petrova,Revenue & Distribution Analyst,revenue,,,P008,Manchester,2024-01-08,elena.petrova@marrigoldhotels.co.uk,Permanent,1.0,38000,1,Active
+P044,Hamish Grant,"Account Director, Corporate & Agency",sales,,,P009,Edinburgh,2019-02-18,hamish.grant@marrigoldhotels.co.uk,Permanent,1.0,74000,1,Active

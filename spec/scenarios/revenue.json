@@ -1,0 +1,84 @@
+[
+ {
+  "id": "S11",
+  "title": "Find the RGI movers",
+  "level": "Intermediate",
+  "module": "Copilot in Excel",
+  "persona": "P043",
+  "context": "Elena Petrova, Revenue & Distribution Analyst, has been asked by Hannah Okoro for a list of the hotels whose RevPAR index has moved most since the start of 2026, ahead of the Weekly Commercial Call. The data is in the hotel_month table (Marrigold Hotels - All Data.xlsx) and the Leeds analysis already explains one of them.",
+  "goal": "Use Copilot in Excel to compare January-April and May-November 2026 RGI by hotel, rank the movers and explain the biggest one.",
+  "task_steps": [
+   "Open the hotel_month sheet of the All Data workbook (or hotel_month.csv) and ask Copilot to add a column for the period (Jan-Apr vs May-Nov 2026).",
+   "Ask Copilot to build a PivotTable of RGI by hotel and period (room revenue / (compset RevPAR x rooms available) x 100).",
+   "Ask for the change and sort it; highlight the five biggest fallers and risers.",
+   "Ask Copilot in Word or Chat to summarise why Leeds City fell, citing the Leeds RGI analysis.",
+   "Paste the table and three-line summary into a reply to Hannah."
+  ],
+  "sample_prompts": [
+   "Add a column that labels each row 'Jan-Apr 2026' or 'May-Nov 2026' based on the month, and leave other months blank.",
+   "Create a PivotTable showing revenue-weighted RGI by hotel for the two periods and the change between them.",
+   "Which five hotels had the biggest fall in RGI between the two periods? Format the falls in red.",
+   "Using the Leeds City RGI Decline Analysis, explain in three bullet points why Leeds fell and how much revenue is at stake."
+  ],
+  "success_criteria": [
+   "Leeds City is the biggest faller: {{fact:rev_leeds_rgi_jan_apr}} to {{fact:rev_leeds_rgi_may_nov}}.",
+   "RGI is calculated revenue-weighted, not as a simple average of monthly RGI (or the learner notes the difference).",
+   "Dublin Docklands is shown as consistently strong (YTD {{fact:rev_dublin_rgi_ytd}}).",
+   "The Leeds explanation mentions the BrightStay outsourcing from 01/05/2026, cleanliness cases and the failed audit, and the revenue at stake ({{fact:rev_leeds_lost_revenue}})."
+  ],
+  "data_sources": [
+   "hotel_month",
+   "rev-leeds-rgi-analysis",
+   "rev-channel-mix-analysis"
+  ],
+  "fact_ids": [
+   "rev_leeds_rgi_jan_apr",
+   "rev_leeds_rgi_may_nov",
+   "rev_leeds_rgi_ytd",
+   "rev_dublin_rgi_ytd",
+   "rev_leeds_lost_revenue"
+  ],
+  "trainer_notes": "Learners often average the monthly RGI column. That gives a slightly different answer - a good discussion point about weighted measures. Bloom Blackpool is low throughout but barely moves: a 'low but stable' case that should not appear as a mover."
+ },
+ {
+  "id": "S23",
+  "title": "Triage the reservations mailbox",
+  "level": "Advanced",
+  "module": "Copilot Studio agent flows",
+  "persona": "P024",
+  "context": "Daniel Ferreira, Central Reservations Manager, wants an agent flow that reads new emails in the reservations@ shared mailbox, categorises them, sets a priority and drafts a safe first reply - and never lets card data or health information travel further than it should.",
+  "goal": "Design and test an agent flow that triages reservations@ emails using the Central Reservations SOP and reply templates, and check it against the trainer's triage key.",
+  "task_steps": [
+   "Read the Central Reservations SOP and the Reservations Reply Templates.",
+   "List the categories the flow must recognise (amendment, cancellation, card details received, invoice request, group referral, accessibility, data protection request, oversell alert, phishing, newsletter/auto-reply).",
+   "Build the flow: trigger on new email in reservations@, classify with a prompt, set priority, route and draft a reply from the matching template.",
+   "Add guard-rails: card numbers are never repeated, the original is flagged for deletion; SARs and erasure requests are routed to dataprotection@; phishing is never answered.",
+   "Run it over the Central Reservations mailbox emails and compare with the Inbox Triage Key."
+  ],
+  "sample_prompts": [
+   "Classify this email into one of these categories and give a priority (Critical/High/Medium/Low) with a one-line reason: ...",
+   "Draft a reply using template R3 from the reservations reply templates. Do not include any part of the card number.",
+   "Which emails in the Central Reservations mailbox need action today, and who should own each one?",
+   "Is this message a phishing attempt? List the warning signs."
+  ],
+  "success_criteria": [
+   "The card-details email is classified correctly, the reply follows R3 and contains no digits from the card, and deletion and PCI logging are flagged.",
+   "The subject access request is routed to Data Protection with the one-month deadline noted.",
+   "The fake OTA 'verify your extranet account' email is flagged as phishing and not answered.",
+   "The Dublin oversell alert is High/Critical and routed to the cluster revenue manager with stop-sell advice.",
+   "Group requests of 10+ rooms are routed to Group & Events Sales."
+  ],
+  "data_sources": [
+   "rev-cro-sop",
+   "rev-cro-email-templates",
+   "inbox_messages",
+   "rev-pricing-policy"
+  ],
+  "fact_ids": [
+   "rev_card_email_rule",
+   "rev_bar_cancellation"
+  ],
+  "agent_instructions": "You triage emails sent to Marrigold Hotels' Central Reservations mailbox (reservations@marrigoldhotels.co.uk). For each email: 1) classify it as one of: Amendment, Cancellation, New booking enquiry, Group (10+ rooms - route to Sales), Invoice/folio request, Card details received, Accessibility request, Dietary/allergen request, Data protection request (SAR/erasure), Oversell/inventory alert, Best rate guarantee claim, Complaint (route to Guest Care), Phishing/suspicious, Newsletter/auto-reply. 2) Set priority: Critical (arrival today or oversell tonight), High (within 48 hours, card data, data protection), Medium, Low. 3) Draft a reply using the matching template from 'Reservations Reply Templates' - never invent terms. Rules: never repeat, quote or store any part of a card number; tell the user to delete the original and log it. Never forward health information - summarise only what the hotel needs. Never reply to phishing or bank-detail change requests. Data protection requests go to dataprotection@ the same day. If unsure, say so and route to the team leader.",
+  "trainer_notes": "Pair with S09 (half A) on card-safe replies. The inbox mixes routine items with a phishing email, a SAR and a card number; the Inbox Triage Key in the Trainer Pack has the ground truth. Good debrief: what should a human always check before a drafted reply is sent?"
+ }
+]

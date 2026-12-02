@@ -1,0 +1,95 @@
+[
+ {
+  "id": "em_northvale_options",
+  "category": "Email",
+  "question": "What options did Marrigold offer Northvale for releasing rooms from its SKO block, and which was recommended?",
+  "answer": "(1) Release 26 rooms a night free of charge (the 10% attrition allowance); (2) release 60 a night and pay the attrition charge of £9,588 (68 room nights at £141); (3) release 60 a night with the charge waived if Northvale books at least 68 room nights at the group rate for its Bankside Customer Forum on 14/01/2027, confirmed by 31/12/2026. Option 3 was recommended by Charlotte Beaumont; Helen Marsh said it looked workable and would confirm on 03/12/2026.",
+  "sources": [
+   "em-northvale-attrition"
+  ]
+ },
+ {
+  "id": "em_fenmoor_commitments",
+  "category": "Email",
+  "question": "What did Marrigold promise Fenmoor Insurance after its second Leeds complaint?",
+  "answer": "A named housekeeping supervisor and Marrigold-manager room inspection for every Fenmoor booking, a walk-round with Rachel Whitcombe on Monday 07/12/2026 before the 11/12 Christmas party, a direct line to the GM, and a hold of the 2026 Leeds rate for 2027 if Fenmoor renews. Fenmoor will decide its 2027 Leeds volume after the party and the re-audit.",
+  "sources": [
+   "em-fenmoor-leeds"
+  ]
+ },
+ {
+  "id": "em_leeds_reaudit_date",
+  "category": "Email",
+  "question": "When is the Leeds City brand re-audit, and why is it overdue?",
+  "answer": "Tuesday 08/12/2026 with QualityLens (lead auditor M. Okonkwo). It was due by 15/11/2026 (60 days after the failed audit on 16/09/2026), but the hotel wasn't ready and QualityLens had no earlier slot, so it needs a COO waiver under section 6 of the audit methodology.",
+  "sources": [
+   "em-leeds-reaudit-slipping"
+  ]
+ },
+ {
+  "id": "em_northpoint_exec_decision",
+  "category": "Email",
+  "question": "What did the exec committee decide about Northpoint's request for a Leeds fee credit?",
+  "answer": "No base fee credit. Marrigold funds a deep clean of all 220 rooms (£38,500 from the central brand fund) and the re-audit cost; BrightStay received a formal performance notice on 20/11/2026 (30 days to cure); recovery plan v2 went to Greg Lawson on 26/11/2026; monthly owner calls until RGI is above 100.",
+  "sources": [
+   "em-northpoint-escalation"
+  ]
+ },
+ {
+  "id": "em_dublin_overbooking_cap",
+  "category": "Email",
+  "question": "What overbooking change did the Director of Revenue approve for Dublin Docklands?",
+  "answer": "Signed off by Hannah Okoro on 23/11/2026, live from 01/12/2026: overbooking capped at 2% (5 rooms) on nights forecast above 95% (down from up to 4%, 11 rooms), no overbooking on nights where Garland Platinum and Saffron Circle arrivals exceed 10% of rooms, and two agreed walk partners; review at the end of January. An interim manual 2% applied on November weekends from 10/11.",
+  "sources": [
+   "em-dublin-walked-guests"
+  ]
+ },
+ {
+  "id": "em_glasgow_claim_handling",
+  "category": "Email",
+  "question": "Who is handling the Glasgow allergen claim (GC-24061) and what must replies to Mr Fairlie avoid?",
+  "answer": "The franchisee's (Merchant City Hotel Ltd) public liability insurer, Northern Shield Insurance; Marrigold's broker Ashdown Risk Partners was notified on 19/10/2026. Replies must not admit liability or discuss the cause, label or supplier, and must not offer points or goodwill that could look like a settlement. Zoe Adeyemi is his named contact; call-back booked for 08/12/2026.",
+  "sources": [
+   "em-glasgow-claim-insurers"
+  ]
+ },
+ {
+  "id": "em_extract_root_cause",
+  "category": "Email",
+  "question": "Why did the Winter Bloom extract include members without marketing consent, and what happened?",
+  "answer": "The consent field was renamed in the Garland platform's October release and the saved extract query still filtered on the old name. Aditi Sharma halted the send on 26/11/2026; Saffron Digital deleted its copy; the extract was re-cut without mobile numbers and year of birth and the send moved to 03/12/2026. Logged as DPB-26-020 (not reportable).",
+  "sources": [
+   "em-campaign-extract-consent"
+  ]
+ },
+ {
+  "id": "em_duplicate_claim",
+  "category": "Email",
+  "question": "Which expense claim was a duplicate, and what was done?",
+  "answer": "EXP-26-635 duplicated EXP-26-604 (same claimant, merchant, date and amount, already paid). It was rejected after the approver confirmed the claimant resubmitted after an app error. EXP-26-607, EXP-26-631 and EXP-26-619 were queried because the amount claimed exceeded the receipt, and EXP-26-612 for alcohol on a solo meal.",
+  "sources": [
+   "em-duplicate-expense-claim",
+   "expense_claims"
+  ]
+ },
+ {
+  "id": "em_sentinel_status",
+  "category": "Email",
+  "question": "What is the contractual position with Sentinel Fire & Security?",
+  "answer": "The contract ended on 31/08/2026; Sentinel continued on an email-only rolling extension to 31/12/2026. After missed visits (Belfast alarm service, Cardiff Bay emergency lighting), procurement issued a formal signed variation restating the SLA to 31/01/2027; tender evaluation on 04/12/2026, new contract from 01/02/2027.",
+  "sources": [
+   "em-sentinel-fire-extension",
+   "suppliers"
+  ]
+ },
+ {
+  "id": "em_salary_file",
+  "category": "Email",
+  "question": "How did Copilot surface salary data, and what was done?",
+  "answer": "The 'Colleague directory (contains salaries)' workbook sat in the People & Culture Reward & Benefits library, shared with Everyone except external users. Copilot respected the permissions; the permissions were wrong. Access was restricted and the Highly Confidential label applied on 16/11/2026; logged as DPB-26-019 (low risk, not reportable); an oversharing review across all sites before the 10/12 pilot review.",
+  "sources": [
+   "em-copilot-salary-oversharing",
+   "ppl-employee-directory"
+  ]
+ }
+]

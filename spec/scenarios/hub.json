@@ -1,0 +1,142 @@
+[
+ {
+  "id": "S01",
+  "title": "What can I claim? Expenses policy Q&A",
+  "level": "Foundation",
+  "module": "Finding answers with Copilot Chat",
+  "persona": "P036",
+  "context": "Megan Price, Management Accountant, is checking a batch of claims. Two versions of the expenses policy are on the Hub: an old draft with comments and the approved version 2.0.",
+  "goal": "Use Copilot to answer common expenses questions from the approved policy, and recognise when it has picked up the draft.",
+  "task_steps": [
+   "Ask Copilot for the evening meal cap and whether alcohol can be claimed.",
+   "Ask for the entertainment limit and what the claim must include.",
+   "Ask which version of the policy the answer came from and check the citation.",
+   "Ask Copilot what changed between the draft and version 2.0."
+  ],
+  "sample_prompts": [
+   "What is the evening meal cap in our expenses policy, and can I claim a glass of wine with it?",
+   "What does a client entertainment claim need to include? Use the approved expenses policy only.",
+   "Compare the draft expenses policy v0.3 with the approved version 2.0 and list every change in a table."
+  ],
+  "success_criteria": [
+   "States £35 for an evening meal and no alcohol on solo meals.",
+   "States £60 a head with attendee names and organisations.",
+   "Notices if an answer cites the v0.3 draft (£30, one drink) and corrects it.",
+   "The comparison lists the caps, alcohol, attendee and 30-day changes."
+  ],
+  "data_sources": [
+   "hub-expenses-policy-v2",
+   "hub-expenses-policy-v1"
+  ],
+  "fact_ids": [
+   "hub_evening_meal_cap",
+   "hub_entertainment_cap",
+   "hub_claim_deadline",
+   "hub_expenses_changes"
+  ],
+  "trainer_notes": "The draft deliberately has different numbers. A good discussion point: stale drafts on SharePoint lead Copilot astray. Suggest moving drafts to a Drafts folder or labelling them."
+ },
+ {
+  "id": "S05",
+  "title": "Summarise the CEO update for a team briefing",
+  "level": "Foundation",
+  "module": "Summarising with Copilot",
+  "persona": "P042",
+  "context": "Tasha Greenwood, Front Office Manager at Leeds City, has to brief her team on Imogen's November update in a ten-minute huddle.",
+  "goal": "Produce a short, accurate, colleague-friendly briefing that keeps the confidential parts out.",
+  "task_steps": [
+   "Open the CEO update in Word and ask Copilot to summarise it in five bullets.",
+   "Ask for a version suitable for front-line colleagues.",
+   "Check every number against the document.",
+   "Remove anything about the Glasgow investigation beyond what colleagues need to know."
+  ],
+  "sample_prompts": [
+   "Summarise this CEO update in five bullet points for a front office team huddle.",
+   "Rewrite that for colleagues who have never heard of RevPAR, and keep it under 150 words.",
+   "What does the update ask us not to do about the Glasgow incident?"
+  ],
+  "success_criteria": [
+   "Trading figures match the document.",
+   "Leeds re-audit date of 8 December included.",
+   "Glasgow mentioned only in terms of 'don't discuss; refer media to Internal Comms'.",
+   "Plain English with no unexplained jargon."
+  ],
+  "data_sources": [
+   "hub-ceo-update-nov26"
+  ],
+  "fact_ids": [
+   "hub_copilot_pilot_users"
+  ],
+  "trainer_notes": "Ask learners why it matters that a summary for Leeds colleagues handles the Leeds section sensitively."
+ },
+ {
+  "id": "S06",
+  "title": "Catch up on a Weekly Commercial Call you missed",
+  "level": "Foundation",
+  "module": "Meetings with Copilot in Teams",
+  "persona": "P016",
+  "context": "Sophie Lindqvist, Area Director of Operations for London, South & Midlands, was at a hotel opening during the Weekly Commercial Call on 10/11/2026. She needs to know what was decided and what she is expected to do.",
+  "goal": "Use the meeting recap to get decisions and actions quickly, and check them against the transcript.",
+  "task_steps": [
+   "Open the 10/11/2026 Weekly Commercial Call recap and ask Copilot what was decided.",
+   "Ask for the actions as a table with owner and due date.",
+   "Ask whether anything affects the London, South & Midlands hotels.",
+   "Check one decision against the transcript wording."
+  ],
+  "sample_prompts": [
+   "What was decided at the Weekly Commercial Call on 10 November?",
+   "List every action from that call in a table with owner and due date.",
+   "Was anything in that call relevant to my hotels in London, the South or the Midlands?"
+  ],
+  "success_criteria": [
+   "States the Leeds City re-audit moved from 15/11 to 08/12/2026.",
+   "States the interim 2% Dublin overbooking cut for November weekends.",
+   "Actions show owners and dates matching the recap.",
+   "Does not invent decisions that were only discussed."
+  ],
+  "data_sources": [
+   "mtg-commercial-call-2026-11-10"
+  ],
+  "fact_ids": [
+   "hub_leeds_reaudit_moved"
+  ],
+  "trainer_notes": "A good point to show the difference between the AI recap and the transcript: ask learners to find the exact wording of the Leeds decision."
+ },
+ {
+  "id": "S18",
+  "title": "What changed across four commercial calls?",
+  "level": "Intermediate",
+  "module": "Meetings with Copilot in Teams",
+  "persona": "P008",
+  "context": "Hannah Okoro, Director of Revenue & Distribution, has to sign off the Dublin overbooking cap and wants the full story across the four November Weekly Commercial Calls.",
+  "goal": "Track how two threads (the Dublin overbooking cap and the EventSphere re-tender paper) developed across a recurring meeting series.",
+  "task_steps": [
+   "Ask Copilot to trace the Dublin overbooking discussion across the calls on 03/11, 10/11, 17/11 and 24/11/2026.",
+   "Ask for the final decision and the date it takes effect.",
+   "Ask which actions kept being carried over, and by whom.",
+   "Build a short timeline table for the sign-off note."
+  ],
+  "sample_prompts": [
+   "Across the Weekly Commercial Calls in November, how did the Dublin Docklands overbooking discussion develop? Give me a timeline.",
+   "Which actions have been carried over from call to call without being closed?",
+   "Make a table of December pace versus last year from each call."
+  ],
+  "success_criteria": [
+   "Timeline shows walks rising from 22 to 27, the interim 2% cut, then the final 2% cap on nights above 95% from 01/12/2026.",
+   "Identifies the EventSphere re-tender paper as carried over every week (now due 04/12/2026).",
+   "Pace figures are taken from each recap, not guessed.",
+   "Cites all four meetings."
+  ],
+  "data_sources": [
+   "mtg-commercial-call-2026-11-03",
+   "mtg-commercial-call-2026-11-10",
+   "mtg-commercial-call-2026-11-17",
+   "mtg-commercial-call-2026-11-24"
+  ],
+  "fact_ids": [
+   "hub_dublin_cap_final",
+   "hub_eventsphere_paper_slips"
+  ],
+  "trainer_notes": "Copilot may answer from the latest call only. Encourage learners to name each meeting date in the prompt, and to check pace figures because the 24/11 recap pulls them from the revenue data."
+ }
+]

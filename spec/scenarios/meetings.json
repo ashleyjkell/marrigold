@@ -1,0 +1,163 @@
+[
+ {
+  "id": "MTG-S01",
+  "title": "Catch up on the Northpoint owner call",
+  "level": "Foundation",
+  "module": "Copilot in Teams and meetings",
+  "persona": "P013",
+  "context": "Fiona McCallum, Head of Owner Relations, organised the 12/11 call with Greg Lawson of Northpoint about Marrigold Leeds City. Her manager, who was on leave, wants a short briefing on what the owner asked for and what happened next.",
+  "goal": "Use Copilot to summarise the owner call, list the owner's requests, and find out how the Executive Committee responded.",
+  "task_steps": [
+   "Open the Northpoint owner call recap and ask Copilot for a summary.",
+   "Ask what Greg Lawson asked for and what Marrigold committed to.",
+   "Ask how the Executive Committee on 18/11 answered the fee credit request.",
+   "Draft a five-line update email to Alasdair Fraser."
+  ],
+  "sample_prompts": [
+   "Summarise the Northpoint owner call on 12 November. What did Greg Lawson ask for?",
+   "What did we commit to sending Greg, and by when?",
+   "How did the Executive Committee respond to Northpoint's request for a base fee credit?",
+   "Draft a short email to Alasdair summarising where we are with Northpoint and Leeds."
+  ],
+  "success_criteria": [
+   "Lists the three requests: BrightStay out, base fee credit from June, the performance test.",
+   "States the performance test is RGI below 92 for two full years and is not triggered (Leeds {{fact:rev_leeds_rgi_ytd}}).",
+   "Reports the exec outcome: no fee credit; £38,500 deep clean from the brand fund; re-audit funded; BrightStay notice 20/11.",
+   "Gives the recovery plan v2 deadline as 27/11/2026 and monthly owner calls."
+  ],
+  "data_sources": [
+   "mtg-northpoint-owner-call",
+   "mtg-exec-committee-2026-11-18",
+   "own-northpoint-letter"
+  ],
+  "fact_ids": [
+   "mtg_northpoint_requests",
+   "mtg_exec_leeds_decisions",
+   "mtg_recovery_plan_due"
+  ],
+  "trainer_notes": "Good first meetings exercise. Learners who rely only on the recap will give 04/12 as the plan deadline; use MTG-S03 to show why to check the transcript."
+ },
+ {
+  "id": "MTG-S02",
+  "title": "Prepare for the Northvale cut-off review",
+  "level": "Intermediate",
+  "module": "Copilot across meetings, email and Excel",
+  "persona": "P025",
+  "context": "Amelia Chen, Senior Group & Events Sales Manager, must prepare for the Northvale cut-off review on 03/12/2026. Helen Marsh has asked to release 60 rooms a night from the SKO block.",
+  "goal": "Combine the 19/11 account call, the 24/11 commercial call, the upcoming invite and the contract terms into a one-page briefing with the attrition maths.",
+  "task_steps": [
+   "Ask Copilot what Helen Marsh said on the 19/11 account call.",
+   "Open the 03/12 invite and list the agenda and pre-reads.",
+   "Ask Copilot to calculate the attrition position from the contract and the event record.",
+   "Ask what option the commercial call preferred.",
+   "Draft the briefing."
+  ],
+  "sample_prompts": [
+   "What did Helen Marsh tell us on the Northvale account call on 19 November?",
+   "What is the agenda for the Northvale cut-off review on 3 December?",
+   "Northvale wants to release 60 rooms a night from the SKO block. Using the contract and the event record, what would they owe under the attrition clause?",
+   "Write a one-page briefing for the cut-off review with the three options and our recommendation."
+  ],
+  "success_criteria": [
+   "Contracted {{fact:sal_northvale_contracted_rn}} room nights; floor {{fact:sal_northvale_floor}}; free release {{fact:sal_northvale_free_release}} (26 a night).",
+   "Liability at 60 a night is {{fact:sal_northvale_release_liability}} (68 room nights x {{fact:sal_northvale_rate}}).",
+   "Cut-off date 10/01/2027; catering stays at the contracted delegate number until 26/01/2027.",
+   "Recommends option (c): waiver if 68+ room nights move to the 14/01/2027 Customer Forum."
+  ],
+  "data_sources": [
+   "mtg-northvale-account-call",
+   "mtg-commercial-call-2026-11-24",
+   "mtg-northvale-cutoff-review",
+   "sal-northvale-attrition-calc",
+   "sal-events-contract-terms-v2",
+   "events"
+  ],
+  "fact_ids": [
+   "mtg_northvale_options",
+   "sal_northvale_release_liability",
+   "sal_northvale_floor",
+   "sal_northvale_free_release"
+  ],
+  "trainer_notes": "Check the arithmetic: Copilot sometimes applies 10% to the released rooms rather than to the contracted total. The block is two nights (9 and 10 February), not three, even though the event runs 9-11 February."
+ },
+ {
+  "id": "MTG-S03",
+  "title": "Check a meeting recap against its transcript",
+  "level": "Intermediate",
+  "module": "Copilot in Teams and meetings",
+  "persona": "P022",
+  "context": "Rachel Whitcombe, GM of Leeds City, is planning her week and relies on meeting recaps for deadlines. AI recaps can be wrong.",
+  "goal": "Compare the actions in the Northpoint owner call recap with what was actually said in the transcript and correct any errors.",
+  "task_steps": [
+   "Open the recap and list the actions with owners and due dates.",
+   "Ask Copilot to find in the transcript when the recovery plan v2 was promised.",
+   "Compare with the Executive Committee recap.",
+   "Correct the recap and note the right date."
+  ],
+  "sample_prompts": [
+   "List every action from the Northpoint owner call recap with its owner and due date.",
+   "In the transcript of the Northpoint call, what date did Callum promise Greg Lawson the recovery plan? Quote it.",
+   "Do the recap and the transcript agree on the recovery plan deadline?"
+  ],
+  "success_criteria": [
+   "Finds the recap shows 04/12/2026 but the transcript says Friday 27/11/2026 ('The twenty-seventh. You have my word.').",
+   "Confirms 27/11 from the Executive Committee and 24/11 commercial call.",
+   "Opens at least one transcript citation."
+  ],
+  "data_sources": [
+   "mtg-northpoint-owner-call",
+   "mtg-exec-committee-2026-11-18",
+   "mtg-commercial-call-2026-11-24"
+  ],
+  "fact_ids": [
+   "mtg_recovery_plan_due"
+  ],
+  "trainer_notes": "The 04/12 date in the recap is a deliberate planted error. Use it to make the point that recaps are a starting point, not a record."
+ },
+ {
+  "id": "MTG-S04",
+  "title": "Brief the CEO for the December Executive Committee",
+  "level": "Advanced",
+  "module": "Cross-source reasoning",
+  "persona": "P040",
+  "context": "Lucy Fenwick, Executive Assistant to the CEO, is preparing Imogen Hartley-Rowe's briefing for the Executive Committee on 16/12/2026.",
+  "goal": "Build an action-log status note covering every 18/11 action, using the later meetings, plus what has changed since across the four Weekly Commercial Calls.",
+  "task_steps": [
+   "List the 18/11 Executive Committee actions.",
+   "For each, look for evidence of progress in the 24/11 commercial call and other meetings.",
+   "Summarise how Leeds, Dublin, Northvale and Garland moved across the four commercial calls.",
+   "Note what is still open and what the 16/12 agenda needs."
+  ],
+  "sample_prompts": [
+   "List every action from the Executive Committee on 18 November with owner and due date.",
+   "What progress has been reported on those actions since then? Cite the meeting.",
+   "How did December pace, Dublin walks and the Leeds re-audit change across the four Weekly Commercial Calls in November?",
+   "Draft a one-page CEO briefing for the 16 December Executive Committee."
+  ],
+  "success_criteria": [
+   "Shows the deep clean started 23/11 and the BrightStay notice was served 20/11 (cure period ends 20/12).",
+   "Flags the Winter Bloom consent issue raised on 24/11 as new since 18/11.",
+   "Tracks Dublin walks 22 > 27 > 31 > 32 and the cap live from 01/12.",
+   "Shows pace moving from behind (61.8% vs 62.9%) to ahead ({{fact:rev_dec_otb_occ_2311}} vs {{fact:rev_dec_stly_occ_2311}}).",
+   "Notes the EventSphere paper has slipped three times (now 04/12)."
+  ],
+  "data_sources": [
+   "mtg-exec-committee-2026-11-18",
+   "mtg-exec-committee-2026-12-16",
+   "mtg-commercial-call-2026-11-03",
+   "mtg-commercial-call-2026-11-10",
+   "mtg-commercial-call-2026-11-17",
+   "mtg-commercial-call-2026-11-24",
+   "mtg-copilot-pilot-review",
+   "mtg-leeds-reaudit-readiness"
+  ],
+  "fact_ids": [
+   "mtg_exec_leeds_decisions",
+   "mtg_dublin_cap",
+   "mtg_pace_trend",
+   "mtg_eventsphere_paper",
+   "mtg_campaign_paused"
+  ],
+  "trainer_notes": "Advanced: requires reasoning across nine meetings. Good learners will spot that the Leeds re-audit (08/12) result is not yet known and must be a placeholder in the briefing."
+ }
+]

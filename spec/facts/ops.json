@@ -1,0 +1,146 @@
+[
+ {
+  "id": "ops_leeds_audit_score",
+  "category": "Operations",
+  "question": "What did Marrigold Leeds City score in its 2026 brand audit?",
+  "sql": "SELECT overall_score FROM brand_audits WHERE hotel_id='MGH10' AND audit_year='2026'",
+  "format": "num",
+  "sources": [
+   "brand_audits",
+   "ops-brand-audits",
+   "ops-leeds-recovery-plan"
+  ]
+ },
+ {
+  "id": "ops_leeds_reaudit_due",
+  "category": "Operations",
+  "question": "When was the Leeds City re-audit due?",
+  "sql": "SELECT reaudit_due FROM brand_audits WHERE hotel_id='MGH10' AND audit_year='2026'",
+  "format": "date",
+  "sources": [
+   "brand_audits",
+   "ops-leeds-recovery-plan"
+  ],
+  "notes": "Missed; rebooked for 08/12/2026"
+ },
+ {
+  "id": "ops_leeds_actions_open",
+  "category": "Operations",
+  "question": "How many Leeds City audit actions are still open?",
+  "sql": "SELECT actions_open FROM brand_audits WHERE hotel_id='MGH10' AND audit_year='2026'",
+  "format": "int",
+  "sources": [
+   "brand_audits"
+  ]
+ },
+ {
+  "id": "ops_audits_not_passed_2026",
+  "category": "Operations",
+  "question": "How many 2026 brand audits so far did not achieve a Pass?",
+  "sql": "SELECT COUNT(*) FROM brand_audits WHERE audit_year='2026' AND status='Completed' AND result <> 'Pass'",
+  "format": "int",
+  "sources": [
+   "brand_audits",
+   "ops-brand-audits"
+  ],
+  "notes": "Leeds City (Fail), Calendula Glasgow Merchant City and Bloom Blackpool (Conditional pass)"
+ },
+ {
+  "id": "ops_overdue_reaudits",
+  "category": "Operations",
+  "question": "How many hotels have a re-audit date that has passed?",
+  "sql": "SELECT COUNT(*) FROM brand_audits WHERE reaudit_due < '2026-11-30' AND audit_year='2026'",
+  "format": "int",
+  "sources": [
+   "brand_audits"
+  ],
+  "notes": "Leeds City (15/11), Glasgow Merchant City (20/11), Blackpool (26/08)"
+ },
+ {
+  "id": "ops_audits_scheduled_dec",
+  "category": "Operations",
+  "question": "How many brand audits are scheduled for December 2026?",
+  "sql": "SELECT COUNT(*) FROM brand_audits WHERE status='Scheduled'",
+  "format": "int",
+  "sources": [
+   "brand_audits"
+  ]
+ },
+ {
+  "id": "ops_leeds_rgi_2026",
+  "category": "Operations",
+  "question": "What is Leeds City's RevPAR index for January to November 2026?",
+  "sql": "SELECT rgi FROM hotel_scorecard_2026 WHERE hotel_id='MGH10'",
+  "format": "num",
+  "sources": [
+   "hotel_scorecard_2026",
+   "ops-gm-scorecard"
+  ]
+ },
+ {
+  "id": "ops_leeds_revpar_vs_budget",
+  "category": "Operations",
+  "question": "How far is Leeds City's RevPAR behind budget for 2026?",
+  "sql": "SELECT revpar_vs_budget_pct || '%' FROM hotel_scorecard_2026 WHERE hotel_id='MGH10'",
+  "sources": [
+   "hotel_scorecard_2026"
+  ]
+ },
+ {
+  "id": "ops_leeds_cleanliness_cases_since_may",
+  "category": "Guest experience",
+  "question": "How many cleanliness guest cases has Leeds City had since 20 May 2026?",
+  "sql": "SELECT COUNT(*) FROM guest_cases WHERE hotel_id='MGH10' AND category='Cleanliness' AND opened_date >= '2026-05-20'",
+  "format": "int",
+  "sources": [
+   "guest_cases",
+   "ops-leeds-recovery-plan"
+  ]
+ },
+ {
+  "id": "ops_lowest_rgi_hotel",
+  "category": "Operations",
+  "question": "Which hotel has the lowest RevPAR index in 2026?",
+  "sql": "SELECT hotel_name || ' (' || rgi || ')' FROM hotel_scorecard_2026 ORDER BY rgi LIMIT 1",
+  "sources": [
+   "hotel_scorecard_2026"
+  ]
+ },
+ {
+  "id": "ops_highest_rgi_hotel",
+  "category": "Operations",
+  "question": "Which hotel has the highest RevPAR index in 2026?",
+  "sql": "SELECT hotel_name || ' (' || rgi || ')' FROM hotel_scorecard_2026 ORDER BY rgi DESC LIMIT 1",
+  "sources": [
+   "hotel_scorecard_2026"
+  ]
+ },
+ {
+  "id": "ops_audit_pass_rule",
+  "category": "Operations",
+  "question": "What score is needed to pass a brand audit?",
+  "answer": "85 or more with no critical failure; Conditional pass 75-84.9 (or a critical failure at 80+), re-audit in 90 days; Fail below 75 (or a critical failure below 80), re-audit in 60 days",
+  "sources": [
+   "ops-audit-methodology",
+   "ops-wiki-brand-audit-explained"
+  ]
+ },
+ {
+  "id": "ops_walk_compensation",
+  "category": "Operations",
+  "question": "What does a walked guest receive?",
+  "answer": "First night at the alternative hotel with breakfast paid, taxi there (and back next morning), a free call, 1,500 Garland points (5,000 for Gold) and a guaranteed upgraded room if they return",
+  "sources": [
+   "ops-walk-policy"
+  ]
+ },
+ {
+  "id": "ops_never_walk",
+  "category": "Operations",
+  "question": "Which guests must never be walked?",
+  "answer": "Garland Platinum and Saffron Circle members, stays of 3+ nights, anyone walked in the last 12 months, guests with accessibility needs or a PEEP, arrivals after 22:00 or with children under 12, and group, crew and contracted corporate allocations",
+  "sources": [
+   "ops-walk-policy"
+  ]
+ }
+]

@@ -1,0 +1,193 @@
+[
+ {
+  "id": "own_leeds_base_fee_may_nov",
+  "category": "Owner Relations",
+  "question": "How much base management fee has Leeds City paid for May-November 2026?",
+  "sql": "SELECT SUM(base_fee_gbp) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-05' AND '2026-11'",
+  "format": "gbp",
+  "sources": [
+   "hotel_month",
+   "own-northpoint-letter"
+  ]
+ },
+ {
+  "id": "own_leeds_gop_may_nov",
+  "category": "Owner Relations",
+  "question": "What GOP has Leeds City made in May-November 2026?",
+  "sql": "SELECT SUM(gop_gbp) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-05' AND '2026-11'",
+  "format": "gbp",
+  "sources": [
+   "hotel_month",
+   "own-northpoint-reply"
+  ]
+ },
+ {
+  "id": "own_leeds_budget_gop_may_nov",
+  "category": "Owner Relations",
+  "question": "What GOP was budgeted for Leeds City in May-November 2026?",
+  "sql": "SELECT SUM(budget_gop_gbp) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-05' AND '2026-11'",
+  "format": "gbp",
+  "sources": [
+   "hotel_month",
+   "own-northpoint-reply"
+  ]
+ },
+ {
+  "id": "own_blackpool_rgi_2025",
+  "category": "Owner Relations",
+  "question": "What was Bloom Blackpool's RGI in 2025?",
+  "sql": "SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE hotel_id = 'MGH32' AND month BETWEEN '2025-01' AND '2025-12'",
+  "format": "num",
+  "sources": [
+   "hotel_month",
+   "own-blackpool-default-notice"
+  ]
+ },
+ {
+  "id": "own_blackpool_rgi_2026",
+  "category": "Owner Relations",
+  "question": "What is Bloom Blackpool's RGI for January-November 2026?",
+  "sql": "SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE hotel_id = 'MGH32' AND month BETWEEN '2026-01' AND '2026-11'",
+  "format": "num",
+  "sources": [
+   "hotel_month",
+   "own-blackpool-default-notice"
+  ]
+ },
+ {
+  "id": "own_bristol_rgi_2025",
+  "category": "Owner Relations",
+  "question": "What was Marrigold Bristol Harbourside's RGI in 2025?",
+  "sql": "SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE hotel_id = 'MGH23' AND month BETWEEN '2025-01' AND '2025-12'",
+  "format": "num",
+  "sources": [
+   "hotel_month",
+   "own-bristol-renewal-paper"
+  ]
+ },
+ {
+  "id": "own_bristol_rgi_2026",
+  "category": "Owner Relations",
+  "question": "What is Bristol Harbourside's RGI for January-November 2026?",
+  "sql": "SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE hotel_id = 'MGH23' AND month BETWEEN '2026-01' AND '2026-11'",
+  "format": "num",
+  "sources": [
+   "hotel_month",
+   "own-bristol-renewal-paper"
+  ]
+ },
+ {
+  "id": "own_hma_fees",
+  "category": "Owners",
+  "question": "What are the standard management agreement fees?",
+  "answer": "Base fee 3% of total revenue (3.5% for Goldleaf Collection); incentive fee 8% of GOP above the owner's priority return (10% for Goldleaf).",
+  "sources": [
+   "own-hma-summary"
+  ]
+ },
+ {
+  "id": "own_managed_test",
+  "category": "Owners",
+  "question": "What is the performance test in the standard management agreement?",
+  "answer": "If RGI is below 92 for two consecutive full calendar years the owner may terminate, unless Marrigold cures by paying the GOP shortfall. Franchise agreements use RGI below 95 for two years, followed by a default notice and 90-day cure period.",
+  "sources": [
+   "own-hma-summary",
+   "own-franchise-summary"
+  ]
+ },
+ {
+  "id": "own_managed_hotels_count",
+  "category": "Owners",
+  "question": "How many owner reports were produced for October 2026?",
+  "sql": "SELECT COUNT(*) FROM hotel_month m JOIN hotels h USING (hotel_id) WHERE m.month = '2026-10' AND h.operating_model = 'Managed'",
+  "format": "int",
+  "sources": [
+   "own-owner-reports",
+   "hotels"
+  ]
+ },
+ {
+  "id": "own_fees_oct_2026",
+  "category": "Owners",
+  "question": "What were total management and franchise fees in October 2026?",
+  "sql": "SELECT SUM(base_fee_gbp + incentive_fee_gbp + franchise_fee_gbp) FROM hotel_month WHERE month = '2026-10'",
+  "format": "gbp",
+  "sources": [
+   "own-fee-calc",
+   "hotel_month"
+  ]
+ },
+ {
+  "id": "own_no_incentive_oct",
+  "category": "Owners",
+  "question": "How many managed hotels earned no incentive fee in October 2026?",
+  "sql": "SELECT COUNT(*) FROM hotel_month m JOIN hotels h USING (hotel_id) WHERE m.month = '2026-10' AND h.operating_model = 'Managed' AND m.incentive_fee_gbp = 0",
+  "format": "int",
+  "sources": [
+   "own-fee-calc",
+   "hotel_month"
+  ]
+ },
+ {
+  "id": "own_leeds_revpar_var_oct",
+  "category": "Owners",
+  "question": "How far was Leeds City's October 2026 RevPAR behind budget?",
+  "sql": "SELECT revpar_gbp / budget_revpar_gbp - 1 FROM hotel_month WHERE hotel_id = 'MGH10' AND month = '2026-10'",
+  "format": "pct",
+  "sources": [
+   "own-owner-reports",
+   "hotel_month"
+  ]
+ },
+ {
+  "id": "own_overdue_pips",
+  "category": "Owners",
+  "question": "Which hotels have an overdue PIP?",
+  "sql": "SELECT group_concat(hotel_name, '; ') FROM hotels WHERE pip_status LIKE 'Overdue%'",
+  "sources": [
+   "own-pip-tracker",
+   "hotels"
+  ]
+ },
+ {
+  "id": "own_red_owners",
+  "category": "Owners",
+  "question": "Which owner relationships are rated Red?",
+  "sql": "SELECT group_concat(owner_name, '; ') FROM owners WHERE relationship_rag = 'Red'",
+  "sources": [
+   "owners",
+   "own-pipeline-deck"
+  ]
+ },
+ {
+  "id": "own_limerick_loi",
+  "category": "Development",
+  "question": "What is the new conversion signed in 2026?",
+  "answer": "A letter of intent signed on 14/10/2026 with Westshore Hotels Ltd to convert The Shannon Quay Hotel, Limerick to Bloom Limerick: 112 rooms, 15-year franchise, opening Q3 2027.",
+  "sources": [
+   "own-signed-loi-scan",
+   "own-pipeline"
+  ]
+ },
+ {
+  "id": "own_inverness_extension",
+  "category": "Development",
+  "question": "What is happening at Bloom Inverness?",
+  "answer": "A 40-room extension: planning granted 09/11/2026, enabling works from March 2027, opening spring 2028, funded by Highland Gateway Hotels.",
+  "sources": [
+   "own-news-inverness-extension",
+   "own-site-photo",
+   "own-pipeline"
+  ]
+ },
+ {
+  "id": "own_northpoint_decision",
+  "category": "Owners",
+  "question": "How did Marrigold respond to Northpoint's request for a Leeds base fee credit?",
+  "answer": "The executive committee on 18/11/2026 declined the base fee credit. Instead Marrigold funds a £38,500 deep clean of all rooms from the central brand fund and the re-audit (08/12/2026), served BrightStay a performance notice on 20/11/2026, sends recovery plan v2 and weekly KPIs, and holds monthly owner calls until RGI is back above 100.",
+  "sources": [
+   "own-northpoint-reply",
+   "mtg-exec-committee-2026-11-18"
+  ]
+ }
+]

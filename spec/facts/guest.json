@@ -1,0 +1,162 @@
+[
+ {
+  "id": "gst_leeds_clean_cases_since_may",
+  "category": "Guest Experience",
+  "question": "How many cleanliness guest cases has Leeds City logged since 20/05/2026?",
+  "sql": "SELECT COUNT(*) FROM guest_cases WHERE hotel_id = 'MGH10' AND category = 'Cleanliness' AND opened_date >= '2026-05-20'",
+  "format": "int",
+  "sources": [
+   "guest_cases",
+   "gst-case-trends"
+  ]
+ },
+ {
+  "id": "gst_extract_rows",
+  "category": "Loyalty",
+  "question": "How many members are in the Winter Garland campaign extract?",
+  "sql": "SELECT COUNT(*) FROM garland_campaign_extract",
+  "format": "int",
+  "sources": [
+   "garland_campaign_extract",
+   "gst-campaign-extract-note"
+  ]
+ },
+ {
+  "id": "gst_extract_no_consent",
+  "category": "Loyalty",
+  "question": "How many members in the campaign extract have no marketing consent?",
+  "sql": "SELECT COUNT(*) FROM garland_campaign_extract WHERE marketing_consent = 0",
+  "format": "int",
+  "sources": [
+   "garland_campaign_extract",
+   "gst-campaign-extract-note"
+  ]
+ },
+ {
+  "id": "gst_extract_no_consent_pct",
+  "category": "Loyalty",
+  "question": "What percentage of the campaign extract has no marketing consent?",
+  "sql": "SELECT 1.0 * SUM(marketing_consent = 0) / COUNT(*) FROM garland_campaign_extract",
+  "format": "pct",
+  "sources": [
+   "garland_campaign_extract",
+   "gst-campaign-extract-note"
+  ]
+ },
+ {
+  "id": "gst_tiers",
+  "category": "Loyalty",
+  "question": "What are the Garland Rewards tiers and their qualifying nights?",
+  "answer": "Member (on joining), Silver 10 nights, Gold 25 nights, Platinum 50 nights, Saffron Circle 75 nights (by invitation only). Status is based on nights in a calendar year.",
+  "sources": [
+   "gst-garland-terms",
+   "gst-page-garland-tiers"
+  ]
+ },
+ {
+  "id": "gst_late_checkout",
+  "category": "Loyalty",
+  "question": "Which Garland tiers get guaranteed late check-out, and until when?",
+  "answer": "Platinum and Saffron Circle: guaranteed until 16:00, requested by 22:00 the night before. Silver (13:00) and Gold (14:00) are subject to availability.",
+  "sources": [
+   "gst-garland-terms",
+   "gst-garland-benefits-guide"
+  ]
+ },
+ {
+  "id": "gst_walk_points",
+  "category": "Loyalty",
+  "question": "What does a Garland member receive if they are walked?",
+  "answer": "A comparable hotel nearby with the room and transport paid, plus 10,000 points (Gold and above: 20,000).",
+  "sources": [
+   "gst-garland-terms"
+  ]
+ },
+ {
+  "id": "gst_cases_2026",
+  "category": "Guest Experience",
+  "question": "How many guest cases have been logged in 2026?",
+  "sql": "SELECT COUNT(*) FROM guest_cases WHERE opened_date >= '2026-01-01'",
+  "format": "int",
+  "sources": [
+   "guest_cases",
+   "gst-case-trends"
+  ]
+ },
+ {
+  "id": "gst_sla_2026",
+  "category": "Guest Experience",
+  "question": "What share of 2026 guest cases were resolved within target?",
+  "sql": "SELECT 1.0 * SUM(within_sla) / COUNT(within_sla) FROM guest_cases WHERE opened_date >= '2026-01-01'",
+  "format": "pct",
+  "sources": [
+   "guest_cases",
+   "gst-case-trends",
+   "gst-case-handling-guide"
+  ]
+ },
+ {
+  "id": "gst_sla_jun_aug",
+  "category": "Guest Experience",
+  "question": "What share of guest cases opened June-August 2026 were resolved within SLA?",
+  "sql": "SELECT 1.0 * SUM(within_sla) / COUNT(within_sla) FROM guest_cases WHERE opened_date BETWEEN '2026-06-01' AND '2026-08-31'",
+  "format": "pct",
+  "sources": [
+   "guest_cases",
+   "gst-sla-report"
+  ]
+ },
+ {
+  "id": "gst_top_category_2026",
+  "category": "Guest Experience",
+  "question": "What is the most common guest case category in 2026?",
+  "sql": "SELECT category FROM guest_cases WHERE opened_date >= '2026-01-01' GROUP BY category ORDER BY COUNT(*) DESC LIMIT 1",
+  "sources": [
+   "guest_cases",
+   "gst-case-trends"
+  ]
+ },
+ {
+  "id": "gst_resolution_letters",
+  "category": "Guest Experience",
+  "question": "How many resolution letters were sent for cases resolved September-November 2026?",
+  "sql": "SELECT COUNT(*) FROM guest_cases WHERE resolution_letter = 1 AND resolved_date BETWEEN '2026-09-01' AND '2026-11-30'",
+  "format": "int",
+  "sources": [
+   "guest_cases",
+   "gst-resolution-letters"
+  ]
+ },
+ {
+  "id": "gst_glasgow_case_status",
+  "category": "Guest Experience",
+  "question": "What is the status of guest case GC-24061 (Glasgow allergen incident) and who handles the claim?",
+  "answer": "Referred to insurers. The claim is handled by Northern Shield Insurance, the public liability insurer of the franchisee Merchant City Hotel Ltd; Marrigold's broker Ashdown Risk Partners was notified on 19/10/2026. The full stay was refunded. No liability is admitted.",
+  "sources": [
+   "gst-glasgow-case-file",
+   "em-glasgow-claim-insurers"
+  ]
+ },
+ {
+  "id": "gst_garland_share_2026",
+  "category": "Loyalty",
+  "question": "What share of room nights did Garland members account for in January-October 2026?",
+  "sql": "SELECT 1.0 * SUM(garland_share * rooms_sold) / SUM(rooms_sold) FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-10'",
+  "format": "pct",
+  "sources": [
+   "hotel_month",
+   "gst-loyalty-dashboard"
+  ]
+ },
+ {
+  "id": "gst_q3_top_hotel",
+  "category": "Guest Experience",
+  "question": "Which hotel had the highest guest satisfaction score in Q3 2026?",
+  "sql": "SELECT hotel_name FROM hotel_month WHERE month BETWEEN '2026-07' AND '2026-09' GROUP BY hotel_name ORDER BY AVG(guest_satisfaction) DESC LIMIT 1",
+  "sources": [
+   "hotel_month",
+   "gst-news-guestpulse-winners",
+   "gst-guestpulse-q3"
+  ]
+ }
+]

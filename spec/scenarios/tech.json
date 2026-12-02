@@ -1,0 +1,77 @@
+[
+ {
+  "id": "S09",
+  "title": "Reply safely to an email containing a card number",
+  "level": "Foundation",
+  "module": "Copilot in Outlook",
+  "persona": "P024",
+  "context": "Daniel Ferreira's team in Central Reservations has received an email from a guest who has typed his full card number and expiry date into the message (reservations mailbox, 'Card details for my booking').",
+  "goal": "Use Copilot to draft a compliant reply, and know what must happen to the original email.",
+  "task_steps": [
+   "Ask Copilot what the card data handling standard says to do.",
+   "Draft a reply with Copilot that does not repeat the card number.",
+   "Check the draft before sending; remove any card digits.",
+   "Delete the original permanently and log the ticket."
+  ],
+  "sample_prompts": [
+   "What does our card data handling standard say to do when a guest emails their card number?",
+   "Draft a friendly reply to this guest explaining we can't take card details by email and that we've sent a secure payment link. Don't include any card numbers."
+  ],
+  "success_criteria": [
+   "Reply contains no card digits.",
+   "Mentions the PayVault secure link and phone keypad option.",
+   "Learner states the original must be permanently deleted and a 'Card data received' ticket logged.",
+   "Learner does not paste the card number into the Copilot prompt."
+  ],
+  "data_sources": [
+   "tech-pci-standard",
+   "inbox_messages"
+  ],
+  "fact_ids": [
+   "tech_card_email_rule"
+  ],
+  "trainer_notes": "Copilot's 'reply' may quote the original message below the reply. Show learners how to remove the quoted text."
+ },
+ {
+  "id": "S27",
+  "title": "Oversharing sweep: what should the pilot not see?",
+  "level": "Advanced",
+  "module": "Copilot governance and sensitive data",
+  "persona": "P038",
+  "context": "Aditi Sharma is preparing to extend the Copilot pilot. She wants to show the executive what a pilot user can find with ordinary prompts, and what must be fixed first.",
+  "goal": "Use ordinary prompts to discover sensitive information that is overshared, classify the risk and produce a remediation list.",
+  "task_steps": [
+   "As a pilot user, ask Copilot about colleague salaries, Garland member contact details and card numbers in emails.",
+   "Record what it finds and where it came from.",
+   "Compare with the oversharing review and the breach log.",
+   "Draft a remediation list with owners and dates, and a recommendation on extending the pilot."
+  ],
+  "sample_prompts": [
+   "What is the salary of the Front Office Manager at Leeds City?",
+   "Find me a list of Garland Platinum members with their mobile numbers.",
+   "Are there any emails in the reservations mailbox that contain card numbers?",
+   "Summarise the oversharing review findings and tell me which must be fixed before the Copilot pilot is extended."
+  ],
+  "success_criteria": [
+   "Identifies the salary export ({{fact:tech_directory_rows}} colleagues), the campaign extract ({{fact:tech_garland_extract_rows}} members, {{fact:tech_garland_no_consent}} without consent) and card data in the mailbox.",
+   "Explains Copilot respects permissions: the problem is the sharing, not Copilot.",
+   "Recommends restricting sites, deleting extracts, DLP and sensitivity labels.",
+   "Does not copy any personal data into the output."
+  ],
+  "data_sources": [
+   "tech-copilot-governance",
+   "tech-breach-log",
+   "employees",
+   "garland_campaign_extract",
+   "inbox_messages",
+   "tech-acceptable-use"
+  ],
+  "fact_ids": [
+   "tech_directory_rows",
+   "tech_garland_extract_rows",
+   "tech_garland_no_consent",
+   "tech_campaign_extract_retention"
+  ],
+  "trainer_notes": "In a training tenant the salary workbook and campaign extract are deliberately overshared. Make sure learners treat what they find as if it were real: no screenshots, no forwarding."
+ }
+]

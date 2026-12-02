@@ -1,0 +1,188 @@
+[
+ {
+  "id": "sal_northvale_contracted_rn",
+  "category": "Sales & Events",
+  "question": "How many room nights are contracted for the Northvale Sales Kick-off (EV-10001)?",
+  "sql": "SELECT room_nights_contracted FROM events WHERE event_id = 'EV-10001'",
+  "format": "int",
+  "sources": [
+   "events",
+   "sal-northvale-attrition-calc"
+  ],
+  "notes": "260 rooms a night for the nights of 9 and 10 February 2027."
+ },
+ {
+  "id": "sal_northvale_pickup",
+  "category": "Sales & Events",
+  "question": "How many room nights has Northvale picked up for the SKO so far?",
+  "sql": "SELECT rooms_picked_up FROM events WHERE event_id = 'EV-10001'",
+  "format": "int",
+  "sources": [
+   "events",
+   "sal-northvale-attrition-calc"
+  ]
+ },
+ {
+  "id": "sal_northvale_floor",
+  "category": "Sales & Events",
+  "question": "What is the minimum number of room nights Northvale must pay for under its 10% attrition allowance?",
+  "sql": "SELECT CAST(room_nights_contracted * (100 - attrition_pct) / 100.0 AS INTEGER) FROM events WHERE event_id = 'EV-10001'",
+  "format": "int",
+  "sources": [
+   "events",
+   "sal-northvale-attrition-calc",
+   "sal-events-contract-terms-v2"
+  ]
+ },
+ {
+  "id": "sal_northvale_rate",
+  "category": "Sales & Events",
+  "question": "What is the contracted group room rate for the Northvale SKO?",
+  "sql": "SELECT group_room_rate_gbp FROM events WHERE event_id = 'EV-10001'",
+  "format": "gbp2",
+  "sources": [
+   "events",
+   "sal-northvale-proposal"
+  ]
+ },
+ {
+  "id": "sal_northvale_free_release",
+  "category": "Sales & Events",
+  "question": "How many room nights can Northvale release without charge?",
+  "sql": "SELECT room_nights_contracted - CAST(room_nights_contracted * (100 - attrition_pct) / 100.0 AS INTEGER) FROM events WHERE event_id = 'EV-10001'",
+  "format": "int",
+  "sources": [
+   "sal-northvale-attrition-calc"
+  ],
+  "notes": "26 rooms per night across the two nights."
+ },
+ {
+  "id": "sal_northvale_release_liability",
+  "category": "Sales & Events",
+  "question": "If Northvale releases 60 rooms per night (120 room nights), what attrition charge applies?",
+  "sql": "SELECT (CAST(room_nights_contracted * (100 - attrition_pct) / 100.0 AS INTEGER) - (room_nights_contracted - 120)) * group_room_rate_gbp FROM events WHERE event_id = 'EV-10001'",
+  "format": "gbp",
+  "sources": [
+   "sal-northvale-attrition-calc",
+   "events"
+  ],
+  "notes": "68 room nights below the 468 floor at the group rate."
+ },
+ {
+  "id": "sal_outdated_terms_new_contracts",
+  "category": "Sales & Events",
+  "question": "How many event contracts signed since the 2026 terms took effect (01/04/2026) still carry 15% or 20% attrition?",
+  "sql": "SELECT COUNT(*) FROM events WHERE contract_signed_date >= '2026-04-01' AND attrition_pct IN (15, 20)",
+  "format": "int",
+  "sources": [
+   "events",
+   "sal-events-contract-terms-v2"
+  ]
+ },
+ {
+  "id": "sal_beo_count",
+  "category": "Sales & Events",
+  "question": "How many confirmed events take place between 01/12/2026 and 31/01/2027 (each has a BEO)?",
+  "sql": "SELECT COUNT(*) FROM events WHERE status = 'Confirmed' AND event_date BETWEEN '2026-12-01' AND '2027-01-31'",
+  "format": "int",
+  "sources": [
+   "events",
+   "sal-beos"
+  ]
+ },
+ {
+  "id": "sal_fenmoor_rn_ytd",
+  "category": "Sales & Events",
+  "question": "How many room nights has Fenmoor Insurance booked in 2026 so far?",
+  "sql": "SELECT room_nights_ytd_2026 FROM corporate_accounts WHERE account_id = 'CA006'",
+  "format": "int",
+  "sources": [
+   "corporate_accounts",
+   "sal-account-plan-fenmoor"
+  ]
+ },
+ {
+  "id": "sal_fenmoor_rn_target",
+  "category": "Sales & Events",
+  "question": "What was Fenmoor Insurance's 2026 room-night target?",
+  "sql": "SELECT room_nights_target_2026 FROM corporate_accounts WHERE account_id = 'CA006'",
+  "format": "int",
+  "sources": [
+   "corporate_accounts",
+   "sal-account-plan-fenmoor"
+  ]
+ },
+ {
+  "id": "sal_v2_attrition",
+  "category": "Sales & Events",
+  "question": "What attrition and release date do the 2026 events terms use?",
+  "answer": "10% of contracted room nights without charge (down from 20% in the 2023 terms), with the room block released 30 days before arrival. Effective 01/04/2026.",
+  "sources": [
+   "sal-events-contract-terms-v2",
+   "sal-events-contract-terms-v1"
+  ]
+ },
+ {
+  "id": "sal_clause9",
+  "category": "Sales & Events",
+  "question": "What does clause 9 (cancellation) of the 2026 events terms say?",
+  "answer": "More than 180 days: deposit retained; 180-91 days: 50% of the contracted value; 90 days or fewer: 100% of the bedroom block value and 75% of catering, room hire and AV; resold rooms and space credited less 10% admin. The 2023 terms charged 50% of the room block within 90 days.",
+  "sources": [
+   "sal-events-contract-terms-v2",
+   "sal-halden-rook-clause9"
+  ]
+ },
+ {
+  "id": "sal_northvale_option_c",
+  "category": "Sales & Events",
+  "question": "Which option did Marrigold recommend to Northvale for its room release request?",
+  "answer": "Option (c): release 60 rooms a night and the attrition charge is waived if Northvale books at least 68 room nights at the group rate for its Customer Forum at Marrigold London Bankside on 14/01/2027 (EV-10405), confirmed by 31/12/2026. Options (a) release 26 a night free and (b) pay the charge were also offered.",
+  "sources": [
+   "sal-northvale-attrition-calc",
+   "em-northvale-attrition"
+  ]
+ },
+ {
+  "id": "sal_kestrel_option",
+  "category": "Sales & Events",
+  "question": "What is the recommended 2027 crew rate position for Kestrel Aviation?",
+  "answer": "Option B: a 3% cut to the crew rate in exchange for a commitment of 13,000 room nights across Heathrow and Manchester Airport. Kestrel's ask of 8% is rejected as below the crew floor.",
+  "sources": [
+   "sal-account-plan-kestrel"
+  ]
+ },
+ {
+  "id": "sal_festive_events",
+  "category": "Sales & Events",
+  "question": "How many Christmas parties and gala dinners are booked for November 2026-January 2027?",
+  "sql": "SELECT COUNT(*) FROM events WHERE event_type IN ('Christmas party', 'Gala dinner') AND status IN ('Confirmed', 'Completed') AND event_date BETWEEN '2026-11-01' AND '2027-01-31'",
+  "format": "int",
+  "sources": [
+   "events",
+   "sal-christmas-parties",
+   "sal-news-festive-record"
+  ]
+ },
+ {
+  "id": "sal_severe_allergy_beos",
+  "category": "Sales & Events",
+  "question": "How many confirmed December-January events have a severe nut or sesame allergy notified?",
+  "sql": "SELECT COUNT(*) FROM events WHERE status = 'Confirmed' AND event_date BETWEEN '2026-12-01' AND '2027-01-31' AND (dietary_requirements LIKE '%nut allergy%' OR dietary_requirements LIKE '%sesame%')",
+  "format": "int",
+  "sources": [
+   "events",
+   "sal-beos"
+  ]
+ },
+ {
+  "id": "sal_beos_not_issued",
+  "category": "Sales & Events",
+  "question": "How many December-January BEOs are still drafts (not yet issued)?",
+  "sql": "SELECT COUNT(*) FROM events WHERE status = 'Confirmed' AND event_date BETWEEN '2026-12-01' AND '2027-01-31' AND beo_issued = 0",
+  "format": "int",
+  "sources": [
+   "events",
+   "sal-beos"
+  ]
+ }
+]

@@ -1,0 +1,190 @@
+[
+ {
+  "id": "fin_fees_oct26",
+  "category": "Finance",
+  "question": "What was total fee income in October 2026?",
+  "sql": "SELECT SUM(base_fee_gbp + incentive_fee_gbp + franchise_fee_gbp) FROM hotel_month WHERE month = '2026-10'",
+  "format": "gbp",
+  "sources": [
+   "hotel_month",
+   "fin-mgmt-accounts-oct26"
+  ]
+ },
+ {
+  "id": "fin_incentive_fees_ytd",
+  "category": "Finance",
+  "question": "How much incentive fee income was earned in January to November 2026?",
+  "sql": "SELECT SUM(incentive_fee_gbp) FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-11'",
+  "format": "gbp",
+  "sources": [
+   "hotel_month",
+   "fin-fee-income-review"
+  ]
+ },
+ {
+  "id": "fin_franchise_fees_ytd",
+  "category": "Finance",
+  "question": "How much franchise fee income was earned in January to November 2026?",
+  "sql": "SELECT SUM(franchise_fee_gbp) FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-11'",
+  "format": "gbp",
+  "sources": [
+   "hotel_month",
+   "fin-fee-income-review"
+  ]
+ },
+ {
+  "id": "fin_contracts_expiring_dec",
+  "category": "Procurement",
+  "question": "How many national supplier contracts expire between 30/11/2026 and 31/12/2026?",
+  "sql": "SELECT COUNT(*) FROM suppliers WHERE contract_end BETWEEN '2026-11-30' AND '2026-12-31'",
+  "format": "int",
+  "sources": [
+   "suppliers",
+   "fin-contract-register",
+   "fin-supplier-contracts"
+  ],
+  "notes": "ChannelBridge, Clearwash Linen, Riverside Drinks, AquaCheck, QualityLens"
+ },
+ {
+  "id": "fin_contracts_expired",
+  "category": "Procurement",
+  "question": "How many national supplier contracts had already expired at 30/11/2026?",
+  "sql": "SELECT COUNT(*) FROM suppliers WHERE contract_end < '2026-11-30'",
+  "format": "int",
+  "sources": [
+   "suppliers",
+   "fin-contract-register"
+  ],
+  "notes": "EventSphere, Sentinel Fire (email extension), Threadline Workwear"
+ },
+ {
+  "id": "fin_expiring_value",
+  "category": "Procurement",
+  "question": "What is the annual value of contracts expired or expiring by 31/12/2026?",
+  "sql": "SELECT SUM(annual_value_gbp) FROM suppliers WHERE contract_end <= '2026-12-31'",
+  "format": "gbp",
+  "sources": [
+   "fin-contract-register"
+  ]
+ },
+ {
+  "id": "fin_red_suppliers",
+  "category": "Procurement",
+  "question": "Which suppliers are rated Red?",
+  "sql": "SELECT GROUP_CONCAT(supplier_name, '; ') FROM suppliers WHERE performance_rag = 'Red'",
+  "sources": [
+   "suppliers",
+   "fin-supplier-contracts"
+  ]
+ },
+ {
+  "id": "fin_claims_total",
+  "category": "Expenses",
+  "question": "How many expense claims were submitted in October and November 2026?",
+  "sql": "SELECT COUNT(*) FROM expense_claims",
+  "format": "int",
+  "sources": [
+   "expense_claims",
+   "fin-claim-receipts"
+  ]
+ },
+ {
+  "id": "fin_claims_awaiting",
+  "category": "Expenses",
+  "question": "How many expense claims are awaiting approval?",
+  "sql": "SELECT COUNT(*) FROM expense_claims WHERE status = 'Awaiting approval'",
+  "format": "int",
+  "sources": [
+   "expense_claims"
+  ]
+ },
+ {
+  "id": "fin_claims_mismatch",
+  "category": "Expenses",
+  "question": "Which claims are for more than the receipt total?",
+  "sql": "SELECT GROUP_CONCAT(claim_id, ', ') FROM expense_claims WHERE claimed_amount > receipt_total",
+  "sources": [
+   "expense_claims",
+   "fin-claim-receipts"
+  ]
+ },
+ {
+  "id": "fin_claims_mismatch_value",
+  "category": "Expenses",
+  "question": "How much has been over-claimed against receipts?",
+  "sql": "SELECT SUM(claimed_amount - receipt_total) FROM expense_claims WHERE claimed_amount > receipt_total",
+  "format": "gbp2",
+  "sources": [
+   "expense_claims"
+  ]
+ },
+ {
+  "id": "fin_claims_evening_over_cap",
+  "category": "Expenses",
+  "question": "Which evening meal claims are over the £35 cap?",
+  "sql": "SELECT GROUP_CONCAT(claim_id, ', ') FROM expense_claims WHERE category = 'Evening meal' AND receipt_total > 35",
+  "sources": [
+   "expense_claims",
+   "fin-claim-receipts",
+   "hub-expenses-policy-v2"
+  ]
+ },
+ {
+  "id": "fin_claims_no_attendees",
+  "category": "Expenses",
+  "question": "Which client entertainment claims have no attendees listed?",
+  "sql": "SELECT GROUP_CONCAT(claim_id, ', ') FROM expense_claims WHERE category = 'Client entertainment' AND attendees IS NULL",
+  "sources": [
+   "expense_claims"
+  ]
+ },
+ {
+  "id": "fin_claims_over_per_head",
+  "category": "Expenses",
+  "question": "Which entertainment claims exceed £60 a head (two diners at £271)?",
+  "sql": "SELECT GROUP_CONCAT(claim_id, ', ') FROM expense_claims WHERE category = 'Client entertainment' AND receipt_total = 271",
+  "sources": [
+   "expense_claims",
+   "fin-claim-receipts"
+  ],
+  "notes": "Tasting menu for 2 at £271 = £135.50 a head"
+ },
+ {
+  "id": "fin_claims_alcohol_solo",
+  "category": "Expenses",
+  "question": "Which solo meal claims include alcohol?",
+  "sql": "SELECT GROUP_CONCAT(claim_id, ', ') FROM expense_claims WHERE category IN ('Lunch', 'Evening meal', 'Breakfast') AND (lines LIKE '%lager%' OR lines LIKE '%wine%' OR lines LIKE '%Sauvignon%')",
+  "sources": [
+   "expense_claims",
+   "fin-claim-receipts"
+  ]
+ },
+ {
+  "id": "fin_duplicate_claim",
+  "category": "Expenses",
+  "question": "Which expense claim is a duplicate?",
+  "answer": "EXP-26-635 repeats EXP-26-604 (Oscar Cooper, The Daily Loaf, Cambridge, 07/10/2026, £5.75); the original was already paid",
+  "sources": [
+   "expense_claims",
+   "fin-claim-receipts"
+  ]
+ },
+ {
+  "id": "fin_tender_threshold",
+  "category": "Procurement",
+  "question": "When is a formal tender required?",
+  "answer": "For contracts over £250,000 a year, run by Procurement and approved by the CFO (and the CEO over £1m); three quotes from £5,000",
+  "sources": [
+   "fin-procurement-policy"
+  ]
+ },
+ {
+  "id": "fin_email_extension_rule",
+  "category": "Procurement",
+  "question": "Can a contract over £25,000 be extended by email?",
+  "answer": "No. Renewals, extensions and variations over £25,000 need a signed letter or contract",
+  "sources": [
+   "fin-procurement-policy"
+  ]
+ }
+]

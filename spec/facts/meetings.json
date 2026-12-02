@@ -1,0 +1,127 @@
+[
+ {
+  "id": "mtg_leeds_reaudit_date",
+  "category": "Meetings",
+  "question": "When is the Leeds City re-audit now, and why did it move?",
+  "answer": "Tuesday 08/12/2026, with the same QualityLens auditor. It was due 15/11/2026, but the COO agreed on the 10/11 Weekly Commercial Call to move it because the hotel was not ready; it is therefore overdue against the audit report date.",
+  "sources": [
+   "mtg-commercial-call-2026-11-10",
+   "mtg-commercial-call-2026-11-24",
+   "mtg-leeds-reaudit-readiness"
+  ]
+ },
+ {
+  "id": "mtg_exec_leeds_decisions",
+  "category": "Meetings",
+  "question": "What did the Executive Committee decide on Leeds City on 18/11/2026?",
+  "answer": "No base fee credit for Northpoint; a £38,500 deep clean of every room funded from the central brand fund (not the hotel P&L); Marrigold pays for the re-audit; BrightStay served a formal performance notice on 20/11 (30-day cure, termination for cause if January KPIs are missed); recovery plan v2 to the owner by 27/11.",
+  "sources": [
+   "mtg-exec-committee-2026-11-18",
+   "mtg-commercial-call-2026-11-24"
+  ]
+ },
+ {
+  "id": "mtg_northpoint_requests",
+  "category": "Meetings",
+  "question": "What did Greg Lawson ask for on the Northpoint owner call on 12/11/2026?",
+  "answer": "BrightStay removed, a base fee credit from June, and he raised the performance test. Alasdair Fraser explained the test (RGI below 92 for two full years) is not triggered and took the fee credit to the 18/11 Executive Committee, which declined it.",
+  "sources": [
+   "mtg-northpoint-owner-call",
+   "mtg-exec-committee-2026-11-18"
+  ]
+ },
+ {
+  "id": "mtg_recovery_plan_due",
+  "category": "Meetings",
+  "question": "By when must the Leeds recovery plan v2 reach Greg Lawson?",
+  "answer": "Friday 27/11/2026 (agreed on the 12/11 owner call and confirmed by the Executive Committee). Note: the Copilot recap of the Northpoint owner call wrongly shows the action as due 04/12/2026.",
+  "sources": [
+   "mtg-northpoint-owner-call",
+   "mtg-northpoint-owner-call-recap",
+   "mtg-exec-committee-2026-11-18"
+  ]
+ },
+ {
+  "id": "mtg_dublin_cap",
+  "category": "Meetings",
+  "question": "What overbooking rule did the commercial team agree for Dublin Docklands, and when?",
+  "answer": "A 2% cap (5 rooms) on nights forecast above 95%, no overbooking on Garland-heavy nights and two agreed walk partners, live from 01/12/2026, signed off by Hannah Okoro on 23/11 and reported on 24/11. It was due 10/11 and slipped twice. Walks reached 32 by 24/11 (22 on 03/11, 27 on 10/11, 31 on 17/11).",
+  "sources": [
+   "mtg-commercial-call-2026-11-03",
+   "mtg-commercial-call-2026-11-10",
+   "mtg-commercial-call-2026-11-17",
+   "mtg-commercial-call-2026-11-24"
+  ]
+ },
+ {
+  "id": "mtg_eventsphere_paper",
+  "category": "Meetings",
+  "question": "What has happened to the EventSphere re-tender paper?",
+  "answer": "Charlotte Beaumont took it on 03/11 for 10/11; it slipped to 17/11, then to the first week of December; it is now due 04/12/2026. EventSphere has been month-to-month since its contract expired on 30/09/2026.",
+  "sources": [
+   "mtg-commercial-call-2026-11-03",
+   "mtg-commercial-call-2026-11-10",
+   "mtg-commercial-call-2026-11-17",
+   "mtg-commercial-call-2026-11-24"
+  ]
+ },
+ {
+  "id": "mtg_pace_trend",
+  "category": "Meetings",
+  "question": "How did December on-the-books occupancy move across the four November commercial calls?",
+  "answer": "03/11: 61.8% vs 62.9% STLY; 10/11: 63.5% vs 63.9%; 17/11: 65.2% vs 64.6% (ahead for the first time); 24/11 (23/11 flash): {{fact:rev_dec_otb_occ_2311}} vs {{fact:rev_dec_stly_occ_2311}}.",
+  "sources": [
+   "mtg-commercial-call-2026-11-03",
+   "mtg-commercial-call-2026-11-10",
+   "mtg-commercial-call-2026-11-17",
+   "mtg-commercial-call-2026-11-24"
+  ]
+ },
+ {
+  "id": "mtg_northvale_options",
+  "category": "Meetings",
+  "question": "What options is Marrigold putting to Northvale about its room block release, and what is the preferred one?",
+  "answer": "(a) release 26 rooms a night free ({{fact:sal_northvale_free_release}} room nights); (b) release 60 a night and pay {{fact:sal_northvale_release_liability}}; (c) release 60 a night with the charge waived if Northvale books at least 68 room nights for its Customer Forum at Bankside on 14/01/2027. Option (c) is preferred (24/11 commercial call). Cut-off 10/01/2027; review 03/12/2026 at 10:00.",
+  "sources": [
+   "mtg-northvale-account-call",
+   "mtg-commercial-call-2026-11-24",
+   "mtg-northvale-cutoff-review"
+  ]
+ },
+ {
+  "id": "mtg_glasgow_root_cause",
+  "category": "Meetings",
+  "question": "What was the root cause of the Glasgow Merchant City allergen incident (INC-26118)?",
+  "answer": "Wraps bought from an unapproved local supplier (Clydeside Deli Supplies) after a Fresh Fields delivery failure; packed on site as PPDS with no Natasha's Law ingredients label; the allergen matrix was not updated; and a three-week colleague without allergen training told the guest it 'should be fine'.",
+  "sources": [
+   "mtg-glasgow-incident-review"
+  ]
+ },
+ {
+  "id": "mtg_glasgow_riddor",
+  "category": "Meetings",
+  "question": "Was the Glasgow allergic reaction reported under RIDDOR?",
+  "answer": "No. Illness from food consumed on the premises is not reportable as an accident under RIDDOR (HSE guidance). Glasgow City Council environmental health was notified voluntarily on 20/10/2026.",
+  "sources": [
+   "mtg-glasgow-incident-review"
+  ]
+ },
+ {
+  "id": "mtg_direct_share_target",
+  "category": "Meetings",
+  "question": "What direct share target was set for 2027, and what happened to the Garland member rate?",
+  "answer": "52% of room revenue (against {{fact:rev_direct_share_ytd}} year to date). The member rate stays at 10% off BAR, with member-only packages added from the January campaign (revenue strategy workshop, 05/11/2026).",
+  "sources": [
+   "mtg-rev-strategy-workshop"
+  ]
+ },
+ {
+  "id": "mtg_campaign_paused",
+  "category": "Meetings",
+  "question": "Why was the Winter Bloom Garland campaign paused?",
+  "answer": "On the 24/11 commercial call Aisling Byrne reported that the extract sent to Saffron Digital had no consent filter: {{fact:gst_extract_no_consent}} of {{fact:gst_extract_rows}} members ({{fact:gst_extract_no_consent_pct}}) have no marketing consent. Nothing had been sent; the campaign is paused pending data protection review and a re-cut extract.",
+  "sources": [
+   "mtg-commercial-call-2026-11-24"
+  ]
+ }
+]

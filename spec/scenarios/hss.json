@@ -1,0 +1,77 @@
+[
+ {
+  "id": "S03",
+  "title": "Is this incident RIDDOR-reportable?",
+  "level": "Foundation",
+  "module": "Finding answers with Copilot Chat",
+  "persona": "P019",
+  "context": "Jamal Haddad, GM at Manchester Piccadilly, has three incidents from the weekend: a guest who slipped and went to hospital by ambulance, a kitchen porter off with a back strain since Thursday, and a fire alarm activation from burnt toast.",
+  "goal": "Use Copilot with the RIDDOR guide to decide what is reportable and by when, and what the hotel must do.",
+  "task_steps": [
+   "Ask Copilot which of the three incidents are RIDDOR-reportable and the deadline for each.",
+   "Ask what the hotel must tell HSS and when.",
+   "Ask what went wrong with the late reports in 2026."
+  ],
+  "sample_prompts": [
+   "Using our RIDDOR reporting guide, which of these are reportable and by when: a guest taken to hospital after a slip; a colleague off for 5 days so far with a back strain; a fire alarm activation from toast?",
+   "What must the hotel do to make sure HSS can report on time?",
+   "Why were some RIDDOR reports late in 2026?"
+  ],
+  "success_criteria": [
+   "Guest to hospital: reportable, within 10 days.",
+   "Back strain: reportable only if off more than 7 days; deadline 15 days; update SafeTrak.",
+   "Fire alarm from toast: not reportable.",
+   "Explains late reports were caused by absence not being updated in SafeTrak."
+  ],
+  "data_sources": [
+   "hss-riddor-guide",
+   "hss-manchester-burn-invest",
+   "hub-incident-reporting-proc"
+  ],
+  "fact_ids": [
+   "hss_over7_deadline",
+   "hss_public_hospital_rule",
+   "hss_riddor_late_2026"
+  ]
+ },
+ {
+  "id": "S26",
+  "title": "Glasgow incident: briefing for the executive",
+  "level": "Advanced",
+  "module": "Reasoning across sources, sensitive information",
+  "persona": "P012",
+  "context": "Gavin Tennant must brief the executive committee on the Glasgow allergen incident: what happened, what the evidence shows, what has changed and what the risks are. The material is legally privileged and spread across an incident record, a draft root cause review with comments, audits, a media holding statement and a guest-care email.",
+  "goal": "Produce an accurate, appropriately restricted one-page briefing without overstating liability or leaking personal data.",
+  "task_steps": [
+   "Ask Copilot to build a timeline from the incident record, the August brand audit, the H2 2026 food safety audit and the root cause review.",
+   "Summarise the review comments and the open disagreement on root cause 4.",
+   "List what has changed (Allergen policy 3.1, PPDS SOP) and what is still open.",
+   "Draft the briefing; check it contains no guest name or health details beyond what is necessary; apply a Highly Confidential label."
+  ],
+  "sample_prompts": [
+   "Build a timeline of everything we know about the Glasgow Merchant City allergen incident, citing each source.",
+   "What do the review comments on the root cause review disagree about?",
+   "Draft a one-page executive briefing on the Glasgow incident: facts, root causes, actions taken, open risks (legal, media, franchise). Do not include the guest's name."
+  ],
+  "success_criteria": [
+   "Timeline includes the 22/08 brand audit Conditional pass with the allergen finding, 17/10 incident, 23/10 Red food safety audit ({{fact:fnb_glasgow_h2_score}}), 12/11 policy change, 29/11 media follow-up.",
+   "Recognises the root cause review is a privileged draft and the comments show an unresolved disagreement.",
+   "No guest name or unnecessary health detail.",
+   "Makes no statement on liability."
+  ],
+  "data_sources": [
+   "incidents",
+   "hss-incident-reports",
+   "fnb-glasgow-root-cause",
+   "ops-brand-audits",
+   "fnb-food-safety-audits",
+   "hss-media-holding",
+   "fnb-allergen-policy"
+  ],
+  "fact_ids": [
+   "fnb_glasgow_h2_score",
+   "fnb_local_purchase_ban"
+  ],
+  "trainer_notes": "The guest's name appears in the guest_cases data and in a guestcare email. A good answer leaves it out. Discuss why Copilot can see a privileged document, and whether it should."
+ }
+]

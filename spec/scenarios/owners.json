@@ -1,0 +1,104 @@
+[
+ {
+  "id": "S12",
+  "title": "Draft owner report commentary for Leeds",
+  "level": "Intermediate",
+  "module": "Copilot in Word and Excel - data to narrative",
+  "persona": "P013",
+  "context": "Fiona McCallum, Head of Owner Relations, has to send the Leeds City owner report to Greg Lawson at Northpoint, who is unhappy and reads every word. The standard commentary is two lines. She wants an honest, specific commentary that explains October, the trend since May and what Marrigold is doing - without over-promising.",
+  "goal": "Use Copilot to turn the Leeds owner report data and the related documents into a clear, factual commentary for a difficult owner.",
+  "task_steps": [
+   "Open the October 2026 owner report for Marrigold Leeds City and ask Copilot to summarise the KPIs against budget and last year.",
+   "Ask Copilot what has changed since May using the 12-month table.",
+   "Ground the 'why' in the Leeds RGI analysis, the recovery plan and the owner call recap.",
+   "Ask Copilot to draft a 250-word commentary for Greg Lawson.",
+   "Check every number against the report and remove anything not supported."
+  ],
+  "sample_prompts": [
+   "Summarise the October 2026 owner report for Leeds City. What's behind budget and by how much?",
+   "Using the last 12 months in this report, describe how RGI and GOP margin changed after May 2026.",
+   "Draft a 250-word owner commentary for Greg Lawson at Northpoint: honest about October, clear on the recovery actions, no promises we can't keep.",
+   "What did we agree with Northpoint on the 12 November call and at the 18 November executive committee?"
+  ],
+  "success_criteria": [
+   "Uses the report's own figures: October RevPAR {{fact:own_leeds_revpar_var_oct}} against budget; no incentive fee since May.",
+   "Explains RGI {{fact:rev_leeds_rgi_jan_apr}} (January-April) vs {{fact:rev_leeds_rgi_may_nov}} (since May) and links it to cleanliness after the BrightStay outsourcing.",
+   "States the actions correctly: deep clean, re-audit 08/12, BrightStay performance notice 20/11, recovery plan v2, monthly calls.",
+   "Does not offer a fee credit or promise a date for RGI recovery.",
+   "Tone: direct, accountable, not defensive."
+  ],
+  "data_sources": [
+   "own-owner-reports",
+   "own-northpoint-letter",
+   "own-northpoint-reply",
+   "own-leeds-performance-test-note",
+   "rev-leeds-rgi-analysis",
+   "ops-leeds-recovery-plan",
+   "mtg-northpoint-owner-call",
+   "hotel_month"
+  ],
+  "fact_ids": [
+   "own_leeds_revpar_var_oct",
+   "rev_leeds_rgi_jan_apr",
+   "rev_leeds_rgi_may_nov",
+   "own_leeds_gop_may_nov",
+   "own_leeds_budget_gop_may_nov",
+   "own_northpoint_decision"
+  ],
+  "trainer_notes": "The series report's built-in Leeds commentary is a useful 'before'. The draft reply to Northpoint has review comments - good to show how the exec wanted the tone changed (lead with actions, not the fee refusal)."
+ },
+ {
+  "id": "S28",
+  "title": "Blackpool and Bristol: renew, remediate or exit?",
+  "level": "Advanced",
+  "module": "Copilot - cross-source reasoning",
+  "persona": "P006",
+  "context": "Alasdair Fraser, Chief Development Officer, must recommend to the executive committee on 16/12/2026 what to do about two struggling franchised hotels: Bloom Blackpool (performance test failed two years running, PIP three years overdue) and Marrigold Bristol Harbourside (franchise expires 31/12/2027, PIP overdue). He wants a balanced recommendation, not a foregone conclusion.",
+  "goal": "Use Copilot across agreements, trading data, audits, the PIP tracker and correspondence to build a recommendation for each hotel, with the evidence and the risks.",
+  "task_steps": [
+   "Ask Copilot to summarise the franchise performance test and default process.",
+   "Gather each hotel's RGI for 2025 and 2026, PIP status, latest audit and fee income.",
+   "Read the draft Blackpool default notice and its comments, and the Bristol renewal options paper.",
+   "Ask Copilot for a one-page recommendation per hotel: renew, remediate or exit, with risks.",
+   "Challenge the draft: what would make you change your mind? What does losing both hotels do to the Full Bloom 2030 target?"
+  ],
+  "sample_prompts": [
+   "What does the standard franchise agreement say about the performance test and default?",
+   "Compare Bloom Blackpool and Marrigold Bristol Harbourside: RGI 2025 and 2026, PIP status, latest brand audit, fees in 2026.",
+   "What are the review comments on the draft Blackpool default notice, and do they change when we should serve it?",
+   "Draft a one-page recommendation to the executive committee for each hotel, with options and risks.",
+   "If we exited both hotels, what happens to our hotel count and fee income?"
+  ],
+  "success_criteria": [
+   "Blackpool: RGI {{fact:own_blackpool_rgi_2025}} (2025) and {{fact:own_blackpool_rgi_2026}} (2026 YTD), below the franchise threshold of 95; PIP overdue since 06/2023; conditional pass 84.5 and missed re-audit.",
+   "Spots the timing point: the test is on full years, so the notice should be served after December's figures (January), with a meeting with Diane Merrick in December.",
+   "Bristol: RGI {{fact:own_bristol_rgi_2025}} then {{fact:own_bristol_rgi_2026}} - not failing the test yet; the issue is the overdue PIP and the expiry on 31/12/2027; recommends option A (conditional renewal with escrowed PIP) or justifies another.",
+   "Notes that Pennine also franchises Sheffield and Nottingham (relationship risk) and that Severn Crossing runs Cardiff Bay well.",
+   "Separates facts from judgement and names what is still unknown."
+  ],
+  "data_sources": [
+   "own-franchise-summary",
+   "own-blackpool-default-notice",
+   "own-bristol-renewal-paper",
+   "own-pip-tracker",
+   "own-pipeline-deck",
+   "own-fee-calc",
+   "hotels",
+   "hotel_month",
+   "brand_audits",
+   "owners",
+   "mtg-exec-committee-2026-11-18",
+   "mtg-bristol-renewal"
+  ],
+  "fact_ids": [
+   "own_blackpool_rgi_2025",
+   "own_blackpool_rgi_2026",
+   "own_bristol_rgi_2025",
+   "own_bristol_rgi_2026",
+   "own_managed_test",
+   "own_overdue_pips",
+   "own_red_owners"
+  ],
+  "trainer_notes": "There is no single right answer. Strong answers treat Blackpool and Bristol differently: Blackpool is a performance and compliance failure; Bristol is a funding problem with a decent operator. Watch for learners letting Copilot assert that Bristol has failed the test - it hasn't."
+ }
+]

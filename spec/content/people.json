@@ -1,0 +1,3004 @@
+[
+ {
+  "id": "ppl-handbook",
+  "type": "docx",
+  "title": "Colleague Handbook",
+  "site": "people",
+  "library": "HR Policies",
+  "category": "Handbook",
+  "author": "P034",
+  "owner": "P005",
+  "blocks": [
+   {
+    "h1": "1. Welcome"
+   },
+   {
+    "p": "Welcome to {{company.fictional_name}}. Whether you work on the front desk in Dublin, in a kitchen in Glasgow or in the support centre in Manchester, this handbook tells you what you can expect from us and what we expect from you. It is a summary: the detailed policies sit in the **HR Policies** library on the People & Culture site, and if this handbook and a policy disagree, the policy wins."
+   },
+   {
+    "p": "This handbook applies to colleagues employed by Marrigold Hotels UK Ltd (and its Irish branch) in our managed and leased hotels and our offices. Colleagues in franchised hotels are employed by the franchisee and follow the franchisee's own handbook."
+   },
+   {
+    "h2": "1.1 Our values"
+   },
+   {
+    "bullets": [
+     "**Warm by nature** - we greet every guest and colleague as we would a guest in our own home.",
+     "**Own the moment** - if you see it, you own it, until it is fixed or handed to someone who can.",
+     "**Better every stay** - small improvements, every day.",
+     "**Do the right thing** - even when nobody is watching, and especially when it is difficult."
+    ]
+   },
+   {
+    "h1": "2. Working time and rotas"
+   },
+   {
+    "numbered": [
+     "Your contract states your contracted hours. Most hotel roles work a five-day week over seven days, including evenings, weekends and bank holidays.",
+     "Rotas are published in **RotaRight** at least 14 days in advance. Shift swaps must be approved by your manager in RotaRight - informal swaps are not allowed because they break our fire roll-call and food safety records.",
+     "You will not be asked to work more than an average of 48 hours a week unless you have signed an opt-out. You may withdraw an opt-out with seven days' notice.",
+     "You are entitled to a 20-minute break for every shift over six hours, 11 hours' rest between shifts and one day off each week (or two in each fortnight). Colleagues under 18 have longer protections - ask your Hotel People Manager.",
+     "Clock in and out on the RotaRight terminal or app. Time is paid in 15-minute blocks rounded to your benefit."
+    ]
+   },
+   {
+    "h1": "3. Pay"
+   },
+   {
+    "p": "You are paid monthly on the last working day of the month through PeopleHive. Hourly-paid colleagues are paid at least the National Living Wage (£12.71 an hour from 1 April 2026 for colleagues aged 21 and over) or the Irish national minimum wage, and most hotel roles are paid above it. Overtime is paid at time and a quarter after your contracted hours, or time and a half on Christmas Day, Boxing Day and New Year's Day."
+   },
+   {
+    "h1": "4. Holidays"
+   },
+   {
+    "table": {
+     "columns": [
+      "",
+      "UK",
+      "Ireland"
+     ],
+     "rows": [
+      [
+       "Annual entitlement (full time)",
+       "28 days including bank holidays (5.6 weeks)",
+       "20 days plus 10 public holidays"
+      ],
+      [
+       "Holiday year",
+       "1 January - 31 December",
+       "1 January - 31 December"
+      ],
+      [
+       "Carry-over",
+       "Up to 5 days, to be used by 31 March",
+       "Up to 5 days, to be used by 31 March"
+      ],
+      [
+       "Long-service days",
+       "+1 day at 5 years, +2 at 10 years",
+       "+1 day at 5 years, +2 at 10 years"
+      ],
+      [
+       "Blackout periods",
+       "Set by each hotel, usually 20/12-02/01",
+       "Set by each hotel"
+      ]
+     ],
+     "caption": "Holiday entitlement"
+    }
+   },
+   {
+    "p": "Book holiday through RotaRight at least four weeks ahead. Part-time entitlement is pro rata."
+   },
+   {
+    "h1": "5. Tips and service charge"
+   },
+   {
+    "p": "Every penny of tips, gratuities and service charge paid by guests goes to colleagues. We operate a tronc run by an independent troncmaster, Fairshare Tronc Services Ltd, and distribute through payroll by the end of the month after the tips are received. The full rules are in the **Tips & Service Charge Policy**."
+   },
+   {
+    "h1": "6. Uniform and appearance"
+   },
+   {
+    "bullets": [
+     "Uniform is supplied free by Threadline Workwear: three sets on joining, replaced when worn. Kitchen and housekeeping uniforms are laundered by the hotel.",
+     "Name badges are worn at all times in guest areas. You may choose to show your first name only.",
+     "Hair tied back in food areas; jewellery limited to a plain band in kitchens; no nail varnish or false nails for food handlers.",
+     "Visible tattoos and religious dress are welcome, provided they meet food safety and health and safety rules."
+    ]
+   },
+   {
+    "h1": "7. Meals, colleague rates and benefits"
+   },
+   {
+    "bullets": [
+     "A free hot meal in the colleague restaurant on every shift over five hours.",
+     "Garland colleague rate: up to 50% off room rates across all managed hotels, for you and family, subject to availability.",
+     "25% off food and drink in our restaurants and bars.",
+     "Employee assistance programme (Haven Assist) - see the Wellbeing & EAP guide.",
+     "Cycle to work scheme and season ticket loans (support offices)."
+    ]
+   },
+   {
+    "h1": "8. Absence"
+   },
+   {
+    "p": "If you can't come to work, phone your line manager (not text) before the start of your shift - at least two hours before for early shifts. Food handlers with diarrhoea or vomiting must not return until 48 hours after symptoms stop. The **Absence Policy** has the full rules, including sick pay."
+   },
+   {
+    "h1": "9. Conduct"
+   },
+   {
+    "numbered": [
+     "Treat guests and colleagues with respect. Harassment, bullying and discrimination are gross misconduct.",
+     "Never take, use or share guest personal data or card details except as your role requires. Card numbers must never be written down or sent by email.",
+     "Gifts from guests or suppliers worth more than £50 must be declared to your manager.",
+     "Being unfit for work through alcohol or drugs is gross misconduct.",
+     "Report every accident, near miss and incident in SafeTrak before the end of your shift."
+    ]
+   },
+   {
+    "h1": "10. Raising concerns"
+   },
+   {
+    "p": "If something is wrong, talk to your manager first. If that doesn't work, use the **Grievance Procedure** or speak to your Hotel People Manager or the HR Business Partner. For concerns about wrongdoing (fraud, safety, guest welfare) use the Speak Up line, which can be anonymous."
+   },
+   {
+    "h1": "11. Flexible working"
+   },
+   {
+    "p": "You can ask for flexible working from your first day. See the **Flexible Working Policy** (v2) for how to apply and how requests are decided."
+   },
+   {
+    "h1": "12. Leaving"
+   },
+   {
+    "p": "Notice periods are in your contract (one week in the first six months for most hotel roles, one month after that). Return your uniform, keys and badge on your last shift. Your Garland colleague rate stops on your leaving date."
+   }
+  ],
+  "approved_by": "P005",
+  "folder": "Handbook",
+  "created": "2023-01-09",
+  "modified": "2026-03-30",
+  "version": "5.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "review_date": "2027-03-31",
+  "tags": [
+   "handbook",
+   "working time",
+   "holidays",
+   "tips",
+   "uniform",
+   "rota",
+   "conduct"
+  ],
+  "summary": "The colleague handbook for everyone employed by Marrigold Hotels UK Ltd in managed and leased hotels and the support offices: hours, rotas, pay, holidays, tips, uniform, meals, conduct and where to find the detailed policies.",
+  "version_history": [
+   {
+    "version": "4.0",
+    "date": "2023-01-09",
+    "by": "P034",
+    "change": "Full rewrite for the four values and RotaRight."
+   },
+   {
+    "version": "5.0",
+    "date": "2024-10-01",
+    "by": "P034",
+    "change": "Tips section rewritten for the Employment (Allocation of Tips) Act 2023."
+   },
+   {
+    "version": "5.1",
+    "date": "2026-03-30",
+    "by": "P034",
+    "change": "April 2026 pay rates, Irish public holidays and day-one flexible working cross-reference."
+   }
+  ]
+ },
+ {
+  "id": "ppl-tips-policy",
+  "type": "docx",
+  "title": "Tips & Service Charge Policy",
+  "site": "people",
+  "library": "Reward & Benefits",
+  "category": "Policy",
+  "author": "P034",
+  "owner": "P005",
+  "blocks": [
+   {
+    "h1": "1. Policy statement"
+   },
+   {
+    "p": "{{company.fictional_name}} passes **100% of tips, gratuities and service charges** paid by guests to the colleagues who work in our hotels, without any deduction except income tax and national insurance where it applies. We never use tips to top up pay to the National Living Wage or national minimum wage."
+   },
+   {
+    "h1": "2. Legal framework"
+   },
+   {
+    "bullets": [
+     "UK: the Employment (Allocation of Tips) Act 2023, in force from 1 October 2024, and the statutory Code of Practice on fair and transparent distribution of tips.",
+     "Ireland: the Payment of Wages (Amendment) (Tips and Gratuities) Act 2022, which requires a displayed tips policy and prohibits using tips to make up contractual wages.",
+     "Colleagues may bring an employment tribunal (UK) or Workplace Relations Commission (Ireland) claim if tips are not allocated fairly."
+    ]
+   },
+   {
+    "h1": "3. What this policy covers"
+   },
+   {
+    "table": {
+     "columns": [
+      "Type",
+      "Example",
+      "Covered?"
+     ],
+     "rows": [
+      [
+       "Card and app tips",
+       "Tip added on the card terminal or in the PayVault guest app",
+       "Yes - through the tronc"
+      ],
+      [
+       "Discretionary service charge",
+       "12.5% added to restaurant bills (guests may remove it)",
+       "Yes - through the tronc"
+      ],
+      [
+       "Cash tips given to an individual",
+       "Cash handed to a porter or room attendant",
+       "Yours to keep; declare to HMRC/Revenue yourself"
+      ],
+      [
+       "Cash tips left for the team",
+       "Cash in a tips jar at the bar",
+       "Yes - paid into the tronc daily"
+      ],
+      [
+       "Events service charge",
+       "Service charge on banqueting invoices",
+       "Yes - through the tronc"
+      ],
+      [
+       "Mandatory charges",
+       "Room hire, AV, resort fees",
+       "No - these are not tips"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. The tronc and the troncmaster"
+   },
+   {
+    "numbered": [
+     "Tips and service charge collected in each managed and leased hotel are paid into that hotel's tronc.",
+     "The tronc is run by an independent troncmaster, **Fairshare Tronc Services Ltd**, who decides the allocation using the points system below. Managers cannot change an individual's share.",
+     "Because the troncmaster is independent, tronc payments made through payroll are not subject to employer or employee national insurance in the UK (income tax still applies).",
+     "The troncmaster is reviewed each year by the People & Culture team and the colleague tronc committee in each hotel."
+    ]
+   },
+   {
+    "h1": "5. How tips are shared"
+   },
+   {
+    "p": "Each colleague in an eligible role earns points for every hour worked in the tips period (a calendar month). The hotel's tronc for the month is divided by the total points and paid out per point."
+   },
+   {
+    "table": {
+     "columns": [
+      "Role group",
+      "Points per hour"
+     ],
+     "rows": [
+      [
+       "Restaurant and bar team, banqueting team",
+       "10"
+      ],
+      [
+       "Chefs and kitchen porters",
+       "8"
+      ],
+      [
+       "Front office, concierge, porters",
+       "6"
+      ],
+      [
+       "Room attendants and housekeeping supervisors",
+       "6"
+      ],
+      [
+       "Night team",
+       "6"
+      ],
+      [
+       "Supervisors (all departments)",
+       "11"
+      ],
+      [
+       "Department heads and above",
+       "0 (not eligible)"
+      ]
+     ],
+     "caption": "Tronc points (from the September 2025 review)"
+    }
+   },
+   {
+    "p": "Agency workers who worked in the hotel during the month are included on the same basis as employees. Colleagues employed by contractors (for example BrightStay at Leeds City) are covered by their employer's own policy, not ours."
+   },
+   {
+    "h1": "6. When tips are paid"
+   },
+   {
+    "p": "Tips for a calendar month are paid in your salary at the end of the following month. For example, November tips are paid on the last working day of December. Leavers receive any tips owed in their final pay."
+   },
+   {
+    "h1": "7. Records and your right to information"
+   },
+   {
+    "numbered": [
+     "Each hotel keeps a record of tips received and how they were allocated, for at least three years, in PeopleHive.",
+     "You may ask for your own tips record at any time. We will provide it within four weeks.",
+     "The policy is displayed in every colleague area and on the People & Culture site."
+    ]
+   },
+   {
+    "h1": "8. Consultation and review"
+   },
+   {
+    "p": "We consulted colleagues on this policy through the hotel tronc committees in 2024 and 2025. We will review it at least every three years, and sooner if the law changes or colleagues raise concerns."
+   },
+   {
+    "h1": "9. Franchised hotels"
+   },
+   {
+    "p": "Franchised hotels are run by their own operators, who must have their own written tips policy that complies with the law. The franchise brand standards require a copy to be sent to the Franchise & Owner Relations Manager each year."
+   },
+   {
+    "h1": "10. Questions"
+   },
+   {
+    "p": "Speak to your Hotel People Manager, or contact the HR Business Partner, {{person:P034}} ({{person:P034.email}})."
+   }
+  ],
+  "approved_by": "P005",
+  "folder": "Policies",
+  "created": "2024-09-16",
+  "modified": "2026-02-02",
+  "version": "2.1",
+  "status": "Approved",
+  "classification": "Internal",
+  "review_date": "2027-09-30",
+  "tags": [
+   "tips",
+   "service charge",
+   "tronc",
+   "Allocation of Tips Act",
+   "troncmaster",
+   "payroll"
+  ],
+  "summary": "How Marrigold collects and distributes tips, gratuities and service charge under the Employment (Allocation of Tips) Act 2023 and its Code of Practice (and Ireland's tips legislation): 100% to colleagues through an independent troncmaster.",
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2024-09-16",
+    "by": "P034",
+    "change": "New policy for the Act coming into force on 01/10/2024."
+   },
+   {
+    "version": "2.0",
+    "date": "2025-09-01",
+    "by": "P034",
+    "change": "Annual review after colleague consultation; points table revised for kitchen porters and night teams."
+   },
+   {
+    "version": "2.1",
+    "date": "2026-02-02",
+    "by": "P034",
+    "change": "Irish hotels section clarified; record retention moved to PeopleHive."
+   }
+  ]
+ },
+ {
+  "id": "ppl-recruitment-policy",
+  "type": "docx",
+  "title": "Recruitment & Right to Work Policy",
+  "site": "people",
+  "library": "Recruitment",
+  "category": "Policy",
+  "author": "P035",
+  "owner": "P005",
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "We want to hire people who share our values, fairly and quickly, and we must never employ anyone who does not have the right to work. This policy applies to every role in managed and leased hotels and the support offices."
+   },
+   {
+    "h1": "2. Approval to hire"
+   },
+   {
+    "table": {
+     "columns": [
+      "Role",
+      "Approval"
+     ],
+     "rows": [
+      [
+       "Budgeted hourly hotel role (replacement)",
+       "General Manager"
+      ],
+      [
+       "New or unbudgeted hotel role",
+       "General Manager and Area Director of Operations"
+      ],
+      [
+       "Head of department in a hotel",
+       "Area Director and HR Business Partner"
+      ],
+      [
+       "General Manager",
+       "Chief Operating Officer and Chief People Officer"
+      ],
+      [
+       "Support office role",
+       "Function director and Chief People Officer"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "3. Advertising and selection"
+   },
+   {
+    "numbered": [
+     "Roles are advertised on the Marrigold careers site and internally for at least five days. Internal candidates are always considered.",
+     "Job descriptions use the templates in the Recruitment library. Pay must be shown on every advert.",
+     "Shortlisting uses the criteria in the job description, scored by two people where possible.",
+     "Interviews follow the structured interview guides. We make reasonable adjustments for disabled candidates and will offer an interview to any disabled candidate who meets the minimum criteria.",
+     "Interview notes are kept in PeopleHive for six months, then deleted."
+    ]
+   },
+   {
+    "h1": "4. Right-to-work checks"
+   },
+   {
+    "callout": "No one may start work - not even a trial shift - until their right to work has been checked and recorded. The civil penalty is up to £45,000 per illegal worker for a first breach and £60,000 for repeat breaches, and it can be a criminal offence.",
+    "title": "Mandatory"
+   },
+   {
+    "numbered": [
+     "**British and Irish citizens**: check an original passport in person, or use our identity service provider (IDSP) for a digital check of a valid passport.",
+     "**Everyone else**: use the Home Office online right-to-work service with the candidate's share code. Check the photo against the person in front of you.",
+     "Record the check in PeopleHive the same day: a clear copy, the date checked and the name of the person who checked it.",
+     "Set a follow-up reminder for anyone with time-limited permission. Follow-up checks must be done before the permission expires.",
+     "**Ireland**: check the passport (EEA, UK and Swiss nationals) or the employment permit and Irish Residence Permit (Stamp 1, 1G, 3 with permit, 4)."
+    ]
+   },
+   {
+    "h1": "5. References and checks"
+   },
+   {
+    "bullets": [
+     "Two references covering the last three years, at least one from the most recent employer.",
+     "Basic DBS (or Access NI / Disclosure Scotland / Garda vetting where relevant) for night managers, security, roles handling cash floats over £500 and roles working with children (e.g. leisure club).",
+     "Food handlers complete a fitness-to-work questionnaire before their first shift."
+    ]
+   },
+   {
+    "h1": "6. Offers"
+   },
+   {
+    "p": "Offers are made in writing from PeopleHive and are conditional on the right-to-work check, references and any vetting. The written statement of terms is issued on or before day one."
+   },
+   {
+    "h1": "7. Agency workers"
+   },
+   {
+    "p": "Agency workers come only from our contracted agency, StaffBridge Hospitality Recruitment Ltd. The agency carries out right-to-work checks, but the hotel must still see the worker's ID on their first shift. After 12 weeks in the same role agency workers are entitled to the same basic pay and conditions as our employees."
+   },
+   {
+    "h1": "8. Rehiring former colleagues"
+   },
+   {
+    "p": "Former colleagues may reapply through the normal process. Colleagues who transferred to a contractor under TUPE (for example the Leeds City housekeeping team) are now employed by that contractor: check the contract for any non-solicitation clause with the Procurement Manager before making an offer."
+   },
+   {
+    "h1": "9. Apprenticeships"
+   },
+   {
+    "p": "We offer hospitality, culinary and management apprenticeships. Apprentices are recruited through this policy and paid at least the full National Living Wage for their age, not the apprentice rate."
+   }
+  ],
+  "approved_by": "P005",
+  "folder": "Policies",
+  "created": "2022-05-03",
+  "modified": "2026-01-12",
+  "version": "3.2",
+  "status": "Approved",
+  "classification": "Internal",
+  "review_date": "2027-01-31",
+  "tags": [
+   "recruitment",
+   "right to work",
+   "references",
+   "DBS",
+   "hiring approval",
+   "agency"
+  ],
+  "summary": "How Marrigold recruits for hotels and support offices: approval to hire, fair selection, mandatory right-to-work checks before day one (UK and Ireland), references, offers, agency use and rehiring former colleagues.",
+  "version_history": [
+   {
+    "version": "3.0",
+    "date": "2024-03-01",
+    "by": "P035",
+    "change": "Updated for the higher civil penalties for illegal working from 13/02/2024."
+   },
+   {
+    "version": "3.2",
+    "date": "2026-01-12",
+    "by": "P035",
+    "change": "Digital right-to-work checks via an IDSP; rehiring after TUPE transfers added."
+   }
+  ]
+ },
+ {
+  "id": "ppl-tupe-briefing",
+  "type": "docx",
+  "title": "TUPE Briefing: Leeds City Housekeeping Transfer to BrightStay",
+  "site": "people",
+  "library": "HR Policies",
+  "category": "Briefing",
+  "author": "P034",
+  "owner": "P005",
+  "blocks": [
+   {
+    "h1": "1. What is happening"
+   },
+   {
+    "p": "From **1 May 2026** housekeeping at Marrigold Leeds City (room servicing, public area cleaning and linen handling) will be provided by **BrightStay Housekeeping Services Ltd** under a two-year contract. Because the same activities will be carried out by a new provider, this is a 'service provision change' under the Transfer of Undertakings (Protection of Employment) Regulations 2006 (TUPE)."
+   },
+   {
+    "h1": "2. Who transfers"
+   },
+   {
+    "table": {
+     "columns": [
+      "Role",
+      "Number",
+      "Transfers?"
+     ],
+     "rows": [
+      [
+       "Room attendants",
+       "28",
+       "Yes"
+      ],
+      [
+       "Floor supervisors",
+       "2",
+       "Yes"
+      ],
+      [
+       "Linen porter",
+       "1",
+       "Yes"
+      ],
+      [
+       "Executive Housekeeper",
+       "1",
+       "No - role changes to Housekeeping Contract Manager (Marrigold)"
+      ]
+     ],
+     "caption": "Leeds City housekeeping team, 31 colleagues transferring"
+    }
+   },
+   {
+    "p": "Colleagues who spend most of their working time in the Leeds housekeeping team are 'assigned' to it and transfer automatically. Anyone who objects to the transfer must tell us in writing before 1 May; objecting ends employment without notice or redundancy pay, so please speak to us first."
+   },
+   {
+    "h1": "3. What transfers with you"
+   },
+   {
+    "bullets": [
+     "Your contract, pay rate, hours and holiday entitlement.",
+     "Your continuous service date - it is as if you had always worked for BrightStay.",
+     "Any disciplinary or grievance records.",
+     "Collective agreements (none apply at Leeds)."
+    ]
+   },
+   {
+    "p": "Occupational pension rights beyond auto-enrolment do not transfer under TUPE, but BrightStay has confirmed it will provide a scheme with employer contributions at least equal to ours (5%)."
+   },
+   {
+    "h1": "4. Measures proposed by BrightStay"
+   },
+   {
+    "numbered": [
+     "Pay date moves from the last working day of the month to the 28th.",
+     "Rotas will be set in BrightStay's own scheduling app rather than RotaRight.",
+     "New BrightStay uniform, supplied free.",
+     "No changes to pay rates, contracted hours or holidays."
+    ]
+   },
+   {
+    "p": "Marrigold does not propose any measures. Transferring colleagues stay in the Leeds tronc until 30 April; after that BrightStay's tips policy applies."
+   },
+   {
+    "h1": "5. Consultation timeline"
+   },
+   {
+    "table": {
+     "columns": [
+      "Date",
+      "Step"
+     ],
+     "rows": [
+      [
+       "02/03/2026",
+       "Announcement to the team; election of two colleague representatives"
+      ],
+      [
+       "09/03/2026",
+       "First consultation meeting with representatives"
+      ],
+      [
+       "20/03/2026",
+       "Employee liability information sent to BrightStay (at least 28 days before transfer)"
+      ],
+      [
+       "06/04/2026",
+       "BrightStay measures letter shared and discussed"
+      ],
+      [
+       "13/04-24/04",
+       "One-to-one meetings with every colleague"
+      ],
+      [
+       "01/05/2026",
+       "Transfer date"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "6. Questions colleagues have asked"
+   },
+   {
+    "kv": [
+     [
+      "Will I still work at Leeds City?",
+      "Yes. Your place of work does not change."
+     ],
+     [
+      "Can I still eat in the colleague restaurant?",
+      "Yes, BrightStay colleagues working in the hotel keep meals on duty."
+     ],
+     [
+      "Do I keep the Garland colleague rate?",
+      "No - this is a Marrigold employee benefit. BrightStay has its own discount scheme."
+     ],
+     [
+      "Could I come back to Marrigold later?",
+      "You can apply for any vacancy, but check with HR first because the contract restricts each side recruiting the other's staff for six months."
+     ],
+     [
+      "What if BrightStay loses the contract?",
+      "TUPE is likely to apply again and you would transfer to whoever takes the work on."
+     ]
+    ]
+   },
+   {
+    "pagebreak": true
+   },
+   {
+    "h1": "Addendum (November 2026): if the BrightStay contract ends"
+   },
+   {
+    "p": "Following the failed brand audit and the formal performance notice served on BrightStay, the owner has asked what would happen to the team if the contract ends. In summary:"
+   },
+   {
+    "numbered": [
+     "If housekeeping comes back in-house or moves to another contractor, it is very likely another service provision change. BrightStay colleagues mainly assigned to Leeds would transfer on their terms at that date, including any changes BrightStay has made since May.",
+     "We would need their employee liability information at least 28 days before the transfer and must inform and consult their representatives. Allow eight weeks end to end.",
+     "Labour cost: compare hotel payroll plus contract labour together. Leeds spent {{fact:ppl_leeds_agency_jan_apr}} on agency and contract labour in January-April 2026 and {{fact:ppl_leeds_agency_may_nov}} in May-November 2026, but its own payroll fell after the transfer."
+    ]
+   },
+   {
+    "p": "Contact: {{person:P034}}, HR Business Partner."
+   }
+  ],
+  "approved_by": "P005",
+  "folder": "Leeds housekeeping TUPE",
+  "created": "2026-02-23",
+  "modified": "2026-11-16",
+  "version": "1.2",
+  "status": "Approved",
+  "classification": "Confidential",
+  "review_date": "2027-04-30",
+  "tags": [
+   "TUPE",
+   "Leeds",
+   "BrightStay",
+   "housekeeping",
+   "outsourcing",
+   "consultation"
+  ],
+  "summary": "Manager and colleague briefing on the transfer of the Marrigold Leeds City housekeeping team to BrightStay Housekeeping Services Ltd on 01/05/2026 under TUPE, with the consultation timeline, measures, Q&A and a November 2026 addendum on what would happen if the contract ends.",
+  "version_history": [
+   {
+    "version": "1.0",
+    "date": "2026-02-23",
+    "by": "P034",
+    "change": "Issued for the start of consultation."
+   },
+   {
+    "version": "1.1",
+    "date": "2026-04-06",
+    "by": "P034",
+    "change": "BrightStay measures letter added; final numbers confirmed."
+   },
+   {
+    "version": "1.2",
+    "date": "2026-11-16",
+    "by": "P034",
+    "change": "Addendum: insourcing or re-tender considerations."
+   }
+  ]
+ },
+ {
+  "id": "ppl-agency-usage",
+  "type": "xlsx",
+  "title": "Agency & Contract Labour Spend 2026",
+  "site": "people",
+  "library": "Recruitment",
+  "folder": "Agency & Contract Labour",
+  "category": "Report",
+  "author": "P034",
+  "owner": "P005",
+  "created": "2026-03-02",
+  "modified": "2026-11-30",
+  "version": "Nov 2026 flash",
+  "status": "Live",
+  "classification": "Confidential",
+  "tags": [
+   "agency",
+   "contract labour",
+   "StaffBridge",
+   "BrightStay",
+   "payroll",
+   "Leeds"
+  ],
+  "summary": "Agency and contract labour spend by hotel and month for 2026 against payroll, from Quillmark (hotel_month). Shows the jump at Leeds City since housekeeping moved to BrightStay in May 2026.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Agency & contract labour spend 2026",
+     "Source: Quillmark Finance hotel P&L (hotel_month), November 2026 is a flash figure.",
+     "'Agency & contract labour' includes StaffBridge agency workers and, at Leeds City from May 2026, the BrightStay outsourced housekeeping invoice.",
+     "Compare payroll + agency together when judging total labour cost.",
+     "Owner: Ruth Kowalczyk, HR Business Partner."
+    ]
+   },
+   {
+    "name": "By hotel 2026",
+    "sql": "SELECT hotel_name AS Hotel, region AS Region, operating_model AS Model, SUM(payroll_gbp) AS Payroll, SUM(agency_labour_gbp) AS \"Agency & contract\", ROUND(1.0 * SUM(agency_labour_gbp) / SUM(payroll_gbp), 3) AS \"Agency as % of payroll\" FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-11' GROUP BY hotel_id ORDER BY 6 DESC",
+    "format": {
+     "Payroll": "gbp",
+     "Agency & contract": "gbp",
+     "Agency as % of payroll": "pct"
+    },
+    "totals": [
+     "Payroll",
+     "Agency & contract"
+    ]
+   },
+   {
+    "name": "Portfolio by month",
+    "sql": "SELECT month AS Month, period_status AS Status, agency_labour_gbp AS \"Agency & contract\" FROM portfolio_monthly ORDER BY month",
+    "format": {
+     "Agency & contract": "gbp"
+    },
+    "chart": {
+     "type": "line",
+     "cat_col": "Month",
+     "val_cols": [
+      "Agency & contract"
+     ],
+     "title": "Portfolio agency & contract labour by month"
+    }
+   },
+   {
+    "name": "Leeds City",
+    "sql": "SELECT month AS Month, payroll_gbp AS Payroll, agency_labour_gbp AS \"Agency & contract\", payroll_gbp + agency_labour_gbp AS \"Total labour\", total_revenue_gbp AS Revenue, ROUND(1.0 * (payroll_gbp + agency_labour_gbp) / total_revenue_gbp, 3) AS \"Labour % revenue\" FROM hotel_month WHERE hotel_id = 'MGH10' AND month >= '2025-11' ORDER BY month",
+    "format": {
+     "Payroll": "gbp",
+     "Agency & contract": "gbp",
+     "Total labour": "gbp",
+     "Revenue": "gbp",
+     "Labour % revenue": "pct"
+    },
+    "chart": {
+     "type": "column",
+     "cat_col": "Month",
+     "val_cols": [
+      "Payroll",
+      "Agency & contract"
+     ],
+     "title": "Leeds City payroll vs agency & contract labour"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ppl-employee-directory",
+  "type": "xlsx",
+  "title": "Colleague directory (contains salaries)",
+  "site": "people",
+  "library": "Reward & Benefits",
+  "folder": "Benchmarking 2026",
+  "category": "Data",
+  "author": "P035",
+  "owner": "P034",
+  "created": "2026-09-14",
+  "modified": "2026-11-02",
+  "version": "working copy",
+  "status": "Draft",
+  "classification": "Highly Confidential",
+  "tags": [
+   "directory",
+   "salaries",
+   "PeopleHive export",
+   "reward",
+   "oversharing"
+  ],
+  "summary": "Working copy of the colleague directory exported from PeopleHive for reward benchmarking. Contains every colleague's salary, but was saved in the Reward & Benefits library, which inherits the People & Culture site's 'Everyone' sharing - the Copilot oversharing example.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "PeopleHive export 14/09/2026 for the reward benchmarking project - WORKING COPY.",
+     "Contains salary data. Highly Confidential. Do not forward or copy.",
+     "Ruth / Liam: delete when the benchmark is signed off.",
+     "copilot_pilot = 1 means the colleague has a Copilot pilot licence."
+    ]
+   },
+   {
+    "name": "Directory",
+    "sql": "SELECT employee_id AS \"Employee ID\", full_name AS Name, job_title AS \"Job title\", department AS Department, COALESCE(hotel_name, 'Support office') AS Hotel, location AS Location, manager_id AS Manager, start_date AS \"Start date\", email AS Email, employment_type AS \"Employment type\", fte AS FTE, salary_gbp AS Salary, copilot_pilot AS \"Copilot pilot\" FROM employees ORDER BY department, full_name",
+    "format": {
+     "Salary": "gbp",
+     "Start date": "date"
+    }
+   },
+   {
+    "name": "Summary",
+    "sql": "SELECT department AS Department, COUNT(*) AS Colleagues, ROUND(AVG(salary_gbp)) AS \"Average salary\", MIN(salary_gbp) AS \"Lowest\", MAX(salary_gbp) AS \"Highest\", SUM(copilot_pilot) AS \"Copilot pilot\" FROM employees GROUP BY department ORDER BY 2 DESC",
+    "format": {
+     "Average salary": "gbp",
+     "Lowest": "gbp",
+     "Highest": "gbp"
+    },
+    "totals": [
+     "Colleagues",
+     "Copilot pilot"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ppl-learning-calendar",
+  "type": "xlsx",
+  "title": "Learning & Development Calendar 2027",
+  "site": "people",
+  "library": "Learning & Development",
+  "folder": "2027",
+  "category": "Plan",
+  "author": "P035",
+  "owner": "P035",
+  "created": "2026-10-19",
+  "modified": "2026-11-24",
+  "version": "0.9",
+  "status": "Draft",
+  "classification": "Internal",
+  "tags": [
+   "learning",
+   "training calendar",
+   "Copilot",
+   "food safety",
+   "Bloom Leaders",
+   "2027"
+  ],
+  "summary": "Draft 2027 calendar of central learning and development sessions: Copilot training, food safety and allergens, fire marshals, service recovery, leadership programme and manager skills.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Draft 2027 L&D calendar - dates may move until the GM conference.",
+     "Book through PeopleHive Learn. Capacity 0 = e-learning (unlimited).",
+     "Mandatory: allergen refresher (all food handlers) by 31/01/2027; data protection & PCI essentials by 30/04/2027."
+    ]
+   },
+   {
+    "name": "Calendar",
+    "columns": [
+     "Course ID",
+     "Course",
+     "Audience",
+     "Format",
+     "Date",
+     "Duration",
+     "Location",
+     "Capacity",
+     "Lead / provider"
+    ],
+    "rows": [
+     [
+      "LD-2701",
+      "Copilot Essentials",
+      "All Copilot licence holders",
+      "Teams (live)",
+      "12/01/2027",
+      "1.5 hrs",
+      "Online",
+      40,
+      "Liam O'Sullivan"
+     ],
+     [
+      "LD-2702",
+      "Copilot for hotel managers: prompts that work",
+      "GMs, heads of department",
+      "Teams (live)",
+      "19/01/2027",
+      "2 hrs",
+      "Online",
+      30,
+      "Liam O'Sullivan"
+     ],
+     [
+      "LD-2703",
+      "Allergen awareness and PPDS labelling refresher",
+      "All food handlers",
+      "E-learning + hotel huddle",
+      "05/01/2027",
+      "1 hr",
+      "SafeServe",
+      0,
+      "Nadia Karim"
+     ],
+     [
+      "LD-2704",
+      "Level 3 Food Safety (supervisors)",
+      "Kitchen supervisors",
+      "Classroom",
+      "26/01/2027",
+      "3 days",
+      "Manchester Support Centre",
+      12,
+      "Checkwise Food Safety Ltd"
+     ],
+     [
+      "LD-2705",
+      "Fire marshal training",
+      "Nominated fire marshals",
+      "Classroom",
+      "02/02/2027",
+      "1 day",
+      "Marrigold London Bankside",
+      16,
+      "Kieran Walsh"
+     ],
+     [
+      "LD-2706",
+      "Fire marshal training",
+      "Nominated fire marshals",
+      "Classroom",
+      "04/02/2027",
+      "1 day",
+      "Marrigold Glasgow Clyde",
+      16,
+      "Kieran Walsh"
+     ],
+     [
+      "LD-2707",
+      "Service recovery: LEARN in practice",
+      "Front office, guest relations",
+      "Classroom",
+      "09/02/2027",
+      "1 day",
+      "Marrigold Manchester Piccadilly",
+      18,
+      "Zoe Adeyemi"
+     ],
+     [
+      "LD-2708",
+      "Writing resolution letters",
+      "Guest relations, duty managers",
+      "Teams (live)",
+      "11/02/2027",
+      "1.5 hrs",
+      "Online",
+      25,
+      "Zoe Adeyemi"
+     ],
+     [
+      "LD-2709",
+      "Bloom Leaders programme - cohort 4 launch",
+      "Aspiring heads of department",
+      "Residential",
+      "23/02/2027",
+      "2 days",
+      "Marrigold Birmingham Brindleyplace",
+      14,
+      "Liam O'Sullivan"
+     ],
+     [
+      "LD-2710",
+      "Revenue fundamentals for GMs",
+      "New GMs and hotel managers",
+      "Teams (live)",
+      "02/03/2027",
+      "3 hrs",
+      "Online",
+      20,
+      "Hannah Okoro"
+     ],
+     [
+      "LD-2711",
+      "YieldPilot for revenue managers",
+      "Revenue team",
+      "Classroom",
+      "04/03/2027",
+      "1 day",
+      "Manchester Support Centre",
+      10,
+      "Elena Petrova"
+     ],
+     [
+      "LD-2712",
+      "Managing absence well",
+      "Line managers",
+      "Teams (live)",
+      "09/03/2027",
+      "2 hrs",
+      "Online",
+      30,
+      "Ruth Kowalczyk"
+     ],
+     [
+      "LD-2713",
+      "Handling flexible working requests",
+      "Line managers",
+      "Teams (live)",
+      "16/03/2027",
+      "1.5 hrs",
+      "Online",
+      30,
+      "Ruth Kowalczyk"
+     ],
+     [
+      "LD-2714",
+      "Mental health first aid",
+      "Volunteers",
+      "Classroom",
+      "23/03/2027",
+      "2 days",
+      "Marrigold Dublin Docklands",
+      16,
+      "Haven Assist"
+     ],
+     [
+      "LD-2715",
+      "Events sales masterclass",
+      "Sales and events teams",
+      "Classroom",
+      "13/04/2027",
+      "1 day",
+      "Marrigold London Bankside",
+      20,
+      "Charlotte Beaumont"
+     ],
+     [
+      "LD-2716",
+      "Brand standards: audit-ready every day",
+      "Heads of housekeeping, front office managers",
+      "Classroom",
+      "20/04/2027",
+      "1 day",
+      "Marrigold Leeds City",
+      18,
+      "Grace Mwangi"
+     ],
+     [
+      "LD-2717",
+      "Data protection and card data (PCI) essentials",
+      "All colleagues",
+      "E-learning",
+      "01/04/2027",
+      "45 mins",
+      "PeopleHive Learn",
+      0,
+      "Aditi Sharma"
+     ],
+     [
+      "LD-2718",
+      "Bloom Leaders programme - cohort 4 module 2",
+      "Cohort 4",
+      "Residential",
+      "18/05/2027",
+      "2 days",
+      "Marrigold Edinburgh Haymarket",
+      14,
+      "Liam O'Sullivan"
+     ],
+     [
+      "LD-2719",
+      "Apprentice induction day",
+      "New apprentices",
+      "Classroom",
+      "07/09/2027",
+      "1 day",
+      "Marrigold Manchester Piccadilly",
+      24,
+      "Liam O'Sullivan"
+     ],
+     [
+      "LD-2720",
+      "GM conference learning sessions",
+      "General managers",
+      "Conference",
+      "20/01/2027",
+      "1 day",
+      "Marrigold Birmingham Brindleyplace",
+      40,
+      "Siobhan Gallagher"
+     ],
+     [
+      "LD-2721",
+      "Unconscious bias in recruitment",
+      "Hiring managers",
+      "Teams (live)",
+      "08/06/2027",
+      "1.5 hrs",
+      "Online",
+      30,
+      "Liam O'Sullivan"
+     ],
+     [
+      "LD-2722",
+      "Manual handling train-the-trainer",
+      "Housekeeping and F&B supervisors",
+      "Classroom",
+      "15/06/2027",
+      "1 day",
+      "Calendula Birmingham Jewellery Quarter",
+      12,
+      "Kieran Walsh"
+     ],
+     [
+      "LD-2723",
+      "Copilot champions network quarterly",
+      "Copilot champions",
+      "Teams (live)",
+      "06/04/2027",
+      "1 hr",
+      "Online",
+      25,
+      "Liam O'Sullivan"
+     ],
+     [
+      "LD-2724",
+      "Festive readiness briefing",
+      "Hotel managers, events managers",
+      "Teams (live)",
+      "05/10/2027",
+      "1 hr",
+      "Online",
+      60,
+      "Owen Pritchard"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ppl-copilot-training-plan",
+  "type": "docx",
+  "title": "Copilot Pilot Training Plan",
+  "site": "people",
+  "library": "Learning & Development",
+  "category": "Plan",
+  "author": "P035",
+  "owner": "P005",
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "This plan sets out how we will train the colleagues in the Microsoft 365 Copilot pilot so that they use it confidently, safely and in ways that save time in their real work. It will be reviewed at the Copilot pilot review on 10 December 2026, together with the technology team's governance report."
+   },
+   {
+    "h1": "2. Who is in the pilot"
+   },
+   {
+    "p": "The pilot has 60 licences. {{fact:ppl_copilot_pilot_flagged}} colleagues are currently flagged as pilot users in PeopleHive. The pilot covers the executive team, revenue and reservations, sales and events, guest relations, finance, people and a group of general managers and heads of department in managed hotels.",
+    "comment": {
+     "by": "P038",
+     "text": "Please don't quote the PeopleHive export in the Reward & Benefits library as the source for this - that file is being removed. Use the licence report from the admin centre."
+    }
+   },
+   {
+    "h1": "3. Learning path"
+   },
+   {
+    "table": {
+     "columns": [
+      "Step",
+      "Session",
+      "Format",
+      "When",
+      "Mandatory?"
+     ],
+     "rows": [
+      [
+       "1",
+       "Copilot Essentials: what it is, what it can see, how to prompt",
+       "90-min live Teams session",
+       "Before licence is assigned",
+       "Yes"
+      ],
+      [
+       "2",
+       "Safe use: sensitivity labels, card data, guest health information",
+       "30-min e-learning",
+       "Week 1",
+       "Yes"
+      ],
+      [
+       "3",
+       "Copilot in Outlook and Teams: inbox, meetings, recaps",
+       "60-min live",
+       "Week 2",
+       "Yes"
+      ],
+      [
+       "4",
+       "Role clinics: revenue, sales, guest relations, hotel managers",
+       "60-min live, per role",
+       "Weeks 3-4",
+       "Recommended"
+      ],
+      [
+       "5",
+       "Copilot in Excel and Word for reports",
+       "60-min live",
+       "Week 4",
+       "Recommended"
+      ],
+      [
+       "6",
+       "Champions drop-in",
+       "Weekly 30 mins",
+       "Ongoing",
+       "Optional"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "4. Safe-use rules we will teach"
+   },
+   {
+    "bullets": [
+     "Copilot can only see what you can already open. If it shows you something you shouldn't see, stop, don't share it, and report it to the service desk.",
+     "Never paste card numbers, passport numbers or guest health details into a prompt.",
+     "Check every number Copilot gives you against the source before you send it to a guest, owner or client.",
+     "Don't use Copilot to draft replies on legal claims, insurance matters or media enquiries.",
+     "Label documents correctly: Highly Confidential files are not used by Copilot for colleagues who don't have access."
+    ],
+    "comment": [
+     {
+      "by": "P007",
+      "text": "Add a line about the oversharing review: we are fixing site permissions before the pilot review, and users should expect some files to 'disappear' from search."
+     },
+     {
+      "by": "P005",
+      "text": "After the salary file incident I'd like this section moved to the top of the plan and covered in Essentials, not just the e-learning."
+     }
+    ]
+   },
+   {
+    "h1": "5. Champions network"
+   },
+   {
+    "p": "We will appoint one Copilot champion in each pilot team (about 10 people). Champions get an extra two-hour session, a Teams channel and a monthly call with the technology team. They collect good prompts for the shared prompt library and flag problems early."
+   },
+   {
+    "h1": "6. Measuring success"
+   },
+   {
+    "numbered": [
+     "Licence activation: 100% of pilot users complete Essentials before their licence is assigned.",
+     "Usage: at least 70% of pilot users active weekly by week 6 (Copilot usage report).",
+     "Time saved: self-reported in a 5-question survey at week 6 (target: one hour a week or more for 60% of users).",
+     "Safety: every reported oversharing incident logged and closed within 5 working days."
+    ],
+    "comment": {
+     "by": "P038",
+     "text": "Target 4 needs an owner. Suggest Information Security, with HR copied for anything involving personal data."
+    }
+   },
+   {
+    "h1": "7. Timeline"
+   },
+   {
+    "table": {
+     "columns": [
+      "Date",
+      "Milestone"
+     ],
+     "rows": [
+      [
+       "02/11/2026",
+       "Pilot starts (wave 1, 30 users)"
+      ],
+      [
+       "16/11/2026",
+       "Wave 2 (remaining users)"
+      ],
+      [
+       "10/12/2026",
+       "Pilot review: adoption, safety, governance"
+      ],
+      [
+       "12/01/2027",
+       "Copilot Essentials in the 2027 L&D calendar for any extension"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Owner: {{person:P035}}, Talent & Learning Manager."
+   }
+  ],
+  "modified_by": "P035",
+  "folder": "Copilot pilot",
+  "created": "2026-10-05",
+  "modified": "2026-11-25",
+  "version": "0.4",
+  "status": "Draft",
+  "classification": "Internal",
+  "review_date": "2026-12-10",
+  "tags": [
+   "Copilot",
+   "pilot",
+   "training",
+   "champions",
+   "responsible use",
+   "oversharing"
+  ],
+  "summary": "Draft training plan for the Microsoft 365 Copilot pilot: who is in it, the learning path, champions, safe-use rules and how adoption will be measured before the 10/12/2026 pilot review. Contains open review comments."
+ },
+ {
+  "id": "ppl-wellbeing-guide",
+  "type": "docx",
+  "title": "Wellbeing & EAP Guide",
+  "site": "people",
+  "library": "Wellbeing",
+  "category": "Guide",
+  "author": "P034",
+  "owner": "P005",
+  "blocks": [
+   {
+    "h1": "Looking after you"
+   },
+   {
+    "p": "Hotel work is rewarding, but it can be physically and emotionally demanding: early starts, late finishes, difficult guests and busy seasons. This guide tells you what support is available and how to get it. Everything here is free and confidential."
+   },
+   {
+    "h1": "1. Haven Assist - our employee assistance programme"
+   },
+   {
+    "bullets": [
+     "24 hours a day, 365 days a year, by phone, web chat or app, for colleagues and anyone in their household aged 16+.",
+     "Up to six sessions of short-term counselling per issue, by phone, video or face to face.",
+     "Legal and money advice, debt support, and help finding childcare or elder care.",
+     "Available in English, Polish, Romanian, Spanish, Portuguese and Irish, with interpreters for other languages.",
+     "Completely confidential - we receive only anonymous usage numbers."
+    ]
+   },
+   {
+    "callout": "Haven Assist: 0800 029 4417 (UK) / 1800 806 218 (Ireland). Or scan the QR code on the colleague noticeboard.",
+    "title": "Call any time"
+   },
+   {
+    "h1": "2. Mental health first aiders"
+   },
+   {
+    "p": "Every managed hotel has at least two trained mental health first aiders, and the support offices have six. Their names are on the colleague noticeboard and in the People & Culture site. They can listen, help you think about next steps and point you to professional help. They are not counsellors."
+   },
+   {
+    "h1": "3. Financial wellbeing"
+   },
+   {
+    "bullets": [
+     "Earned wage access: draw up to 40% of the pay you have already earned this month through the PeopleHive app, with no fee (limited to two draws a month).",
+     "Hardship fund: one-off grants of up to £500 for colleagues facing an emergency; apply through your Hotel People Manager - decisions within 48 hours.",
+     "Free money guidance webinars every quarter."
+    ]
+   },
+   {
+    "h1": "4. Getting home safely"
+   },
+   {
+    "p": "If your shift ends after 23:00, or before public transport starts, the hotel will book and pay for a taxi home within 15 miles. Night managers must make sure no colleague waits alone outside the hotel."
+   },
+   {
+    "h1": "5. Menopause, health and carers"
+   },
+   {
+    "bullets": [
+     "Menopause: lighter-weight uniform options, access to a quiet room and a cold drink, and flexible start times on request. Managers' guidance is on the People & Culture site.",
+     "Long-term conditions: speak to your manager or HR about reasonable adjustments; we use occupational health (Medilink OH) for advice.",
+     "Carers: up to one week of unpaid carer's leave a year from day one (UK), plus flexible working - see the Flexible Working Policy."
+    ]
+   },
+   {
+    "h1": "6. If you are struggling right now"
+   },
+   {
+    "p": "If you feel unsafe or are thinking about harming yourself, please call 999 (or 112 in Ireland) or go to A&E. You can also call Haven Assist at any time to speak to a counsellor straight away."
+   }
+  ],
+  "approved_by": "P005",
+  "folder": "Guides",
+  "created": "2025-01-20",
+  "modified": "2026-06-10",
+  "version": "2.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "review_date": "2027-06-30",
+  "tags": [
+   "wellbeing",
+   "EAP",
+   "mental health",
+   "financial wellbeing",
+   "late shifts",
+   "menopause"
+  ],
+  "summary": "Where colleagues can get help: the Haven Assist employee assistance programme, mental health first aiders, financial wellbeing, safe travel after late shifts, menopause and carers' support."
+ },
+ {
+  "id": "ppl-absence-policy",
+  "type": "docx",
+  "title": "Absence Management Policy",
+  "site": "people",
+  "library": "HR Policies",
+  "category": "Policy",
+  "author": "P034",
+  "owner": "P005",
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "We want to support colleagues who are unwell and help them return when they are ready, while making sure hotels can plan their rotas. This policy applies to employees of Marrigold Hotels UK Ltd in the UK and Ireland."
+   },
+   {
+    "h1": "2. Reporting absence"
+   },
+   {
+    "numbered": [
+     "Phone your line manager (or the duty manager if your manager is not on shift) before your shift starts - at least **two hours before** an early shift (starting before 08:00). Text messages and social media are not accepted unless you are unable to speak.",
+     "Say why you are absent and when you expect to return.",
+     "Keep in touch daily for the first three days unless your manager agrees otherwise.",
+     "Days 1-7: complete a self-certification form in PeopleHive when you return.",
+     "From day 8: provide a fit note from a doctor or other healthcare professional (UK) or a medical certificate (Ireland)."
+    ]
+   },
+   {
+    "h1": "3. Food handlers"
+   },
+   {
+    "callout": "If you work with food and have diarrhoea or vomiting, you must not come to work until you have been free of symptoms for **48 hours**. Tell your manager what your symptoms are so they can protect guests and colleagues.",
+    "title": "48-hour rule"
+   },
+   {
+    "h1": "4. Sick pay"
+   },
+   {
+    "table": {
+     "columns": [
+      "Length of service",
+      "Company sick pay (full pay, including SSP) in any rolling 12 months"
+     ],
+     "rows": [
+      [
+       "Under 6 months",
+       "Statutory sick pay only"
+      ],
+      [
+       "6 months - 2 years",
+       "1 week"
+      ],
+      [
+       "2 - 5 years",
+       "4 weeks"
+      ],
+      [
+       "5 years +",
+       "8 weeks"
+      ]
+     ]
+    }
+   },
+   {
+    "bullets": [
+     "UK: Statutory Sick Pay (SSP) is paid from the first day of absence from April 2026.",
+     "Ireland: statutory sick leave under the Sick Leave Act 2022 (paid at 70% of normal pay up to the daily cap) for the number of days in force, then company sick pay as above.",
+     "Company sick pay is discretionary and may be withheld if the reporting rules are not followed."
+    ]
+   },
+   {
+    "h1": "5. Return-to-work meetings"
+   },
+   {
+    "p": "After every absence your manager will hold a short, private return-to-work meeting on your first shift back. It is a chance to check you are well enough, agree any adjustments and update your record. It is not a disciplinary meeting."
+   },
+   {
+    "h1": "6. Trigger points"
+   },
+   {
+    "p": "We use the Bradford Factor (S x S x D, where S is the number of separate absences and D the total days, over a rolling 52 weeks) to prompt a conversation, not to punish. Absences related to disability, pregnancy or industrial injury are recorded separately and excluded."
+   },
+   {
+    "table": {
+     "columns": [
+      "Score",
+      "Action"
+     ],
+     "rows": [
+      [
+       "50+",
+       "Informal conversation with line manager"
+      ],
+      [
+       "125+",
+       "Formal stage 1 review meeting (HR advised)"
+      ],
+      [
+       "200+",
+       "Formal stage 2 review; possible final written improvement notice"
+      ],
+      [
+       "400+",
+       "Stage 3 - capability hearing"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "7. Long-term absence"
+   },
+   {
+    "p": "Absence of four weeks or more is long-term. Your manager and HR will agree a keeping-in-touch plan, refer you to occupational health with your consent and consider adjustments, phased returns or alternative roles."
+   },
+   {
+    "h1": "8. Other leave"
+   },
+   {
+    "p": "Holidays, family leave, bereavement, carer's leave, jury service and time off for dependants are covered by their own policies. If you are absent for one of these reasons, it is not sickness absence."
+   }
+  ],
+  "approved_by": "P005",
+  "folder": "Policies",
+  "created": "2021-04-12",
+  "modified": "2026-04-06",
+  "version": "4.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "review_date": "2027-04-30",
+  "tags": [
+   "absence",
+   "sickness",
+   "SSP",
+   "sick pay",
+   "return to work",
+   "food handlers"
+  ],
+  "summary": "How to report absence, sick pay (statutory and company), return-to-work meetings, trigger points, long-term absence and the 48-hour rule for food handlers.",
+  "version_history": [
+   {
+    "version": "3.0",
+    "date": "2023-02-01",
+    "by": "P034",
+    "change": "Trigger points simplified."
+   },
+   {
+    "version": "4.0",
+    "date": "2026-04-06",
+    "by": "P034",
+    "change": "Statutory Sick Pay from the first day of absence from April 2026; Irish statutory sick leave section."
+   }
+  ]
+ },
+ {
+  "id": "ppl-flexible-working-v1",
+  "type": "docx",
+  "title": "Flexible Working Policy (v1)",
+  "site": "people",
+  "library": "HR Policies",
+  "category": "Policy",
+  "author": "P034",
+  "owner": "P005",
+  "blocks": [
+   {
+    "callout": "This version was superseded on 06/04/2024. Use the current Flexible Working Policy (v2).",
+    "title": "Superseded"
+   },
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "This policy explains how employees can ask to change their working pattern and how those requests are handled. It reflects the statutory right to request flexible working under the Employment Rights Act 1996 and the Flexible Working Regulations 2014."
+   },
+   {
+    "p": "We support flexible working wherever the hotel or team can make it work. Hotels operate 24 hours a day, so not every pattern is possible in every role, but every request will be considered seriously and fairly."
+   },
+   {
+    "h1": "2. Scope"
+   },
+   {
+    "p": "This policy applies to employees of Marrigold Hotels UK Ltd in managed and leased hotels and the support offices in Great Britain and Northern Ireland. Employees in Ireland should read section 11. Agency workers are not covered."
+   },
+   {
+    "h1": "3. Who can apply"
+   },
+   {
+    "p": "You can make a statutory request if you have at least **26 weeks' continuous service** and have not made another statutory request in the last 12 months."
+   },
+   {
+    "h1": "4. Types of flexible working"
+   },
+   {
+    "bullets": [
+     "Changes to hours (for example part-time, fewer shifts a week).",
+     "Changes to times (for example later starts, no late shifts, fixed shift patterns).",
+     "Changes to place of work (support office roles only - hybrid or home working).",
+     "Compressed hours, annualised hours, job sharing and term-time working."
+    ]
+   },
+   {
+    "h1": "5. Making a request"
+   },
+   {
+    "p": "Apply in writing using the Flexible Working Request form in PeopleHive. Your request must include:"
+   },
+   {
+    "bullets": [
+     "The date of your request and the change you are asking for.",
+     "The date you would like the change to start.",
+     "**What effect, if any, you think the change would have on the hotel or team, and how that effect could be dealt with.**",
+     "Whether you have made a previous request and when.",
+     "Whether the request is related to the Equality Act 2010 (for example a reasonable adjustment for a disability)."
+    ]
+   },
+   {
+    "h1": "6. How we consider a request"
+   },
+   {
+    "numbered": [
+     "Your manager will arrange a meeting with you within 28 days of receiving your request. You may bring a colleague.",
+     "Your manager will consider the request with the HR Business Partner, weighing the benefits to you against any adverse business impact.",
+     "We will tell you the decision in writing.",
+     "The whole process, including any appeal, must be completed **within three months** of the request unless you agree to an extension."
+    ]
+   },
+   {
+    "h1": "7. Reasons for refusal"
+   },
+   {
+    "p": "A request can only be refused for one or more of the eight business reasons set out in law:"
+   },
+   {
+    "numbered": [
+     "The burden of additional costs.",
+     "A detrimental effect on the ability to meet customer (guest) demand.",
+     "Inability to reorganise work among existing staff.",
+     "Inability to recruit additional staff.",
+     "A detrimental impact on quality.",
+     "A detrimental impact on performance.",
+     "Insufficient work during the periods the employee proposes to work.",
+     "Planned structural changes."
+    ]
+   },
+   {
+    "h1": "8. Appeals"
+   },
+   {
+    "p": "If your request is refused you may appeal in writing within 14 days of the decision. The appeal will be heard by a manager not involved in the original decision."
+   },
+   {
+    "h1": "9. Trial periods"
+   },
+   {
+    "p": "Where it is not clear whether a pattern will work, we may agree a trial period of up to three months. A trial is a temporary change; at the end we will confirm the permanent arrangement in writing or return to the previous pattern."
+   },
+   {
+    "h1": "10. Hotel operational considerations"
+   },
+   {
+    "p": "Managers should consider rota cover, guest demand and fairness to colleagues. Requests from several colleagues for the same pattern (for example weekends off) are considered in the order received."
+   },
+   {
+    "h1": "11. Ireland"
+   },
+   {
+    "p": "Employees in Ireland may request parental or force majeure leave under Irish law. Flexible working requests are handled informally by the hotel."
+   },
+   {
+    "h1": "12. Records"
+   },
+   {
+    "p": "Requests, meeting notes and decisions are kept in PeopleHive for the duration of employment plus six years. Agreed changes are permanent changes to your contract unless agreed as a trial."
+   }
+  ],
+  "approved_by": "P005",
+  "folder": "Policies/Superseded",
+  "filename": "Flexible Working Policy v1 (superseded)",
+  "created": "2022-02-14",
+  "modified": "2022-02-14",
+  "version": "3.0",
+  "status": "Superseded",
+  "classification": "Internal",
+  "review_date": "2024-04-06",
+  "tags": [
+   "flexible working",
+   "superseded",
+   "26 weeks",
+   "statutory request"
+  ],
+  "summary": "SUPERSEDED version of the Flexible Working Policy (2022): 26 weeks' service required, one request in 12 months, employee must explain the business impact, three-month decision period.",
+  "version_history": [
+   {
+    "version": "3.0",
+    "date": "2022-02-14",
+    "by": "P034",
+    "change": "Hybrid working for support offices added."
+   }
+  ]
+ },
+ {
+  "id": "ppl-flexible-working-v2",
+  "type": "docx",
+  "title": "Flexible Working Policy (v2)",
+  "site": "people",
+  "library": "HR Policies",
+  "category": "Policy",
+  "author": "P034",
+  "owner": "P005",
+  "blocks": [
+   {
+    "h1": "1. Purpose"
+   },
+   {
+    "p": "This policy explains how employees can ask to change their working pattern and how those requests are handled. It reflects the statutory right to request flexible working as changed by the Employment Relations (Flexible Working) Act 2023 and the Flexible Working (Amendment) Regulations 2023, in force from 6 April 2024, and the Acas Code of Practice."
+   },
+   {
+    "p": "We support flexible working wherever the hotel or team can make it work. Hotels operate 24 hours a day, so not every pattern is possible in every role, but every request will be considered seriously and fairly."
+   },
+   {
+    "h1": "2. Scope"
+   },
+   {
+    "p": "This policy applies to employees of Marrigold Hotels UK Ltd in managed and leased hotels and the support offices in Great Britain and Northern Ireland. Employees in Ireland should read section 11. Agency workers are not covered."
+   },
+   {
+    "h1": "3. Who can apply"
+   },
+   {
+    "p": "You can make a statutory request **from your first day of employment**. There is no qualifying period. You may make **up to two statutory requests in any 12-month period**, but you cannot make a new request while a previous one is still being considered."
+   },
+   {
+    "h1": "4. Types of flexible working"
+   },
+   {
+    "bullets": [
+     "Changes to hours (for example part-time, fewer shifts a week).",
+     "Changes to times (for example later starts, no late shifts, fixed shift patterns).",
+     "Changes to place of work (support office roles only - hybrid or home working).",
+     "Compressed hours, annualised hours, job sharing and term-time working."
+    ]
+   },
+   {
+    "table": {
+     "columns": [
+      "Role",
+      "Examples that have worked at Marrigold"
+     ],
+     "rows": [
+      [
+       "Room attendant",
+       "Term-time contract at Marrigold Glasgow Clyde; 09:30 start to fit the school run"
+      ],
+      [
+       "Front office",
+       "Fixed early shifts only; four longer shifts instead of five"
+      ],
+      [
+       "Chef",
+       "No split shifts; three-day week for a sous chef returning from parental leave"
+      ],
+      [
+       "Support office",
+       "Hybrid: three days in the Manchester Support Centre, two at home; compressed nine-day fortnight"
+      ],
+      [
+       "Head of department",
+       "Job share of Head of Housekeeping at The Aldermoor Bath"
+      ]
+     ],
+     "caption": "Examples (2024-2026)"
+    }
+   },
+   {
+    "h1": "5. Making a request"
+   },
+   {
+    "p": "Apply in writing using the Flexible Working Request form in PeopleHive. Your request must include:"
+   },
+   {
+    "bullets": [
+     "The date of your request and the change you are asking for.",
+     "The date you would like the change to start.",
+     "Whether you have made a previous request in the last 12 months and when.",
+     "Whether the request is related to the Equality Act 2010 (for example a reasonable adjustment for a disability).",
+     "You do **not** need to explain what effect the change would have on the business - that is for your manager to consider."
+    ]
+   },
+   {
+    "h1": "6. How we consider a request"
+   },
+   {
+    "numbered": [
+     "Your manager will **consult you** before making any decision to refuse. In practice this means a meeting (in person or on Teams) within 14 days of your request. You may bring a colleague.",
+     "Your manager will consider the request with the HR Business Partner, looking at alternatives if the exact pattern you asked for is not possible (for example a trial, or a different start time).",
+     "We will tell you the decision in writing, with reasons if it is refused.",
+     "The whole process, including any appeal, must be completed **within two months** of the request unless you agree to an extension."
+    ]
+   },
+   {
+    "h1": "7. Reasons for refusal"
+   },
+   {
+    "p": "A request can only be refused for one or more of the eight business reasons set out in law:"
+   },
+   {
+    "numbered": [
+     "The burden of additional costs.",
+     "A detrimental effect on the ability to meet customer (guest) demand.",
+     "Inability to reorganise work among existing staff.",
+     "Inability to recruit additional staff.",
+     "A detrimental impact on quality.",
+     "A detrimental impact on performance.",
+     "Insufficient work during the periods the employee proposes to work.",
+     "Planned structural changes."
+    ]
+   },
+   {
+    "h1": "8. Appeals"
+   },
+   {
+    "p": "If your request is refused you may appeal in writing within 14 days of the decision. The appeal will be heard by a manager not involved in the original decision, and the appeal outcome must still be given within the two-month decision period."
+   },
+   {
+    "h1": "9. Trial periods"
+   },
+   {
+    "p": "Where it is not clear whether a pattern will work, we may agree a trial period of up to three months. A trial is a temporary change; at the end we will confirm the permanent arrangement in writing or return to the previous pattern."
+   },
+   {
+    "h1": "10. Hotel operational considerations"
+   },
+   {
+    "p": "Managers should consider rota cover, guest demand and fairness to colleagues. Where several colleagues ask for the same pattern (for example weekends off), managers should talk to the team about a fair rotation rather than simply deciding in the order received. RotaRight can hold fixed availability patterns, so an agreed arrangement should be set up there the same week."
+   },
+   {
+    "h1": "11. Ireland"
+   },
+   {
+    "p": "Employees in Ireland may request flexible working (parents of children under 12 and carers) and remote working (all employees) under the Work Life Balance and Miscellaneous Provisions Act 2023 and the Workplace Relations Commission Code of Practice. Requests must be answered within four weeks (extendable to eight). The HR Business Partner will advise."
+   },
+   {
+    "h1": "12. Records"
+   },
+   {
+    "p": "Requests, meeting notes and decisions are kept in PeopleHive for the duration of employment plus six years. Agreed changes are permanent changes to your contract unless agreed as a trial."
+   }
+  ],
+  "approved_by": "P005",
+  "folder": "Policies",
+  "filename": "Flexible Working Policy v2",
+  "created": "2024-03-18",
+  "modified": "2026-06-01",
+  "version": "4.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "review_date": "2027-06-01",
+  "tags": [
+   "flexible working",
+   "day-one right",
+   "two requests",
+   "two months",
+   "consultation",
+   "Ireland"
+  ],
+  "summary": "Current Flexible Working Policy: a day-one right to request, up to two requests in 12 months, decisions (including appeal) within two months, consultation before any refusal, and hotel examples. Effective 06/04/2024; re-issued 01/06/2026.",
+  "version_history": [
+   {
+    "version": "3.0",
+    "date": "2022-02-14",
+    "by": "P034",
+    "change": "Previous version (superseded)."
+   },
+   {
+    "version": "4.0",
+    "date": "2024-04-06",
+    "by": "P034",
+    "change": "Day-one right, two requests a year, two-month decision period, consultation before refusal (Employment Relations (Flexible Working) Act 2023)."
+   },
+   {
+    "version": "4.0 (re-issued)",
+    "date": "2026-06-01",
+    "by": "P034",
+    "change": "Hotel examples, RotaRight set-up and Irish Work Life Balance Act section added; no change to the rules."
+   }
+  ]
+ },
+ {
+  "id": "ppl-gm-job-description",
+  "type": "docx",
+  "title": "Job Description: General Manager (Managed Hotels)",
+  "site": "people",
+  "library": "Recruitment",
+  "category": "Job Description",
+  "author": "P035",
+  "owner": "P005",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Job title",
+      "General Manager"
+     ],
+     [
+      "Reports to",
+      "Area Director of Operations"
+     ],
+     [
+      "Location",
+      "One managed hotel (see advert)"
+     ],
+     [
+      "Direct reports",
+      "Hotel Manager, heads of department (typically 6-9)"
+     ],
+     [
+      "Pay band",
+      "Band G1-G3 depending on hotel size and tier, plus bonus up to 30%"
+     ]
+    ]
+   },
+   {
+    "h1": "1. Purpose of the role"
+   },
+   {
+    "p": "The General Manager leads the hotel on behalf of the owner and {{company.fictional_name}}. They are accountable for the guest experience, the hotel's people, its financial performance and the owner relationship, and for keeping the hotel safe and compliant with brand standards."
+   },
+   {
+    "h1": "2. Key accountabilities"
+   },
+   {
+    "numbered": [
+     "**Guests**: deliver the brand standards for the hotel's brand every day; own service recovery and respond personally to serious complaints within 24 hours.",
+     "**People**: recruit, develop and keep a strong team; hold monthly one-to-ones with every head of department; make sure every colleague completes mandatory training.",
+     "**Commercial performance**: deliver the annual budget for rooms, food and beverage and events; work with the cluster revenue manager on pricing and with sales on key accounts.",
+     "**Owner relations**: present the monthly owner report and meet the owner's asset manager at least quarterly with the Head of Owner Relations.",
+     "**Safety and compliance**: be the accountable person for fire safety, food safety, licensing (as designated premises supervisor where required), health and safety and data protection in the hotel.",
+     "**Suppliers and contractors**: manage outsourced services (for example housekeeping, security, linen) against their contract KPIs and escalate failures early."
+    ],
+    "comment": {
+     "by": "P003",
+     "text": "Accountability 6 is new and important after Leeds. Can we make it explicit that the GM remains accountable for standards even where the service is outsourced?"
+    }
+   },
+   {
+    "h1": "3. Key performance indicators"
+   },
+   {
+    "table": {
+     "columns": [
+      "KPI",
+      "Target"
+     ],
+     "rows": [
+      [
+       "RevPAR index (RGI)",
+       "100 or above; 105+ by 2030 (Full Bloom 2030)"
+      ],
+      [
+       "GOP vs budget",
+       "At or above budget"
+      ],
+      [
+       "Guest satisfaction (GuestPulse)",
+       "85 or above"
+      ],
+      [
+       "Brand audit",
+       "Pass (85+), no critical failures"
+      ],
+      [
+       "Food hygiene rating",
+       "5 (FHRS) / Pass (FHIS)"
+      ],
+      [
+       "Colleague engagement",
+       "Above company average"
+      ],
+      [
+       "Guest cases resolved within 7 days",
+       "90%+"
+      ]
+     ]
+    },
+    "comment": [
+     {
+      "by": "P016",
+      "text": "Engagement 'above company average' means half our GMs fail it by definition. Suggest a fixed score (e.g. 70) instead."
+     },
+     {
+      "by": "P003",
+      "text": "Agree with Sophie. Also add 'agency and contract labour within budget' - we have no labour KPI at all."
+     }
+    ]
+   },
+   {
+    "h1": "4. Person specification"
+   },
+   {
+    "h2": "Essential"
+   },
+   {
+    "bullets": [
+     "At least three years as a GM or hotel manager in a full-service or upscale hotel.",
+     "Proven P&L ownership and budget delivery.",
+     "Experience of working with owners, asset managers or franchisees.",
+     "Personal licence holder (or willing to obtain within three months).",
+     "Level 3 food safety and IOSH Managing Safely (or willing to obtain)."
+    ]
+   },
+   {
+    "h2": "Desirable"
+   },
+   {
+    "bullets": [
+     "Experience of a brand conversion or major refurbishment.",
+     "Pre-opening experience.",
+     "A second language."
+    ]
+   },
+   {
+    "h1": "5. What we offer"
+   },
+   {
+    "bullets": [
+     "Bonus of up to 30% of salary based on GOP, RGI, guest satisfaction and audit results.",
+     "Car allowance, private medical insurance and 30 days' holiday.",
+     "Garland colleague rate and Saffron Circle status while in role.",
+     "Bloom Leaders and executive coaching."
+    ]
+   }
+  ],
+  "modified_by": "P035",
+  "folder": "Job descriptions",
+  "created": "2026-10-28",
+  "modified": "2026-11-20",
+  "version": "0.3",
+  "status": "Draft",
+  "classification": "Internal",
+  "tags": [
+   "job description",
+   "general manager",
+   "recruitment",
+   "KPIs",
+   "owner relations"
+  ],
+  "summary": "Draft refreshed job description for General Managers of managed Marrigold hotels: purpose, accountabilities, KPIs aligned to Full Bloom 2030, person specification and pay band. Includes open review comments from the COO and an area director."
+ },
+ {
+  "id": "ppl-onboarding-checklist",
+  "type": "docx",
+  "title": "Hotel Onboarding Checklist",
+  "site": "people",
+  "library": "Learning & Development",
+  "category": "Checklist",
+  "author": "P035",
+  "owner": "P035",
+  "blocks": [
+   {
+    "p": "Use this checklist for every new colleague in a managed or leased hotel. Tick each item in PeopleHive; the Hotel People Manager checks it is complete at day 30."
+   },
+   {
+    "h1": "Before day one"
+   },
+   {
+    "table": {
+     "columns": [
+      "#",
+      "Task",
+      "Owner",
+      "Done"
+     ],
+     "rows": [
+      [
+       "1",
+       "Right-to-work check completed and recorded in PeopleHive",
+       "Hotel People Manager",
+       "[ ]"
+      ],
+      [
+       "2",
+       "References received; vetting (if required) cleared",
+       "Hotel People Manager",
+       "[ ]"
+      ],
+      [
+       "3",
+       "Uniform ordered from Threadline (sizes from the new starter form)",
+       "Head of department",
+       "[ ]"
+      ],
+      [
+       "4",
+       "RotaRight account set up; first two weeks' rota published",
+       "Head of department",
+       "[ ]"
+      ],
+      [
+       "5",
+       "Buddy chosen and briefed",
+       "Head of department",
+       "[ ]"
+      ],
+      [
+       "6",
+       "IT accounts requested (support office and managers only)",
+       "Hotel People Manager",
+       "[ ]"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Day one"
+   },
+   {
+    "table": {
+     "columns": [
+      "#",
+      "Task",
+      "Owner",
+      "Done"
+     ],
+     "rows": [
+      [
+       "7",
+       "Welcome from the GM or duty manager",
+       "GM",
+       "[ ]"
+      ],
+      [
+       "8",
+       "Fire induction: alarms, escape routes, assembly point, PEEPs",
+       "Duty manager",
+       "[ ]"
+      ],
+      [
+       "9",
+       "Tour of the hotel and colleague areas",
+       "Buddy",
+       "[ ]"
+      ],
+      [
+       "10",
+       "Handbook, tips policy and data protection notice issued",
+       "Hotel People Manager",
+       "[ ]"
+      ],
+      [
+       "11",
+       "Food handlers: fitness-to-work questionnaire and hand-washing",
+       "Head chef",
+       "[ ]"
+      ],
+      [
+       "12",
+       "How to report an incident in SafeTrak",
+       "Duty manager",
+       "[ ]"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "First week"
+   },
+   {
+    "table": {
+     "columns": [
+      "#",
+      "Task",
+      "Owner",
+      "Done"
+     ],
+     "rows": [
+      [
+       "13",
+       "Brand standards for the role (e.g. arrival standards, 32-point room check)",
+       "Head of department",
+       "[ ]"
+      ],
+      [
+       "14",
+       "Allergen awareness and PPDS labelling (all food and beverage roles)",
+       "Head chef / F&B manager",
+       "[ ]"
+      ],
+      [
+       "15",
+       "Card data (PCI) awareness: never write down or email card numbers",
+       "Front office manager",
+       "[ ]"
+      ],
+      [
+       "16",
+       "Manual handling and COSHH (housekeeping, kitchen, engineering)",
+       "Head of department",
+       "[ ]"
+      ],
+      [
+       "17",
+       "Garland Rewards basics: tiers and benefits",
+       "Front office manager",
+       "[ ]"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "First 90 days"
+   },
+   {
+    "table": {
+     "columns": [
+      "#",
+      "Task",
+      "Owner",
+      "Done"
+     ],
+     "rows": [
+      [
+       "18",
+       "Level 2 food safety within 4 weeks (food handlers)",
+       "Head chef",
+       "[ ]"
+      ],
+      [
+       "19",
+       "Data protection e-learning",
+       "Colleague",
+       "[ ]"
+      ],
+      [
+       "20",
+       "30-day check-in",
+       "Line manager",
+       "[ ]"
+      ],
+      [
+       "21",
+       "60-day check-in; training gaps closed",
+       "Line manager",
+       "[ ]"
+      ],
+      [
+       "22",
+       "90-day review and probation decision",
+       "Line manager + Hotel People Manager",
+       "[ ]"
+      ]
+     ]
+    }
+   }
+  ],
+  "approved_by": "P005",
+  "folder": "Onboarding",
+  "created": "2024-06-03",
+  "modified": "2026-09-15",
+  "version": "2.3",
+  "status": "Approved",
+  "classification": "Internal",
+  "review_date": "2027-09-30",
+  "tags": [
+   "onboarding",
+   "induction",
+   "new starter",
+   "mandatory training",
+   "right to work"
+  ],
+  "summary": "Checklist for line managers and Hotel People Managers for every new hotel colleague: before day one, day one, week one and the first 90 days, including the mandatory food safety, allergen, fire and PCI training."
+ },
+ {
+  "id": "ppl-starter-form-scan",
+  "type": "scan",
+  "site": "people",
+  "library": "Recruitment",
+  "folder": "New starters/Manchester Piccadilly",
+  "title": "New starter form - commis chef, Manchester Piccadilly (handwritten)",
+  "author": "P034",
+  "owner": "P034",
+  "created": "2026-11-26",
+  "classification": "Confidential",
+  "category": "Form",
+  "quality": "good",
+  "colour": false,
+  "letterhead": true,
+  "show_title": true,
+  "tags": [
+   "new starter",
+   "scan",
+   "handwritten",
+   "right to work",
+   "Manchester Piccadilly"
+  ],
+  "summary": "Scanned handwritten new starter form for a commis chef joining Marrigold Manchester Piccadilly on 07/12/2026, with HR annotations. Image only - not searchable until OCR'd.",
+  "blocks": [
+   {
+    "h2": "New Starter Form - hotel colleagues"
+   },
+   {
+    "p": "Please complete in BLOCK CAPITALS and return to your Hotel People Manager before your first shift."
+   },
+   {
+    "form": [
+     [
+      "Full name",
+      "DANIEL OKONJO-REEVES"
+     ],
+     [
+      "Preferred name",
+      "Danny"
+     ],
+     [
+      "Address",
+      "Flat 4, 22 Ladybarn Lane, Manchester M14 6WR"
+     ],
+     [
+      "Mobile",
+      "07700 900 412"
+     ],
+     [
+      "Date of birth",
+      "14/03/2004"
+     ],
+     [
+      "National Insurance no.",
+      "QQ 12 34 56 C"
+     ]
+    ],
+    "ink": "blue"
+   },
+   {
+    "form": [
+     [
+      "Hotel",
+      "Marrigold Manchester Piccadilly"
+     ],
+     [
+      "Role",
+      "Commis chef"
+     ],
+     [
+      "Start date",
+      "07/12/2026"
+     ],
+     [
+      "Contracted hours",
+      "40 per week"
+     ],
+     [
+      "Uniform: jacket / trousers",
+      "M / 32R"
+     ],
+     [
+      "Shoe size (safety)",
+      "9"
+     ]
+    ],
+    "ink": "blue"
+   },
+   {
+    "form": [
+     [
+      "Emergency contact",
+      "Grace Okonjo (mother)"
+     ],
+     [
+      "Emergency contact phone",
+      "07700 900 873"
+     ],
+     [
+      "Bank sort code",
+      ""
+     ],
+     [
+      "Bank account no.",
+      ""
+     ]
+    ],
+    "ink": "blue"
+   },
+   {
+    "checks": [
+     [
+      "I have a P45 from my last employer",
+      true
+     ],
+     [
+      "I have read the Colleague Handbook and Tips Policy",
+      true
+     ],
+     [
+      "I opt out of the 48-hour average working week",
+      false
+     ],
+     [
+      "I have a food allergy or health condition the kitchen should know about",
+      false
+     ],
+     [
+      "I agree to my photo being used on the colleague noticeboard",
+      true
+     ]
+    ]
+   },
+   {
+    "hand": "Bank details to be entered by Danny in PeopleHive - NOT on paper. RTW: UK passport seen 26/11, copy on file. RK",
+    "ink": "red"
+   },
+   {
+    "stamp": "Received",
+    "date": "2026-11-26"
+   },
+   {
+    "signature": "P034",
+    "date": "2026-11-26"
+   }
+  ]
+ },
+ {
+  "id": "ppl-engagement-survey",
+  "type": "pptx",
+  "title": "Colleague Engagement Survey 2026 - Results",
+  "site": "people",
+  "library": "Wellbeing",
+  "folder": "Engagement Survey 2026",
+  "category": "Report",
+  "author": "P035",
+  "owner": "P005",
+  "created": "2026-10-26",
+  "modified": "2026-11-09",
+  "version": "1.0",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "engagement",
+   "survey",
+   "eNPS",
+   "wellbeing",
+   "Leeds",
+   "actions"
+  ],
+  "summary": "Results of the October 2026 colleague engagement survey: 78% response, engagement 71 (down 3), eNPS +12, with results by function and hotel, the Leeds City dip and the five company actions for 2027.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Colleague Engagement Survey 2026",
+    "subtitle": "Results and actions",
+    "meta": "People & Culture | November 2026",
+    "notes": "Survey ran 28 September - 16 October 2026 in PeopleHive, in eight languages. Managed and leased hotels plus support offices; franchised hotels run their own surveys."
+   },
+   {
+    "layout": "kpis",
+    "title": "Headlines",
+    "kpis": [
+     {
+      "value": "78%",
+      "label": "Response rate",
+      "note": "2025: 74%"
+     },
+     {
+      "value": "71",
+      "label": "Engagement index",
+      "note": "2025: 74"
+     },
+     {
+      "value": "+12",
+      "label": "eNPS",
+      "note": "2025: +19"
+     },
+     {
+      "value": "64",
+      "label": "Wellbeing index",
+      "note": "2025: 63"
+     },
+     {
+      "value": "82",
+      "label": "'I am proud to work here'",
+      "note": "% favourable"
+     },
+     {
+      "value": "49",
+      "label": "'Staffing levels are right'",
+      "note": "% favourable, lowest item"
+     }
+    ],
+    "notes": "Engagement fell 3 points. Most of the fall comes from two hotels (Leeds City and Birmingham Jewellery Quarter) and from the reservations team after the summer peak."
+   },
+   {
+    "layout": "chart",
+    "title": "Engagement index by function",
+    "chart": {
+     "type": "bar",
+     "title": "Engagement index 2026 vs 2025",
+     "categories": [
+      "Front office",
+      "Housekeeping",
+      "Food & beverage",
+      "Kitchen",
+      "Engineering",
+      "Events",
+      "Reservations (Manchester)",
+      "Support offices"
+     ],
+     "series": [
+      {
+       "name": "2025",
+       "values": [
+        75,
+        70,
+        74,
+        71,
+        72,
+        78,
+        73,
+        77
+       ]
+      },
+      {
+       "name": "2026",
+       "values": [
+        73,
+        66,
+        72,
+        70,
+        72,
+        77,
+        65,
+        76
+       ]
+      }
+     ],
+     "labels": true
+    },
+    "notes": "Reservations dropped 8 points: comments mention call volumes, the card-data-in-email problem and the shared mailboxes being hard to manage. Housekeeping excludes the Leeds team, who transferred to BrightStay in May and were not surveyed."
+   },
+   {
+    "layout": "table",
+    "title": "Lowest-scoring hotels",
+    "table": {
+     "columns": [
+      "Hotel",
+      "Engagement",
+      "Change",
+      "Top theme in comments"
+     ],
+     "rows": [
+      [
+       "Marrigold Leeds City",
+       "52",
+       "-19",
+       "Workload since outsourcing; complaints; morale"
+      ],
+      [
+       "Calendula Birmingham Jewellery Quarter",
+       "61",
+       "-9",
+       "Hygiene rating; local press"
+      ],
+      [
+       "Marrigold London Heathrow",
+       "64",
+       "-4",
+       "Night shift staffing"
+      ],
+      [
+       "Marrigold Belfast Lagan",
+       "66",
+       "-2",
+       "Lift out of service"
+      ]
+     ]
+    },
+    "notes": "Leeds front office and F&B teams say they are 'absorbing' guest complaints about rooms they don't control. Rachel Whitcombe has a team action plan."
+   },
+   {
+    "layout": "two_column",
+    "title": "What colleagues told us",
+    "left": {
+     "heading": "Strengths",
+     "bullets": [
+      "Pride in the brand and the guests",
+      "My manager cares about me",
+      "Free meals and colleague rates",
+      "Tips policy seen as fair (+11 points)"
+     ]
+    },
+    "right": {
+     "heading": "Concerns",
+     "bullets": [
+      "Staffing levels and agency cover",
+      "Rotas published late in some hotels",
+      "Career paths below head of department",
+      "Systems: too many log-ins"
+     ]
+    }
+   },
+   {
+    "layout": "steps",
+    "title": "Company actions for 2027",
+    "steps": [
+     {
+      "label": "Rotas",
+      "text": "RotaRight rotas published 14 days ahead in every hotel; monthly compliance report"
+     },
+     {
+      "label": "Staffing",
+      "text": "Review agency use with GMs; convert regular agency shifts to contracts"
+     },
+     {
+      "label": "Careers",
+      "text": "Bloom Leaders cohort 4 and a supervisor pathway"
+     },
+     {
+      "label": "Reservations",
+      "text": "Mailbox triage and Copilot support for the Manchester team"
+     },
+     {
+      "label": "Leeds",
+      "text": "Hotel-specific plan with the GM; re-survey in April 2027"
+     }
+    ],
+    "notes": "Actions agreed at the exec committee on 18/11/2026. Each GM agrees two local actions with their team by 31/12/2026."
+   }
+  ]
+ },
+ {
+  "id": "ppl-reward-benchmark",
+  "type": "xlsx",
+  "title": "Reward Benchmarking 2026 - Hotel Management Roles",
+  "site": "people",
+  "library": "Reward & Benefits",
+  "folder": "Benchmarking 2026",
+  "category": "Analysis",
+  "author": "P035",
+  "owner": "P005",
+  "created": "2026-09-21",
+  "modified": "2026-11-18",
+  "version": "0.6",
+  "status": "Draft",
+  "classification": "Confidential",
+  "tags": [
+   "reward",
+   "benchmarking",
+   "salaries",
+   "market median",
+   "National Living Wage"
+  ],
+  "summary": "Compares average salaries for hotel management roles with market medians from the Hospitality Pay Index 2026, and sets out hourly pay against the National Living Wage. Drives the 2027 pay review proposal.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "Reward benchmarking 2026 - hotel management roles (managed and leased hotels).",
+     "Our pay: from the PeopleHive directory export. Market median: Hospitality Pay Index 2026 (UK regional, 150-300 room full-service hotels).",
+     "Gap to market: negative = we pay below the market median.",
+     "Draft for the 2027 pay review - do not share outside People & Culture and the exec."
+    ]
+   },
+   {
+    "name": "Management roles",
+    "sql": "SELECT role AS Role, COUNT(*) AS Colleagues, ROUND(AVG(salary_gbp)) AS \"Our average\", MIN(salary_gbp) AS \"Our lowest\", MAX(salary_gbp) AS \"Our highest\", CASE role WHEN 'General Manager' THEN 92000 WHEN 'Hotel Manager' THEN 64000 WHEN 'Head of Housekeeping' THEN 38500 WHEN 'Front Office Manager' THEN 40000 WHEN 'Executive Head Chef' THEN 62000 WHEN 'Food & Beverage Manager' THEN 46000 WHEN 'Engineering Manager' THEN 50000 WHEN 'Events Manager' THEN 42000 WHEN 'Hotel People Manager' THEN 45000 WHEN 'Hotel Financial Controller' THEN 54000 WHEN 'Security Manager' THEN 39000 END AS \"Market median\", ROUND((AVG(salary_gbp) - CASE role WHEN 'General Manager' THEN 92000 WHEN 'Hotel Manager' THEN 64000 WHEN 'Head of Housekeeping' THEN 38500 WHEN 'Front Office Manager' THEN 40000 WHEN 'Executive Head Chef' THEN 62000 WHEN 'Food & Beverage Manager' THEN 46000 WHEN 'Engineering Manager' THEN 50000 WHEN 'Events Manager' THEN 42000 WHEN 'Hotel People Manager' THEN 45000 WHEN 'Hotel Financial Controller' THEN 54000 WHEN 'Security Manager' THEN 39000 END) * 1.0 / CASE role WHEN 'General Manager' THEN 92000 WHEN 'Hotel Manager' THEN 64000 WHEN 'Head of Housekeeping' THEN 38500 WHEN 'Front Office Manager' THEN 40000 WHEN 'Executive Head Chef' THEN 62000 WHEN 'Food & Beverage Manager' THEN 46000 WHEN 'Engineering Manager' THEN 50000 WHEN 'Events Manager' THEN 42000 WHEN 'Hotel People Manager' THEN 45000 WHEN 'Hotel Financial Controller' THEN 54000 WHEN 'Security Manager' THEN 39000 END, 3) AS \"Gap to market\" FROM (SELECT CASE WHEN job_title LIKE 'General Manager%' THEN 'General Manager' WHEN job_title LIKE 'Hotel Manager%' THEN 'Hotel Manager' WHEN job_title LIKE 'Head of Housekeeping%' THEN 'Head of Housekeeping' WHEN job_title LIKE 'Front Office Manager%' THEN 'Front Office Manager' WHEN job_title LIKE 'Executive Head Chef%' THEN 'Executive Head Chef' WHEN job_title LIKE 'Food & Beverage Manager%' THEN 'Food & Beverage Manager' WHEN job_title LIKE 'Engineering Manager%' THEN 'Engineering Manager' WHEN job_title LIKE 'Events Manager%' THEN 'Events Manager' WHEN job_title LIKE 'Hotel People Manager%' THEN 'Hotel People Manager' WHEN job_title LIKE 'Hotel Financial Controller%' THEN 'Hotel Financial Controller' WHEN job_title LIKE 'Security Manager%' THEN 'Security Manager' ELSE NULL END AS role, salary_gbp FROM employees WHERE hotel_id IS NOT NULL) WHERE role IS NOT NULL GROUP BY role ORDER BY 7",
+    "format": {
+     "Our average": "gbp",
+     "Our lowest": "gbp",
+     "Our highest": "gbp",
+     "Market median": "gbp",
+     "Gap to market": "pct"
+    },
+    "chart": {
+     "type": "bar",
+     "cat_col": "Role",
+     "val_cols": [
+      "Our average",
+      "Market median"
+     ],
+     "title": "Average salary vs market median"
+    }
+   },
+   {
+    "name": "Hourly roles",
+    "columns": [
+     "Role",
+     "Marrigold base rate (from 01/04/2026)",
+     "National Living Wage (21+)",
+     "Market median hourly",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Room attendant",
+      12.85,
+      12.71,
+      12.9,
+      "Plus tronc (6 points/hr)"
+     ],
+     [
+      "Kitchen porter",
+      12.85,
+      12.71,
+      12.95,
+      "Plus tronc (8 points/hr)"
+     ],
+     [
+      "Commis chef",
+      13.4,
+      12.71,
+      13.6,
+      "Plus tronc"
+     ],
+     [
+      "Food & beverage assistant",
+      12.85,
+      12.71,
+      12.85,
+      "Plus tronc (10 points/hr)"
+     ],
+     [
+      "Receptionist",
+      13.1,
+      12.71,
+      13.25,
+      "Plus tronc"
+     ],
+     [
+      "Night porter",
+      13.3,
+      12.71,
+      13.5,
+      "Night premium included"
+     ],
+     [
+      "Reservations agent (Manchester)",
+      13.6,
+      12.71,
+      13.9,
+      "Support centre"
+     ]
+    ],
+    "format": {
+     "Marrigold base rate (from 01/04/2026)": "gbp2",
+     "National Living Wage (21+)": "gbp2",
+     "Market median hourly": "gbp2"
+    }
+   }
+  ]
+ },
+ {
+  "id": "ppl-messy-rota",
+  "type": "xlsx",
+  "title": "RotaRight export - North hotels w/c 23/11/2026 (raw)",
+  "site": "people",
+  "library": "HR Policies",
+  "folder": "Rota data",
+  "category": "Data",
+  "author": "P034",
+  "owner": "P034",
+  "created": "2026-11-30",
+  "modified": "2026-11-30",
+  "version": "raw export",
+  "status": "Draft",
+  "classification": "Internal",
+  "tags": [
+   "RotaRight",
+   "rota",
+   "messy data",
+   "export",
+   "data cleaning",
+   "Leeds",
+   "Manchester"
+  ],
+  "summary": "Raw RotaRight shift export for management rotas at Manchester Piccadilly, Leeds City and Liverpool Waterfront for the week commencing 23/11/2026. Unclean: inconsistent dates and times, text numbers, stray spaces and duplicate rows - for clean-up practice.",
+  "sheets": [
+   {
+    "name": "README",
+    "text": [
+     "RotaRight CSV export (management rota, 3 North hotels), week commencing 23/11/2026, pulled 30/11/2026.",
+     "Known problems with RotaRight exports: dates in mixed formats, hours stored as text, trailing spaces in names, inconsistent capitals in shift types and duplicated rows when a shift is edited.",
+     "Before using: remove duplicates (Shift ID should be unique), standardise dates to DD/MM/YYYY, convert Paid hours to numbers and tidy names and shift types.",
+     "Then: total paid hours per colleague and check nobody is rostered for more than 48 hours or has less than 11 hours between shifts."
+    ]
+   },
+   {
+    "name": "Shifts",
+    "sql": "WITH RECURSIVE days(d, n) AS (SELECT '2026-11-23', 0 UNION ALL SELECT date(d, '+1 day'), n + 1 FROM days WHERE n < 6), staff AS (SELECT employee_id, full_name, hotel_name, CASE WHEN instr(job_title, ',') > 0 THEN substr(job_title, 1, instr(job_title, ',') - 1) ELSE job_title END AS role, CAST(substr(employee_id, 2) AS INTEGER) AS k FROM employees WHERE hotel_id IN ('MGH06', 'MGH10', 'MGH11')), r AS (SELECT s.*, days.d, (s.k + days.n) % 5 AS p FROM staff s CROSS JOIN days) SELECT 'RR-' || printf('%05d', 40000 + row_number() OVER (ORDER BY d, hotel_name, employee_id)) AS \"Shift ID\", employee_id AS \"Employee ID\", full_name AS \"Colleague\", hotel_name AS \"Hotel\", role AS \"Role\", d AS \"Shift date\", CASE p WHEN 0 THEN '07:00' WHEN 1 THEN '14:00' WHEN 2 THEN '09:00' ELSE '22:00' END AS \"Start\", CASE p WHEN 0 THEN '15:30' WHEN 1 THEN '22:30' WHEN 2 THEN '17:30' ELSE '07:00' END AS \"End\", CASE p WHEN 3 THEN 60 ELSE 30 END AS \"Break (mins)\", CASE p WHEN 3 THEN 8.0 ELSE 8.0 END AS \"Paid hours\", CASE p WHEN 0 THEN 'Early' WHEN 1 THEN 'Late' WHEN 2 THEN 'Day' ELSE 'Night' END AS \"Shift type\", CASE WHEN (k + 7 * length(d)) % 9 = 0 THEN 'Swap requested' WHEN d > '2026-11-29' THEN 'Draft' ELSE 'Published' END AS \"Status\" FROM r WHERE p <> 4 ORDER BY d, hotel_name, employee_id",
+    "messy": {
+     "rate": 0.07,
+     "duplicates": 0.03
+    }
+   }
+  ]
+ },
+ {
+  "id": "ppl-apprentice-photo",
+  "type": "image",
+  "kind": "sticky_notes",
+  "site": "people",
+  "library": "Learning & Development",
+  "folder": "Apprenticeships/Graduation 2026",
+  "title": "Photo - apprentice graduation congratulations wall",
+  "author": "P035",
+  "owner": "P035",
+  "created": "2026-10-15",
+  "classification": "Internal",
+  "category": "Photo",
+  "tags": [
+   "apprentices",
+   "graduation",
+   "photo",
+   "recognition"
+  ],
+  "summary": "Photo of the congratulations wall at the apprentice graduation at Marrigold Manchester Piccadilly on 15/10/2026: messages from managers and apprentices' own highlights.",
+  "heading": "Apprentice Graduation 2026 - well done, class of 14!",
+  "columns": [
+   {
+    "heading": "From your managers",
+    "notes": [
+     "Priya - best breakfast service the Wharton has ever had!",
+     "So proud of you Callum - Glasgow Clyde",
+     "Next stop: sous chef, Amira",
+     "Thank you for staying calm on wedding nights - Kilbride"
+    ]
+   },
+   {
+    "heading": "My best moment",
+    "notes": [
+     "Running the pass on my own for the first time",
+     "A guest wrote to the GM about me",
+     "Passing Level 3 food safety first time",
+     "Leading the Christmas party set-up for 300"
+    ]
+   },
+   {
+    "heading": "What's next",
+    "notes": [
+     "Supervisor pathway - 6 of us",
+     "Bloom Leaders cohort 4",
+     "Revenue team secondment (Manchester)",
+     "Staying at my hotel - I love it here"
+    ]
+   }
+  ],
+  "footer": "Marrigold Manchester Piccadilly - 15/10/2026 - photo: L. O'Sullivan"
+ },
+ {
+  "id": "ppl-page-flexible-working",
+  "type": "page",
+  "site": "people",
+  "news": false,
+  "title": "Flexible working: how to ask",
+  "author": "P034",
+  "created": "2026-06-01",
+  "summary": "A short guide to asking for flexible working at Marrigold: you can ask from day one, up to twice a year, and you'll get a decision within two months.",
+  "blocks": [
+   {
+    "p": "Whether you want to fit shifts around the school run, study, care for someone or simply work differently, you can ask. Here is how it works in plain English. The full rules are in the **Flexible Working Policy (v2)** in the HR Policies library."
+   },
+   {
+    "h2": "The basics"
+   },
+   {
+    "bullets": [
+     "You can ask **from your first day** - there's no qualifying period.",
+     "You can make **up to two requests in any 12 months**.",
+     "You don't have to explain how the business would cope - that's your manager's job.",
+     "Your manager must **talk to you before saying no**, and can only say no for one of eight business reasons.",
+     "You'll get a decision, including any appeal, **within two months**."
+    ]
+   },
+   {
+    "h2": "How to ask"
+   },
+   {
+    "numbered": [
+     "Open PeopleHive and choose **Requests > Flexible working**.",
+     "Say what you'd like to change (hours, times, days or place) and when you'd like it to start.",
+     "Your manager will arrange a chat within 14 days. You can bring a colleague.",
+     "You'll get the decision in writing. If it's a yes, it goes into RotaRight that week."
+    ]
+   },
+   {
+    "h2": "What's worked in our hotels"
+   },
+   {
+    "p": "Term-time contracts for room attendants in Glasgow, fixed early shifts on front office, a head of housekeeping job share in Bath and a nine-day fortnight in the Manchester Support Centre. If your exact request can't work, your manager should suggest an alternative or a trial."
+   },
+   {
+    "h2": "In Ireland"
+   },
+   {
+    "p": "Colleagues in Ireland can request flexible or remote working under the Work Life Balance Act 2023. Requests are answered within four weeks. Ask your Hotel People Manager."
+   },
+   {
+    "callout": "Questions? Speak to your Hotel People Manager or email Ruth Kowalczyk, HR Business Partner.",
+    "title": "Need help?"
+   }
+  ]
+ },
+ {
+  "id": "ppl-news-apprentice-graduation",
+  "type": "page",
+  "site": "people",
+  "news": true,
+  "title": "Fourteen apprentices graduate in Manchester",
+  "author": "P035",
+  "created": "2026-10-16",
+  "summary": "Our 2026 apprentices celebrated finishing their programmes at Marrigold Manchester Piccadilly, with six moving straight onto the new supervisor pathway.",
+  "blocks": [
+   {
+    "p": "On Thursday 15 October fourteen apprentices from nine of our hotels celebrated completing their apprenticeships at a graduation lunch at Marrigold Manchester Piccadilly, cooked by the hotel's own kitchen apprentices."
+   },
+   {
+    "p": "The class of 2026 covered hospitality team member, commis chef, hospitality supervisor and events apprenticeships. Eleven passed with merit or distinction, and every one of them has stayed with us."
+   },
+   {
+    "quote": "Two years ago I'd never worked in a hotel. Last month I ran the set-up for a 300-person Christmas party on my own.",
+    "by": "Events apprentice, Marrigold London Bankside"
+   },
+   {
+    "h2": "What's next"
+   },
+   {
+    "bullets": [
+     "Six graduates join the new **supervisor pathway** in January.",
+     "Two have joined **Bloom Leaders** cohort 4.",
+     "One starts a six-month secondment with the revenue team in Manchester."
+    ]
+   },
+   {
+    "p": "Thank you to every manager and buddy who supported them, and to Liam O'Sullivan and the learning team. Applications for the 2027 intake open in March - speak to your Hotel People Manager if you know someone who'd be great."
+   }
+  ]
+ }
+]

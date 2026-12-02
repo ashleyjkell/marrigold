@@ -1,0 +1,1209 @@
+{
+  "fictional_name": "Marrigold Hotels",
+  "legal_name": "Marrigold Hotels UK Ltd",
+  "pack_name": "Marrigold Hotels Training Pack",
+  "slug": "marrigold",
+  "domain": "marrigoldhotels.co.uk",
+  "site_prefix": "MGH",
+  "as_of": "2026-11-30",
+  "sector": "Hotels & hospitality (hotel management and franchising)",
+  "tagline": "Hospitality in full bloom.",
+  "description": "Marrigold Hotels UK Ltd manages and franchises 32 hotels across the UK and Ireland under five brands, from the luxury Goldleaf Collection to the midscale Bloom by Marrigold. It runs most hotels on behalf of third-party owners under management agreements, franchises the rest to hotel operators, and provides central reservations, revenue management, sales and the Garland Rewards loyalty programme to every hotel.",
+  "founded": "1989",
+  "company_number": "02415873",
+  "financial_year_end": "31 December",
+  "headcount": 3640,
+  "revenue_label": "£21.4m fee income and £10.2m leased-hotel revenue (FY2025); £373m total revenue across the 32 hotels",
+  "hq": {
+    "line1": "Marrigold House, 8 Canvey Street",
+    "city": "London",
+    "postcode": "SE1 9AN"
+  },
+  "offices": [
+    {
+      "name": "Manchester Support Centre (reservations, revenue, finance, guest care, technology)",
+      "address": "Pemberton House, 12 Lower Mosley Street, Manchester M2 3WS"
+    },
+    {
+      "name": "Dublin office (Ireland and Garland Rewards)",
+      "address": "4 Hanover Quay, Dublin 2, D02 X285"
+    },
+    {
+      "name": "Edinburgh office (development)",
+      "address": "2nd floor, 17 Rutland Square, Edinburgh EH1 2BB"
+    }
+  ],
+  "values": [
+    "Warm by nature",
+    "Own the moment",
+    "Better every stay",
+    "Do the right thing"
+  ],
+  "kpis": [
+    {
+      "label": "Hotels in the portfolio",
+      "value": "{{fact:hotels_total}}"
+    },
+    {
+      "label": "Rooms",
+      "value": "{{fact:rooms_total}}"
+    },
+    {
+      "label": "Portfolio RevPAR, Jan-Nov 2026",
+      "value": "{{fact:revpar_ytd_2026}}"
+    },
+    {
+      "label": "RevPAR index (RGI), Jan-Nov 2026",
+      "value": "{{fact:rgi_ytd_2026}}"
+    },
+    {
+      "label": "Occupancy, Jan-Nov 2026",
+      "value": "{{fact:occupancy_ytd_2026}}"
+    },
+    {
+      "label": "Fee income, Jan-Nov 2026",
+      "value": "{{fact:fees_ytd_2026}}"
+    }
+  ],
+  "quick_links": [
+    {
+      "label": "Brand standards manual"
+    },
+    {
+      "label": "Allergen policy"
+    },
+    {
+      "label": "Service recovery policy"
+    },
+    {
+      "label": "Expenses policy"
+    },
+    {
+      "label": "Incident reporting procedure"
+    },
+    {
+      "label": "Garland Rewards benefits"
+    },
+    {
+      "label": "Events contract terms"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "1989",
+      "event": "Marrigold Hotels UK Ltd is formed and opens its first UK hotel, Marrigold London Bankside, on the South Bank."
+    },
+    {
+      "date": "1998",
+      "event": "Marrigold Dublin Docklands opens, the first hotel in Ireland."
+    },
+    {
+      "date": "2004",
+      "event": "Calendula by Marrigold, an upscale select-service brand for business travellers, launches in Manchester and Birmingham."
+    },
+    {
+      "date": "2012",
+      "event": "Strategy shifts from owning hotels to managing and franchising them; most hotel buildings are sold to investors and leased or managed back."
+    },
+    {
+      "date": "2016",
+      "event": "The Goldleaf Collection of individual luxury and heritage hotels launches with The Wharton London."
+    },
+    {
+      "date": "2019",
+      "event": "The loyalty programme is relaunched as Garland Rewards, with five tiers and points on food and drink."
+    },
+    {
+      "date": "2020",
+      "event": "Pandemic closures: most hotels close from March to July; three stay open for key workers."
+    },
+    {
+      "date": "2022",
+      "event": "Bloom by Marrigold, a midscale conversion brand for franchisees, launches with Sheffield and Blackpool."
+    },
+    {
+      "date": "Sep 2024",
+      "event": "Hostara PMS replaces the legacy property management system in every managed hotel."
+    },
+    {
+      "date": "Mar 2025",
+      "event": "Bloom Inverness joins the portfolio as a conversion; the Manchester Support Centre opens."
+    },
+    {
+      "date": "Feb 2026",
+      "event": "YieldPilot revenue management system upgraded to automated pricing for all managed hotels."
+    },
+    {
+      "date": "May 2026",
+      "event": "Marrigold Leeds City moves housekeeping to an outsourced contractor (BrightStay Housekeeping Services)."
+    },
+    {
+      "date": "Aug 2026",
+      "event": "Calendula Birmingham Jewellery Quarter receives a food hygiene rating of 3 after a pest control finding; re-rating requested."
+    },
+    {
+      "date": "Sep 2026",
+      "event": "Microsoft 365 Copilot pilot starts with 60 central and hotel leaders."
+    },
+    {
+      "date": "Oct 2026",
+      "event": "Allergen reaction at Calendula Glasgow Merchant City prompts a portfolio-wide review of pre-packed food labelling."
+    },
+    {
+      "date": "Nov 2026",
+      "event": "'Full Bloom 2030' strategy and the 2027 budgets presented to owners."
+    }
+  ],
+  "systems": [
+    {
+      "name": "Hostara PMS",
+      "purpose": "Cloud property management system in every hotel: reservations on the books, check-in/out, room status, guest folios and night audit."
+    },
+    {
+      "name": "Bookwell CRS",
+      "purpose": "Central reservations system: rates and inventory for the website, app, call centre and GDS, connected to the channel manager."
+    },
+    {
+      "name": "YieldPilot",
+      "purpose": "Revenue management system: demand forecasts, pricing recommendations, pace and pickup, comp set rates."
+    },
+    {
+      "name": "ChannelBridge",
+      "purpose": "Channel manager that distributes rates and availability to online travel agents (OTAs) and wholesalers."
+    },
+    {
+      "name": "EventSphere",
+      "purpose": "Sales & catering system: accounts, event enquiries, function diary, contracts and banqueting event orders (BEOs)."
+    },
+    {
+      "name": "Garland Rewards platform",
+      "purpose": "Loyalty platform for Garland Rewards: member profiles, tiers, points, benefits and campaigns."
+    },
+    {
+      "name": "GuestPulse",
+      "purpose": "Post-stay surveys, online review aggregation and the guest case log used by guest relations."
+    },
+    {
+      "name": "SafeServe",
+      "purpose": "Digital food safety system: HACCP checks, temperature logs, allergen matrices and internal food safety audits."
+    },
+    {
+      "name": "SafeTrak",
+      "purpose": "Health, safety and security system: incident reporting, investigations, RIDDOR records and fire safety actions."
+    },
+    {
+      "name": "Quillmark Finance",
+      "purpose": "Finance system: general ledger, owner accounting, fee billing, purchase ledger and expenses."
+    },
+    {
+      "name": "PeopleHive",
+      "purpose": "HR, payroll and learning records for central and managed-hotel colleagues."
+    },
+    {
+      "name": "RotaRight",
+      "purpose": "Labour scheduling and timesheets for hotel teams, including agency staff."
+    },
+    {
+      "name": "PayVault",
+      "purpose": "Payment gateway with card tokenisation (keeps card numbers out of Hostara for PCI DSS)."
+    },
+    {
+      "name": "Microsoft 365",
+      "purpose": "Outlook, Teams, SharePoint, OneDrive, Copilot and Power BI."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Occupancy",
+      "definition": "Rooms sold divided by rooms available, as a percentage."
+    },
+    {
+      "term": "ADR",
+      "definition": "Average daily rate: room revenue divided by rooms sold."
+    },
+    {
+      "term": "RevPAR",
+      "definition": "Revenue per available room: room revenue divided by rooms available (equals occupancy x ADR)."
+    },
+    {
+      "term": "TRevPAR",
+      "definition": "Total revenue (rooms, food and beverage, other) per available room."
+    },
+    {
+      "term": "GOP / GOP margin",
+      "definition": "Gross operating profit: hotel revenue minus departmental and undistributed operating costs, before management fees, rent and owner costs. GOP margin = GOP / total revenue."
+    },
+    {
+      "term": "GOPPAR",
+      "definition": "Gross operating profit per available room."
+    },
+    {
+      "term": "Comp set",
+      "definition": "The 4-6 competing hotels each hotel benchmarks itself against."
+    },
+    {
+      "term": "RGI (RevPAR index)",
+      "definition": "Hotel RevPAR divided by comp set RevPAR x 100. Above 100 means the hotel takes more than its fair share."
+    },
+    {
+      "term": "Pace / pickup",
+      "definition": "Pace: business on the books for a future date compared with the same point last year. Pickup: rooms booked since the last report."
+    },
+    {
+      "term": "Attrition",
+      "definition": "The share of a contracted group room block or delegate numbers a client may release without paying; beyond it, charges apply."
+    },
+    {
+      "term": "DDR",
+      "definition": "Day delegate rate: a per-person package price for a meeting (room hire, refreshments, lunch, standard AV)."
+    },
+    {
+      "term": "BEO",
+      "definition": "Banqueting event order: the internal instruction sheet for an event (timings, set-up, menus, dietary needs, AV, billing)."
+    },
+    {
+      "term": "LNR",
+      "definition": "Local negotiated rate: a contracted corporate room rate for a specific account."
+    },
+    {
+      "term": "RFP",
+      "definition": "Request for proposal: a corporate client's or agency's annual tender for hotel rates or a group event."
+    },
+    {
+      "term": "OTA",
+      "definition": "Online travel agent: third-party booking site that charges commission."
+    },
+    {
+      "term": "Walked guest",
+      "definition": "A guest with a confirmed booking who has to be relocated to another hotel because the hotel is overbooked."
+    },
+    {
+      "term": "Management agreement",
+      "definition": "Contract under which Marrigold runs a hotel for its owner in return for a base fee (% of total revenue) and an incentive fee (% of GOP)."
+    },
+    {
+      "term": "Franchise agreement",
+      "definition": "Contract under which an operator runs a hotel under a Marrigold brand and pays royalty and system fees, mainly as a % of room revenue."
+    },
+    {
+      "term": "PIP",
+      "definition": "Property improvement plan: the works an owner must complete to meet brand standards, often a condition of a conversion or renewal."
+    },
+    {
+      "term": "Performance test",
+      "definition": "Agreement clause letting an owner end a management agreement (or Marrigold end a franchise) if RevPAR index stays below an agreed level."
+    },
+    {
+      "term": "FF&E reserve",
+      "definition": "Furniture, fixtures and equipment reserve: % of revenue the owner sets aside for replacements."
+    },
+    {
+      "term": "Brand standards audit",
+      "definition": "Annual unannounced quality audit of each hotel against brand standards (pass 85%+, conditional 75-84.9%, fail below 75% or any critical failure)."
+    },
+    {
+      "term": "FHRS / FHIS",
+      "definition": "Food Hygiene Rating Scheme (England, Wales, NI: 0-5) and Food Hygiene Information Scheme (Scotland: Pass / Improvement required)."
+    },
+    {
+      "term": "PPDS / Natasha's Law",
+      "definition": "Prepacked for direct sale food must carry a full ingredients label with the 14 allergens emphasised (from October 2021)."
+    },
+    {
+      "term": "RIDDOR",
+      "definition": "Reporting of Injuries, Diseases and Dangerous Occurrences Regulations 2013: certain workplace incidents must be reported to the HSE."
+    },
+    {
+      "term": "Garland Rewards",
+      "definition": "Marrigold's loyalty programme. Tiers: Member, Silver (10 nights), Gold (25), Platinum (50) and Saffron Circle (75 nights, invitation only)."
+    },
+    {
+      "term": "Goldleaf Collection",
+      "definition": "Marrigold's luxury and heritage brand: four individually named hotels."
+    },
+    {
+      "term": "Calendula by Marrigold",
+      "definition": "Upscale select-service brand for business travellers: bar-kitchen, meeting rooms, no full banqueting."
+    },
+    {
+      "term": "Bloom by Marrigold",
+      "definition": "Midscale conversion brand for franchisees: breakfast, bar and grab-and-go market."
+    },
+    {
+      "term": "Flash",
+      "definition": "Unaudited month-to-date or just-closed figures, before the month-end close is complete."
+    }
+  ],
+  "brand": {
+    "primary": "#23463A",
+    "secondary": "#8AA399",
+    "accent": "#E8962E",
+    "dark": "#14251F",
+    "light": "#F7F3EA",
+    "logo_shape": "rings",
+    "logo_text": "marrigold",
+    "monogram": "M",
+    "font_heading": "Segoe UI Semibold",
+    "font_body": "Segoe UI"
+  },
+  "mailboxes": [
+    {
+      "address": "reservations@marrigoldhotels.co.uk",
+      "name": "Central Reservations",
+      "owner": "revenue",
+      "description": "Booking requests, amendments, cancellations, invoice and folio requests, travel agent and OTA queries for all managed hotels. Worked by the Manchester reservations team."
+    },
+    {
+      "address": "events@marrigoldhotels.co.uk",
+      "name": "Group & Events Sales",
+      "owner": "sales",
+      "description": "Conference, meeting and wedding enquiries, RFPs from agencies, changes to confirmed events, dietary lists, deposits and event supplier contact."
+    },
+    {
+      "address": "guestcare@marrigoldhotels.co.uk",
+      "name": "Guest Care",
+      "owner": "guest",
+      "description": "Post-stay complaints and compliments, Garland Rewards queries, lost property, data protection requests and claims letters. Worked by the central guest relations team."
+    }
+  ],
+  "departments": [
+    {
+      "id": "hub",
+      "name": "Marrigold Hub",
+      "hub": true,
+      "head": "P001",
+      "description": "The intranet home: news, company policies, templates, brand guidelines, leadership updates and everything for new starters.",
+      "libraries": [
+        {
+          "name": "News"
+        },
+        {
+          "name": "Company Policies"
+        },
+        {
+          "name": "Templates"
+        },
+        {
+          "name": "Brand & Comms"
+        },
+        {
+          "name": "Leadership Updates"
+        },
+        {
+          "name": "New Starters"
+        }
+      ]
+    },
+    {
+      "id": "ops",
+      "name": "Hotel Operations",
+      "site_alias": "Operations",
+      "head": "P003",
+      "description": "Brand standards, hotel fact sheets, brand audits, operating procedures and area reviews for all 32 hotels.",
+      "libraries": [
+        {
+          "name": "Brand Standards"
+        },
+        {
+          "name": "Hotel Fact Sheets"
+        },
+        {
+          "name": "Brand Audits"
+        },
+        {
+          "name": "Operating Procedures"
+        },
+        {
+          "name": "Area Reviews"
+        }
+      ]
+    },
+    {
+      "id": "revenue",
+      "name": "Revenue & Distribution",
+      "site_alias": "Revenue",
+      "head": "P008",
+      "description": "Pricing strategy, rate loading, distribution and channels, central reservations procedures, forecasts and the weekly commercial pack.",
+      "libraries": [
+        {
+          "name": "Revenue Strategy"
+        },
+        {
+          "name": "Pricing & Rates"
+        },
+        {
+          "name": "Distribution & Channels"
+        },
+        {
+          "name": "Central Reservations"
+        },
+        {
+          "name": "Forecasts & Pace"
+        }
+      ]
+    },
+    {
+      "id": "sales",
+      "name": "Sales & Events",
+      "site_alias": "Sales",
+      "head": "P009",
+      "description": "Corporate, agency and group sales: proposals and RFPs, account plans, event contracts and BEOs, and the events playbook.",
+      "libraries": [
+        {
+          "name": "Proposals & RFPs"
+        },
+        {
+          "name": "Account Plans"
+        },
+        {
+          "name": "Event Contracts & BEOs"
+        },
+        {
+          "name": "Sales Playbook"
+        },
+        {
+          "name": "Event Templates"
+        }
+      ]
+    },
+    {
+      "id": "fnb",
+      "name": "Food & Beverage",
+      "site_alias": "FoodBeverage",
+      "head": "P010",
+      "description": "Restaurant and bar concepts, menus and recipe specifications, food safety and HACCP, allergens, supplier specifications and F&B performance.",
+      "libraries": [
+        {
+          "name": "Menus & Recipes"
+        },
+        {
+          "name": "Food Safety & HACCP"
+        },
+        {
+          "name": "Allergens"
+        },
+        {
+          "name": "Supplier Specifications"
+        },
+        {
+          "name": "F&B Performance"
+        }
+      ]
+    },
+    {
+      "id": "guest",
+      "name": "Loyalty & Guest Experience",
+      "site_alias": "GuestExperience",
+      "head": "P011",
+      "description": "Garland Rewards, guest relations and service recovery, resolution letters, guest satisfaction and online reputation.",
+      "libraries": [
+        {
+          "name": "Guest Cases & Letters"
+        },
+        {
+          "name": "Garland Rewards"
+        },
+        {
+          "name": "Guest Insight"
+        },
+        {
+          "name": "Service Recovery"
+        }
+      ]
+    },
+    {
+      "id": "owners",
+      "name": "Development & Owner Relations",
+      "site_alias": "Owners",
+      "head": "P006",
+      "description": "Owner reports, management and franchise agreements, PIPs and capex, owner correspondence and the development pipeline. Restricted to the development, owner relations, finance and executive teams.",
+      "libraries": [
+        {
+          "name": "Owner Reports"
+        },
+        {
+          "name": "Agreements"
+        },
+        {
+          "name": "PIPs & Capex"
+        },
+        {
+          "name": "Owner Correspondence"
+        },
+        {
+          "name": "Development Pipeline"
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "name": "People & Culture",
+      "site_alias": "People",
+      "head": "P005",
+      "description": "HR policies and the colleague handbook, recruitment, learning and apprenticeships, reward and benefits, and wellbeing.",
+      "libraries": [
+        {
+          "name": "HR Policies"
+        },
+        {
+          "name": "Recruitment"
+        },
+        {
+          "name": "Learning & Development"
+        },
+        {
+          "name": "Reward & Benefits"
+        },
+        {
+          "name": "Wellbeing"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "Finance & Governance",
+      "site_alias": "Finance",
+      "head": "P002",
+      "description": "Management accounts, budgets and forecasts, fee billing, procurement and supplier contracts, expenses, and board and governance papers.",
+      "libraries": [
+        {
+          "name": "Management Accounts"
+        },
+        {
+          "name": "Budgets & Forecasts"
+        },
+        {
+          "name": "Procurement & Contracts"
+        },
+        {
+          "name": "Expenses"
+        },
+        {
+          "name": "Board & Governance"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "Technology & Data",
+      "site_alias": "Technology",
+      "head": "P007",
+      "description": "IT and acceptable use policies, systems and architecture, data protection and PCI DSS, projects (including the Copilot pilot) and the service desk.",
+      "libraries": [
+        {
+          "name": "IT Policies"
+        },
+        {
+          "name": "Systems & Architecture"
+        },
+        {
+          "name": "Data Protection"
+        },
+        {
+          "name": "Projects"
+        },
+        {
+          "name": "Service Desk"
+        }
+      ]
+    },
+    {
+      "id": "hss",
+      "name": "Health, Safety & Security",
+      "site_alias": "HealthSafety",
+      "head": "P012",
+      "description": "H&S policy and procedures, incident reports and investigations, fire safety, risk assessments, and security and crisis management.",
+      "libraries": [
+        {
+          "name": "H&S Policies"
+        },
+        {
+          "name": "Incident Reports"
+        },
+        {
+          "name": "Fire Safety"
+        },
+        {
+          "name": "Risk Assessments"
+        },
+        {
+          "name": "Security & Resilience"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "P001",
+      "name": "Imogen Hartley-Rowe",
+      "title": "Chief Executive Officer, UK & Ireland",
+      "department": "hub",
+      "manager": null,
+      "email": "imogen.hartley-rowe@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0101",
+      "location": "London",
+      "start_date": "2019-04-01",
+      "bio": "Hotelier for 25 years, starting as a graduate trainee in rooms division and later running two of the company's flagship London hotels. Leads the executive team, the owner and franchisee relationships at the top level, and the 'Full Bloom 2030' strategy.",
+      "persona_notes": "Warm, brisk and very commercial. Thinks in RevPAR index and owner returns, but always asks 'what did the guest feel?'. Wants one-page summaries before every owner dinner and gets frustrated when numbers in different packs disagree. Sponsor of the Copilot pilot."
+    },
+    {
+      "id": "P002",
+      "name": "Rajesh Menon",
+      "title": "Chief Financial Officer",
+      "department": "finance",
+      "manager": "P001",
+      "email": "rajesh.menon@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0102",
+      "location": "London",
+      "start_date": "2017-09-04",
+      "bio": "Chartered accountant (FCA) who joined from a listed leisure group. Responsible for finance, fee income, owner accounting, procurement, technology and the board reporting cycle.",
+      "persona_notes": "Precise and sceptical. Wants every number to tie back to the general ledger and the hotel-month data. Worried about fee income concentration in London and about agency labour costs. Will ask 'is this flash or closed?'."
+    },
+    {
+      "id": "P003",
+      "name": "Siobhán Gallagher",
+      "title": "Chief Operating Officer",
+      "department": "ops",
+      "manager": "P001",
+      "email": "siobhan.gallagher@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0103",
+      "location": "London",
+      "start_date": "2018-02-12",
+      "bio": "Former general manager of the Dublin and Edinburgh hotels. Leads hotel operations across all 32 hotels, brand standards, food and beverage, and health, safety and security.",
+      "persona_notes": "Energetic, walks every hotel twice a year, and is fiercely protective of GMs. Has a list of 'repeat offenders' on brand audits. Wants consistent area review packs and less time spent reformatting reports. Currently focused on Leeds and on the allergen incident in Glasgow."
+    },
+    {
+      "id": "P004",
+      "name": "Marcus Delaney-Shaw",
+      "title": "Chief Commercial Officer",
+      "department": "revenue",
+      "manager": "P001",
+      "email": "marcus.delaney-shaw@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0104",
+      "location": "London",
+      "start_date": "2020-06-01",
+      "bio": "Commercial leader with a background in airline revenue management. Leads revenue and distribution, central reservations, sales and events, marketing, and the Garland Rewards loyalty programme in the UK and Ireland.",
+      "persona_notes": "Data-driven and impatient. Lives in the weekly commercial call and the pace reports. Pushes direct booking share and Garland member contribution hard. Wants Copilot to turn the Monday pack into a two-paragraph narrative."
+    },
+    {
+      "id": "P005",
+      "name": "Nkechi Obi",
+      "title": "Chief People Officer",
+      "department": "people",
+      "manager": "P001",
+      "email": "nkechi.obi@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0105",
+      "location": "London",
+      "start_date": "2021-01-11",
+      "bio": "HR director who previously led people teams in retail and travel. Responsible for HR policy, recruitment, learning, reward, wellbeing and employee relations for central and managed-hotel colleagues.",
+      "persona_notes": "Thoughtful, values-led, and worried about hotel staff turnover and agency spend. Champions the apprenticeship programme. Asks for plain English in every policy and is cautious about salary data turning up in the wrong place."
+    },
+    {
+      "id": "P006",
+      "name": "Alasdair Fraser",
+      "title": "Chief Development Officer",
+      "department": "owners",
+      "manager": "P001",
+      "email": "alasdair.fraser@marrigoldhotels.co.uk",
+      "phone": "+44 131 496 0106",
+      "location": "Edinburgh",
+      "start_date": "2016-05-16",
+      "bio": "Chartered surveyor who has signed most of the hotels added in the last decade. Leads development, conversions, owner relations and franchise performance.",
+      "persona_notes": "Deal-maker, charming with owners, optimistic about the pipeline. Hates surprises in owner meetings. Wants every owner's history (agreement terms, PIP status, complaints, performance tests) in one view before he picks up the phone."
+    },
+    {
+      "id": "P007",
+      "name": "Tomasz Wójcik",
+      "title": "Director of Technology & Data",
+      "department": "tech",
+      "manager": "P002",
+      "email": "tomasz.wojcik@marrigoldhotels.co.uk",
+      "phone": "+44 161 496 0107",
+      "location": "Manchester",
+      "start_date": "2019-10-07",
+      "bio": "Runs the technology team, the Hostara PMS and YieldPilot integrations, the data warehouse, Power BI and the Microsoft 365 tenant, including the Copilot pilot set-up.",
+      "persona_notes": "Pragmatic, slightly weary. Keeps reminding people that 'Copilot shows you what you can already see' and that SharePoint permissions are a mess after years of sprawl. Wants sensitivity labels before wider roll-out."
+    },
+    {
+      "id": "P008",
+      "name": "Hannah Okoro",
+      "title": "Director of Revenue & Distribution",
+      "department": "revenue",
+      "manager": "P004",
+      "email": "hannah.okoro@marrigoldhotels.co.uk",
+      "phone": "+44 161 496 0108",
+      "location": "Manchester",
+      "start_date": "2018-11-19",
+      "bio": "Leads the cluster revenue managers, central reservations, distribution and channel management, and the pricing strategy for every brand.",
+      "persona_notes": "Calm, analytical, protective of rate integrity. Fights OTA dependency and last-minute discounting by GMs. Wants a reliable explanation of RevPAR index movements without building it by hand every week."
+    },
+    {
+      "id": "P009",
+      "name": "Charlotte Beaumont",
+      "title": "Director of Sales & Events",
+      "department": "sales",
+      "manager": "P004",
+      "email": "charlotte.beaumont@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0109",
+      "location": "London",
+      "start_date": "2017-03-06",
+      "bio": "Leads corporate, agency and group sales and the events teams across the portfolio, including the national accounts and the annual corporate RFP season.",
+      "persona_notes": "Relationship-driven and competitive. Knows every key account contact personally. Worried about the Northvale Pharmaceuticals conference room-block pickup and about contract terms being copied from old templates."
+    },
+    {
+      "id": "P010",
+      "name": "Luca Moretti",
+      "title": "Director of Food & Beverage",
+      "department": "fnb",
+      "manager": "P003",
+      "email": "luca.moretti@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0110",
+      "location": "London",
+      "start_date": "2020-09-14",
+      "bio": "Restaurateur turned hotel F&B leader. Responsible for restaurant and bar concepts, banqueting, menu engineering, food safety and allergen management across the portfolio.",
+      "persona_notes": "Passionate about food, less patient with paperwork. Shaken by the Glasgow allergen incident and pushing for one allergen matrix across all hotels. Wants menu costings and margin analysis done faster."
+    },
+    {
+      "id": "P011",
+      "name": "Aisling Byrne",
+      "title": "Director of Loyalty & Guest Experience",
+      "department": "guest",
+      "manager": "P004",
+      "email": "aisling.byrne@marrigoldhotels.co.uk",
+      "phone": "+353 1 555 0111",
+      "location": "Dublin",
+      "start_date": "2019-07-22",
+      "bio": "Leads the Garland Rewards programme in the UK and Ireland, guest relations and service recovery, guest satisfaction surveys and online reputation.",
+      "persona_notes": "Guest-obsessed and articulate. Wants every complaint letter to sound human, not legal. Worried about the rise in cleanliness complaints and about Garland elite benefits not being honoured at check-in."
+    },
+    {
+      "id": "P012",
+      "name": "Gavin Tennant",
+      "title": "Head of Health, Safety & Security",
+      "department": "hss",
+      "manager": "P003",
+      "email": "gavin.tennant@marrigoldhotels.co.uk",
+      "phone": "+44 161 496 0112",
+      "location": "Manchester",
+      "start_date": "2016-08-01",
+      "bio": "Chartered safety practitioner (CMIOSH). Owns the H&S management system, fire safety, RIDDOR reporting, security and crisis management for managed hotels, and sets standards for franchised hotels.",
+      "persona_notes": "Methodical and blunt. Wants incidents logged the same day and root causes that aren't just 'human error'. Pain point: chasing hotels for fire risk assessment actions and investigation reports."
+    },
+    {
+      "id": "P013",
+      "name": "Fiona McCallum",
+      "title": "Head of Owner Relations",
+      "department": "owners",
+      "manager": "P006",
+      "email": "fiona.mccallum@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0113",
+      "location": "London",
+      "start_date": "2018-01-15",
+      "bio": "Manages relationships with the owners of managed hotels and with franchisees: owner reports, budgets approval, capex and PIP negotiations and agreement compliance.",
+      "persona_notes": "Diplomatic and very organised. Produces a monthly report for every managed hotel and dreads the week it is due. Wants owner reports drafted from the numbers so she can spend time on the commentary."
+    },
+    {
+      "id": "P014",
+      "name": "David Achebe",
+      "title": "Financial Controller",
+      "department": "finance",
+      "manager": "P002",
+      "email": "david.achebe@marrigoldhotels.co.uk",
+      "phone": "+44 161 496 0114",
+      "location": "Manchester",
+      "start_date": "2019-03-04",
+      "bio": "Runs month-end close for the company and the managed-hotel accounting team, fee billing to owners and franchisees, and the external audit.",
+      "persona_notes": "Detail-oriented, dry humour. Dislikes manual journals and late hotel submissions. Wants variance commentary drafted from the data and an easy way to find which owners are late paying fees."
+    },
+    {
+      "id": "P015",
+      "name": "Callum Reid",
+      "title": "Area Director of Operations - North, Scotland & Ireland",
+      "department": "ops",
+      "manager": "P003",
+      "email": "callum.reid@marrigoldhotels.co.uk",
+      "phone": "+44 141 496 0115",
+      "location": "Glasgow",
+      "start_date": "2017-06-19",
+      "bio": "Oversees the general managers of the managed hotels in the North of England, Scotland, Northern Ireland and Ireland, and supports franchised hotels in those regions.",
+      "persona_notes": "Hands-on, always on the road, writes area reviews on his phone. Leeds is keeping him up at night. Wants a quick read-out of each hotel before he walks in the door."
+    },
+    {
+      "id": "P016",
+      "name": "Sophie Lindqvist",
+      "title": "Area Director of Operations - London, South & Midlands",
+      "department": "ops",
+      "manager": "P003",
+      "email": "sophie.lindqvist@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0116",
+      "location": "London",
+      "start_date": "2021-04-26",
+      "bio": "Oversees the general managers of the managed hotels in London, the South, Wales and the Midlands.",
+      "persona_notes": "Structured and data-literate. Runs tight monthly reviews with her GMs. Focused on Birmingham Jewellery Quarter's food hygiene rating and on agency labour costs in London."
+    },
+    {
+      "id": "P017",
+      "name": "Benedict Osei",
+      "title": "General Manager, Marrigold London Bankside",
+      "department": "ops",
+      "manager": "P016",
+      "email": "benedict.osei@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0117",
+      "location": "London",
+      "start_date": "2020-02-03",
+      "bio": "Runs the flagship 420-room hotel and conference centre on the South Bank, the largest events venue in the portfolio.",
+      "persona_notes": "Polished and ambitious. Juggles big conferences, VIP arrivals and an owner who reads every line of the monthly report. Wants Copilot to prepare his owner meeting briefing."
+    },
+    {
+      "id": "P018",
+      "name": "Eleanor Pryce",
+      "title": "General Manager, The Wharton London (Goldleaf Collection)",
+      "department": "ops",
+      "manager": "P016",
+      "email": "eleanor.pryce@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0118",
+      "location": "London",
+      "start_date": "2022-08-15",
+      "bio": "Leads the luxury Goldleaf hotel in Covent Garden, its two restaurants and its private dining business.",
+      "persona_notes": "Perfectionist, guest-recognition obsessive. Hates generic templates. Wants personalised guest correspondence in the Goldleaf tone of voice."
+    },
+    {
+      "id": "P019",
+      "name": "Jamal Haddad",
+      "title": "General Manager, Marrigold Manchester Piccadilly",
+      "department": "ops",
+      "manager": "P015",
+      "email": "jamal.haddad@marrigoldhotels.co.uk",
+      "phone": "+44 161 496 0119",
+      "location": "Manchester",
+      "start_date": "2019-05-13",
+      "bio": "Runs the 310-room city-centre hotel that will host the Northvale Pharmaceuticals sales conference in February 2027.",
+      "persona_notes": "Upbeat, people-first, a bit disorganised with email. Wants help keeping on top of the conference planning actions and the room-block pickup."
+    },
+    {
+      "id": "P020",
+      "name": "Morag Sinclair",
+      "title": "General Manager, Marrigold Edinburgh Haymarket",
+      "department": "ops",
+      "manager": "P015",
+      "email": "morag.sinclair@marrigoldhotels.co.uk",
+      "phone": "+44 131 496 0120",
+      "location": "Edinburgh",
+      "start_date": "2016-09-26",
+      "bio": "Long-serving GM of the 260-room Edinburgh hotel, which makes a large share of its profit during the August festivals.",
+      "persona_notes": "Experienced, protective of her team, wary of head office initiatives. Her owner is pressing on GOP and on the refurbishment timetable."
+    },
+    {
+      "id": "P021",
+      "name": "Ciarán Doherty",
+      "title": "General Manager, Marrigold Dublin Docklands",
+      "department": "ops",
+      "manager": "P015",
+      "email": "ciaran.doherty@marrigoldhotels.co.uk",
+      "phone": "+353 1 555 0121",
+      "location": "Dublin",
+      "start_date": "2021-11-08",
+      "bio": "Runs the 268-room Dublin hotel, the best performer against budget in 2026, and acts as the senior GM for Ireland.",
+      "persona_notes": "Confident, competitive, likes to share his numbers. Reports to the owner in euros and to head office in sterling, and is tired of reconciling the two."
+    },
+    {
+      "id": "P022",
+      "name": "Rachel Whitcombe",
+      "title": "General Manager, Marrigold Leeds City",
+      "department": "ops",
+      "manager": "P015",
+      "email": "rachel.whitcombe@marrigoldhotels.co.uk",
+      "phone": "+44 113 496 0122",
+      "location": "Leeds",
+      "start_date": "2023-03-20",
+      "bio": "GM of the 220-room Leeds hotel. In May 2026 she moved housekeeping to an outsourced contractor to save cost, and guest scores have since fallen.",
+      "persona_notes": "Under pressure and defensive about the outsourcing decision, but honest about the problem. Needs a recovery plan that the owner and the COO will both accept."
+    },
+    {
+      "id": "P023",
+      "name": "Kirsty Holloway",
+      "title": "Cluster Revenue Manager - North",
+      "department": "revenue",
+      "manager": "P008",
+      "email": "kirsty.holloway@marrigoldhotels.co.uk",
+      "phone": "+44 161 496 0123",
+      "location": "Manchester",
+      "start_date": "2022-04-04",
+      "bio": "Sets prices and manages inventory for eight hotels in the North of England and Scotland using YieldPilot and Hostara.",
+      "persona_notes": "Learner persona. Excel power user, new to Copilot. Spends Monday mornings building pace and pickup reports by hand. Wants to explain RevPAR index movements to GMs without a 20-tab workbook."
+    },
+    {
+      "id": "P024",
+      "name": "Daniel Ferreira",
+      "title": "Central Reservations Manager",
+      "department": "revenue",
+      "manager": "P008",
+      "email": "daniel.ferreira@marrigoldhotels.co.uk",
+      "phone": "+44 161 496 0124",
+      "location": "Manchester",
+      "start_date": "2018-07-09",
+      "bio": "Leads the Manchester central reservations team that answers calls, emails and the reservations shared mailbox for all managed hotels.",
+      "persona_notes": "Practical and service-minded. The reservations inbox is his headache: group requests, card details sent by email and duplicate messages. Wants a triage agent that routes correctly."
+    },
+    {
+      "id": "P025",
+      "name": "Amelia Chen",
+      "title": "Senior Group & Events Sales Manager",
+      "department": "sales",
+      "manager": "P009",
+      "email": "amelia.chen@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0125",
+      "location": "London",
+      "start_date": "2021-09-13",
+      "bio": "Converts conference and group enquiries into contracts for the London and Midlands hotels and looks after several key accounts.",
+      "persona_notes": "Learner persona. Fast, persuasive, behind on admin. Writes proposals from old ones and sometimes leaves the wrong client's name in. Wants proposals and BEOs drafted from the event record."
+    },
+    {
+      "id": "P026",
+      "name": "Owen Pritchard",
+      "title": "Conference & Events Manager, Marrigold London Bankside",
+      "department": "sales",
+      "manager": "P009",
+      "email": "owen.pritchard@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0126",
+      "location": "London",
+      "start_date": "2019-01-21",
+      "bio": "Runs event operations at the Bankside conference centre: BEOs, room set-ups, AV, dietary requirements and event-day delivery.",
+      "persona_notes": "Calm under pressure, lives in BEOs and function sheets. Worried that dietary and allergen information gets lost between sales and the kitchen."
+    },
+    {
+      "id": "P027",
+      "name": "Gareth Llewellyn",
+      "title": "Group Executive Chef",
+      "department": "fnb",
+      "manager": "P010",
+      "email": "gareth.llewellyn@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0127",
+      "location": "London",
+      "start_date": "2017-11-06",
+      "bio": "Sets culinary standards, recipe specifications and menu costings across the portfolio and supports hotel head chefs.",
+      "persona_notes": "Traditional, proud, hands-on. Distrusts anything that might change a recipe without checking allergens. Wants recipe cards and allergen matrices kept in one place."
+    },
+    {
+      "id": "P028",
+      "name": "Nadia Karim",
+      "title": "Food Safety & Allergen Manager",
+      "department": "fnb",
+      "manager": "P010",
+      "email": "nadia.karim@marrigoldhotels.co.uk",
+      "phone": "+44 121 496 0128",
+      "location": "Birmingham",
+      "start_date": "2022-02-28",
+      "bio": "Runs the internal food safety audit programme, HACCP plans, allergen controls and liaison with local authority environmental health officers.",
+      "persona_notes": "Meticulous and evidence-driven. Leading the Glasgow allergen investigation and the Birmingham re-rating request. Wants audit findings turned into action plans quickly."
+    },
+    {
+      "id": "P029",
+      "name": "Zoe Adeyemi",
+      "title": "Guest Relations Manager",
+      "department": "guest",
+      "manager": "P011",
+      "email": "zoe.adeyemi@marrigoldhotels.co.uk",
+      "phone": "+44 161 496 0129",
+      "location": "Manchester",
+      "start_date": "2020-10-12",
+      "bio": "Leads the central guest care team that handles escalated complaints, the guest care shared mailbox, service recovery and resolution letters.",
+      "persona_notes": "Learner persona. Empathetic and quick, but drowning in letters. Wants consistent, warm resolution letters and help spotting complaint trends by hotel."
+    },
+    {
+      "id": "P030",
+      "name": "Patrick Nolan",
+      "title": "Garland Rewards Programme Manager",
+      "department": "guest",
+      "manager": "P011",
+      "email": "patrick.nolan@marrigoldhotels.co.uk",
+      "phone": "+353 1 555 0130",
+      "location": "Dublin",
+      "start_date": "2021-03-15",
+      "bio": "Runs Garland Rewards in the UK and Ireland: tier benefits, points promotions, member campaigns and the points-liability reporting.",
+      "persona_notes": "Numbers-minded and campaign-driven. Owns the member extract for the Winter Escapes campaign. Needs reminding about consent and data minimisation."
+    },
+    {
+      "id": "P031",
+      "name": "Harriet Lowell",
+      "title": "Franchise & Owner Relations Manager",
+      "department": "owners",
+      "manager": "P013",
+      "email": "harriet.lowell@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0131",
+      "location": "London",
+      "start_date": "2020-05-18",
+      "bio": "Manages franchisee relationships: brand compliance, performance tests, PIPs and franchise fee queries.",
+      "persona_notes": "Firm but fair. Dealing with the Bloom Blackpool performance test and the PIP backlog. Wants each franchise agreement's key terms summarised."
+    },
+    {
+      "id": "P032",
+      "name": "Vikram Desai",
+      "title": "Development Manager",
+      "department": "owners",
+      "manager": "P006",
+      "email": "vikram.desai@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0132",
+      "location": "London",
+      "start_date": "2022-07-11",
+      "bio": "Works on new hotel signings and conversions: feasibility studies, owner pitches and technical services handover.",
+      "persona_notes": "Analytical and eager. Builds the pipeline tracker and feasibility models. Wants market studies summarised quickly."
+    },
+    {
+      "id": "P033",
+      "name": "Grace Mwangi",
+      "title": "Brand Standards & Quality Manager",
+      "department": "ops",
+      "manager": "P003",
+      "email": "grace.mwangi@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0133",
+      "location": "London",
+      "start_date": "2019-08-05",
+      "bio": "Runs the brand standards audit programme with the external auditor, tracks corrective actions and maintains the brand standards manuals.",
+      "persona_notes": "Fair, thorough, a stickler for evidence photos. Spends hours turning audit reports into action plans. Wants patterns across audits spotted for her."
+    },
+    {
+      "id": "P034",
+      "name": "Ruth Kowalczyk",
+      "title": "HR Business Partner",
+      "department": "people",
+      "manager": "P005",
+      "email": "ruth.kowalczyk@marrigoldhotels.co.uk",
+      "phone": "+44 161 496 0134",
+      "location": "Manchester",
+      "start_date": "2020-01-27",
+      "bio": "Supports hotel GMs and central managers on recruitment, absence, conduct, TUPE and restructures.",
+      "persona_notes": "Calm, policy-minded. Answers the same handbook questions every week. Involved in the TUPE questions from the Leeds housekeeping outsourcing."
+    },
+    {
+      "id": "P035",
+      "name": "Liam O'Sullivan",
+      "title": "Talent & Learning Manager",
+      "department": "people",
+      "manager": "P005",
+      "email": "liam.osullivan@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0135",
+      "location": "London",
+      "start_date": "2021-06-07",
+      "bio": "Runs onboarding, the hospitality apprenticeship programme, the GM development programme and the Copilot learning pathway.",
+      "persona_notes": "Enthusiastic, slightly over-committed. Wants training materials turned into quick reference guides."
+    },
+    {
+      "id": "P036",
+      "name": "Megan Price",
+      "title": "Management Accountant",
+      "department": "finance",
+      "manager": "P014",
+      "email": "megan.price@marrigoldhotels.co.uk",
+      "phone": "+44 161 496 0136",
+      "location": "Manchester",
+      "start_date": "2023-09-04",
+      "bio": "Prepares hotel-level management accounts, fee calculations, owner report numbers and the monthly variance analysis.",
+      "persona_notes": "Learner persona. Strong in Excel, new to hotels. Asks 'why is GOP calculated like that?'. Wants to analyse hotel-month data without rebuilding pivot tables every month."
+    },
+    {
+      "id": "P037",
+      "name": "Stuart Bell",
+      "title": "Procurement Manager",
+      "department": "finance",
+      "manager": "P002",
+      "email": "stuart.bell@marrigoldhotels.co.uk",
+      "phone": "+44 161 496 0137",
+      "location": "Manchester",
+      "start_date": "2018-04-23",
+      "bio": "Runs group procurement: national supplier contracts, tenders, supplier performance and contract renewals.",
+      "persona_notes": "Process-driven, keeps his own contract spreadsheet. Linen and housekeeping contracts are up for renewal. Wants contract summaries and renewal dates at his fingertips."
+    },
+    {
+      "id": "P038",
+      "name": "Aditi Sharma",
+      "title": "Information Security & Data Protection Manager",
+      "department": "tech",
+      "manager": "P007",
+      "email": "aditi.sharma@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0138",
+      "location": "London",
+      "start_date": "2021-02-15",
+      "bio": "The company's Data Protection Officer contact and information security lead: UK GDPR and Irish DPC compliance, PCI DSS, subject access requests and security awareness.",
+      "persona_notes": "Careful and principled. Alarmed by card numbers in mailboxes and guest data in shared folders. Wants Copilot rolled out with labels and DLP, not before."
+    },
+    {
+      "id": "P039",
+      "name": "Kieran Walsh",
+      "title": "Health & Safety Advisor",
+      "department": "hss",
+      "manager": "P012",
+      "email": "kieran.walsh@marrigoldhotels.co.uk",
+      "phone": "+44 7700 900 139",
+      "location": "Field-based",
+      "start_date": "2022-10-03",
+      "bio": "Visits hotels to audit H&S, investigate serious incidents, support fire risk assessments and train duty managers.",
+      "persona_notes": "Practical, good with hotel teams. Writes investigation reports late at night. Wants incident reports drafted from his site notes."
+    },
+    {
+      "id": "P040",
+      "name": "Lucy Fenwick",
+      "title": "Executive Assistant to the CEO",
+      "department": "hub",
+      "manager": "P001",
+      "email": "lucy.fenwick@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0140",
+      "location": "London",
+      "start_date": "2018-06-11",
+      "bio": "Supports the CEO and executive team: diaries, executive committee papers, owner dinners and the action log.",
+      "persona_notes": "Highly organised. Keeps the exec action log and chases owners. Wants meeting actions pulled from recaps automatically."
+    },
+    {
+      "id": "P041",
+      "name": "Jonah Abrams",
+      "title": "Internal Communications & Brand Manager",
+      "department": "hub",
+      "manager": "P004",
+      "email": "jonah.abrams@marrigoldhotels.co.uk",
+      "phone": "+44 20 7946 0141",
+      "location": "London",
+      "start_date": "2020-11-02",
+      "bio": "Runs internal communications, the intranet, brand guidelines and colleague recognition.",
+      "persona_notes": "Creative and deadline-driven. Brand guardian for all five brands. Wants news posts drafted quickly in the house style."
+    },
+    {
+      "id": "P042",
+      "name": "Tasha Greenwood",
+      "title": "Front Office Manager, Marrigold Leeds City",
+      "department": "ops",
+      "manager": "P022",
+      "email": "tasha.greenwood@marrigoldhotels.co.uk",
+      "phone": "+44 113 496 0142",
+      "location": "Leeds",
+      "start_date": "2021-08-23",
+      "bio": "Runs reception, concierge and night audit at the Leeds hotel and handles most guest complaints in person.",
+      "persona_notes": "Learner persona. Front-line, on her feet all day, uses Teams on her phone. Wants quick answers from the SOPs and help replying to guest reviews."
+    },
+    {
+      "id": "P043",
+      "name": "Elena Petrova",
+      "title": "Revenue & Distribution Analyst",
+      "department": "revenue",
+      "manager": "P008",
+      "email": "elena.petrova@marrigoldhotels.co.uk",
+      "phone": "+44 161 496 0143",
+      "location": "Manchester",
+      "start_date": "2024-01-08",
+      "bio": "Maintains the hotel-month performance data, comp set data and the weekly commercial pack in Power BI.",
+      "persona_notes": "Data-savvy and precise. Checks every Copilot answer against the source. Frustrated that people copy numbers from old packs."
+    },
+    {
+      "id": "P044",
+      "name": "Hamish Grant",
+      "title": "Account Director, Corporate & Agency",
+      "department": "sales",
+      "manager": "P009",
+      "email": "hamish.grant@marrigoldhotels.co.uk",
+      "phone": "+44 131 496 0144",
+      "location": "Edinburgh",
+      "start_date": "2019-02-18",
+      "bio": "Manages corporate and travel management company accounts in Scotland, the North and Ireland, and leads the annual rate negotiations.",
+      "persona_notes": "Old-school relationship seller. Writes long emails. Wants RFP responses and account reviews drafted from the account data."
+    }
+  ]
+}

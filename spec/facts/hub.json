@@ -1,0 +1,148 @@
+[
+ {
+  "id": "hub_copilot_pilot_users",
+  "category": "Technology",
+  "question": "How many colleagues are in the Microsoft 365 Copilot pilot?",
+  "sql": "SELECT SUM(copilot_pilot) FROM employees",
+  "format": "int",
+  "sources": [
+   "employees",
+   "hub-copilot-pilot-faq",
+   "hub-ceo-update-nov26"
+  ]
+ },
+ {
+  "id": "hub_audit_pass_rate_2026",
+  "category": "Operations",
+  "question": "What share of 2026 brand audits completed so far were a first-time Pass?",
+  "sql": "SELECT ROUND(100.0*SUM(result='Pass')/COUNT(*),1) || '%' FROM brand_audits WHERE audit_year='2026' AND status='Completed'",
+  "sources": [
+   "brand_audits",
+   "hub-full-bloom-2030"
+  ]
+ },
+ {
+  "id": "hub_garland_share_ytd",
+  "category": "Loyalty",
+  "question": "What share of room nights came from Garland Rewards members in January-November 2026 (simple average across hotels and months)?",
+  "sql": "SELECT ROUND(AVG(garland_share)*100,1) || '%' FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-11'",
+  "sources": [
+   "hotel_month",
+   "hub-full-bloom-2030"
+  ]
+ },
+ {
+  "id": "hub_lunch_cap",
+  "category": "Policy",
+  "question": "What is the lunch cap in the expenses policy?",
+  "answer": "£15 per person (when working more than 5 hours away from base)",
+  "sources": [
+   "hub-expenses-policy-v2"
+  ]
+ },
+ {
+  "id": "hub_evening_meal_cap",
+  "category": "Policy",
+  "question": "What is the evening meal cap in the expenses policy?",
+  "answer": "£35 per person, only when staying away overnight; no alcohol on solo or colleague-only meals",
+  "sources": [
+   "hub-expenses-policy-v2"
+  ]
+ },
+ {
+  "id": "hub_entertainment_cap",
+  "category": "Policy",
+  "question": "What is the limit for client, owner and franchisee entertainment?",
+  "answer": "£60 per head including drinks and service, approved in advance by a director, with the name and organisation of every attendee",
+  "sources": [
+   "hub-expenses-policy-v2"
+  ]
+ },
+ {
+  "id": "hub_claim_deadline",
+  "category": "Policy",
+  "question": "How long do colleagues have to submit an expense claim?",
+  "answer": "30 days from the expense date; claims over 90 days old are not paid",
+  "sources": [
+   "hub-expenses-policy-v2"
+  ]
+ },
+ {
+  "id": "hub_expenses_changes",
+  "category": "Policy",
+  "question": "What changed between the draft (v0.3) and the approved expenses policy (v2.0)?",
+  "answer": "Lunch cap £12 to £15, evening meal £30 to £35, breakfast £10 to £12; alcohol no longer allowed on solo meals; entertainment £50 to £60 a head with attendee names required; submission 60 days to 30 days; EUR claims and duplicate checks added",
+  "sources": [
+   "hub-expenses-policy-v1",
+   "hub-expenses-policy-v2"
+  ]
+ },
+ {
+  "id": "hub_gifts_limit",
+  "category": "Policy",
+  "question": "What is the gifts and hospitality limit in the code of conduct?",
+  "answer": "£50; anything above must be declared in the Gifts & Hospitality Register within 5 working days and approved by your line manager",
+  "sources": [
+   "hub-code-of-conduct"
+  ]
+ },
+ {
+  "id": "hub_gm_recovery_limit",
+  "category": "Policy",
+  "question": "What compensation can a General Manager authorise under the service recovery policy?",
+  "answer": "A refund of one night, or up to £250, or up to 15,000 Garland points",
+  "sources": [
+   "hub-service-recovery-policy"
+  ]
+ },
+ {
+  "id": "hub_major_incident_escalation",
+  "category": "Health & safety",
+  "question": "How quickly must a Major incident be escalated?",
+  "answer": "By phone to the GM, Area Director and Head of HSS within 1 hour; logged in SafeTrak before the end of the shift (within 24 hours at most)",
+  "sources": [
+   "hub-incident-reporting-proc"
+  ]
+ },
+ {
+  "id": "hub_hotels_target_2030",
+  "category": "Strategy",
+  "question": "How many hotels does Full Bloom 2030 target by 2030?",
+  "answer": "45 hotels",
+  "sources": [
+   "hub-full-bloom-2030",
+   "hub-news-full-bloom-launch"
+  ]
+ },
+ {
+  "id": "hub_leeds_reaudit_moved",
+  "category": "Meetings",
+  "question": "At the Weekly Commercial Call on 10/11/2026, what was decided about the Leeds City re-audit?",
+  "answer": "It was moved from 15/11/2026 to 08/12/2026 with the same QualityLens auditor, with weekly Friday photo updates to the COO.",
+  "sources": [
+   "mtg-commercial-call-2026-11-10"
+  ]
+ },
+ {
+  "id": "hub_dublin_cap_final",
+  "category": "Meetings",
+  "question": "What overbooking cap was agreed for Dublin Docklands, and from when?",
+  "answer": "2% on nights forecast above 95% occupancy, from 01/12/2026, reviewed at the end of January (agreed 24/11/2026; interim 2% manual cut for November weekends agreed 10/11/2026).",
+  "sources": [
+   "mtg-commercial-call-2026-11-10",
+   "mtg-commercial-call-2026-11-24"
+  ]
+ },
+ {
+  "id": "hub_eventsphere_paper_slips",
+  "category": "Meetings",
+  "question": "How many times has the EventSphere re-tender paper action been carried over at the Weekly Commercial Call?",
+  "answer": "It has been carried at every call: due 10/11, then 17/11, then 04/12/2026; still not delivered at 24/11/2026 (owner Charlotte Beaumont).",
+  "sources": [
+   "mtg-commercial-call-2026-11-03",
+   "mtg-commercial-call-2026-11-10",
+   "mtg-commercial-call-2026-11-17",
+   "mtg-commercial-call-2026-11-24"
+  ]
+ }
+]

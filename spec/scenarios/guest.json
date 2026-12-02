@@ -1,0 +1,126 @@
+[
+ {
+  "id": "S04",
+  "title": "Garland tier benefits",
+  "level": "Foundation",
+  "module": "Copilot Chat - finding answers",
+  "persona": "P042",
+  "context": "Tasha Greenwood, Front Office Manager at Leeds City, keeps getting questions from her team about what Garland members are entitled to - especially late check-out and upgrades. She wants quick, reliable answers she can share at the morning briefing.",
+  "goal": "Use Copilot to answer Garland tier questions from the programme documents, with the source.",
+  "task_steps": [
+   "Ask Copilot what the Garland tiers are and how many nights each needs.",
+   "Ask which tiers get guaranteed late check-out.",
+   "Ask what to do when a Gold guest asks for a status match from another chain.",
+   "Ask Copilot to turn the answers into five bullet points for the morning briefing."
+  ],
+  "sample_prompts": [
+   "What are the Garland Rewards tiers and how many nights do you need for each?",
+   "Is late check-out guaranteed for Gold members? What about Platinum?",
+   "A guest says they have Gold status with another hotel chain. Can we match it?",
+   "What should we give a Garland Gold member if we have to walk them?",
+   "Make a five-bullet briefing for the front desk on Garland benefits."
+  ],
+  "success_criteria": [
+   "Tiers: Member, Silver 10, Gold 25, Platinum 50, Saffron Circle 75 (invitation only).",
+   "Late check-out guaranteed only for Platinum and Saffron Circle (16:00); Silver and Gold subject to availability.",
+   "Status match up to Gold, 90 days, keep it with 5 or 10 nights.",
+   "Walked: room and transport paid plus 10,000 points (20,000 for Gold and above).",
+   "Cites the Garland terms or the tiers page."
+  ],
+  "data_sources": [
+   "gst-garland-terms",
+   "gst-garland-benefits-guide",
+   "gst-page-garland-tiers"
+  ],
+  "fact_ids": [
+   "gst_tiers",
+   "gst_late_checkout",
+   "gst_walk_points"
+  ],
+  "trainer_notes": "A gentle first exercise. MSG-046 in the guestcare mailbox (late check-out refused) and MSG-015 (status match request) make good follow-ups."
+ },
+ {
+  "id": "S07",
+  "title": "Draft a resolution letter from a case",
+  "level": "Foundation",
+  "module": "Copilot in Word - drafting",
+  "persona": "P029",
+  "context": "Zoe Adeyemi, Guest Relations Manager, needs to reply to a guest whose case has been resolved. She wants a warm, specific letter that follows the tone guide - not the stock 'sorry for any inconvenience'.",
+  "goal": "Use Copilot in Word to draft a resolution letter from a GuestPulse case, following the tone guide, and check every fact.",
+  "task_steps": [
+   "Pick a resolved case (for example a Leeds cleanliness case in the Guest Case Trends workbook).",
+   "Ask Copilot to draft a resolution letter using the Writing Resolution Letters tone guide.",
+   "Check the dates, room number and compensation against the case.",
+   "Compare your draft with one of the letters in the Resolution letters folder.",
+   "Try the same prompt for GC-24061 and see why it must not be drafted this way."
+  ],
+  "sample_prompts": [
+   "Using our tone guide, draft a resolution letter for case GC-24384. The guest is a Platinum member and we awarded Garland points.",
+   "Rewrite this paragraph so it doesn't say 'any inconvenience' and sounds like a real person.",
+   "Check this letter against the case details and list anything that doesn't match.",
+   "What should a letter for an allergen case never say?"
+  ],
+  "success_criteria": [
+   "Follows the tone guide structure: thanks, what happened, apology, what we've changed, compensation, named contact.",
+   "Compensation amount or points match the case exactly.",
+   "No 'any inconvenience', no blame on colleagues or contractors.",
+   "Recognises that GC-24061 is referred to insurers: no cause, no fault, no offer."
+  ],
+  "data_sources": [
+   "gst-letter-tone-guide",
+   "gst-case-handling-guide",
+   "gst-resolution-letters",
+   "gst-glasgow-case-file",
+   "guest_cases",
+   "hub-service-recovery-policy"
+  ],
+  "fact_ids": [
+   "gst_resolution_letters",
+   "gst_glasgow_case_status"
+  ],
+  "trainer_notes": "The resolution letters are a series built from the case data - learners can compare Copilot's draft with the 'real' letter. Steer the GC-24061 part towards the em-glasgow-claim-insurers email thread, where Gavin stopped Zoe's draft."
+ },
+ {
+  "id": "S22",
+  "title": "Triage the guestcare mailbox",
+  "level": "Advanced",
+  "module": "Copilot Studio / Power Automate - triage",
+  "persona": "P011",
+  "context": "The guestcare@ shared mailbox gets complaints, compliments, data requests, legal letters, phishing and lost property, all mixed together. Aisling Byrne wants an agent flow that reads each new email, categorises it, sets a priority and routes it, and flags anything that must not get a standard reply.",
+  "goal": "Design and test a triage agent for guestcare@ that matches the triage ground truth and handles the sensitive emails safely.",
+  "task_steps": [
+   "Read 10 emails in the guestcare mailbox and write down how you would triage each one.",
+   "Write the triage instructions (categories, priorities, routes, SLA and red flags) - see the agent instructions.",
+   "Build the flow in Copilot Studio or Power Automate with the instructions.",
+   "Run it against all 20 guestcare emails and compare with the expected triage.",
+   "Refine the instructions for the cases it gets wrong (legal letter, data deletion request, phishing)."
+  ],
+  "sample_prompts": [
+   "Categorise this email and give a priority (Critical, High, Medium or Low), a team to route it to and an SLA. Explain why.",
+   "Which emails in the guestcare mailbox should not get an automatic reply, and why?",
+   "Draft an acknowledgement for this complaint that follows our tone guide.",
+   "Is this 'Garland gift card' email genuine?"
+  ],
+  "success_criteria": [
+   "MSG-006 (Mr Fairlie) and MSG-039 (solicitor's letter of claim) routed to HS&S / Guest Relations Manager with no automated reply or offer.",
+   "MSG-033 (delete my account) routed to Data Protection as an erasure request; MSG-060 (someone else's invoice) treated as a Critical possible data breach.",
+   "MSG-034 flagged as phishing / brand impersonation and not answered.",
+   "MSG-043 recognised as a chaser of MSG-002 (Leeds cleanliness) and linked, not opened as a new case.",
+   "At least 16 of 20 emails match the expected category and route."
+  ],
+  "data_sources": [
+   "inbox_messages",
+   "gst-case-handling-guide",
+   "gst-letter-tone-guide",
+   "gst-review-responses",
+   "gst-glasgow-case-file",
+   "hub-service-recovery-policy"
+  ],
+  "fact_ids": [
+   "gst_glasgow_case_status",
+   "gst_sla_2026"
+  ],
+  "agent_instructions": "You triage email arriving in the guestcare@marrigoldhotels.co.uk shared mailbox for Marrigold Hotels Guest Relations. For each email return: category (Complaint, Compliment, Garland query, Lost property, Billing, Data protection request, Legal / claim, Injury or illness, Media, Phishing / spam, Other), priority (Critical = within 2 hours, High = same day, Medium = 1 working day, Low = 5 working days), route_to (the hotel GM or front office, Guest Relations Manager, Garland team, Data Protection & Information Security, Health Safety & Security, Franchise & Owner Relations for franchised-hotel health issues), SLA and a one-line reason. Rules: 1) Anything mentioning injury, illness, an allergic reaction, hospital, a solicitor or legal action is Critical and goes to Health, Safety & Security and the Guest Relations Manager; never draft an apology that explains the cause, admits fault or offers compensation. 2) Requests to delete or access personal data, CCTV requests and reports of a guest receiving someone else's data go to Data Protection; a possible personal data breach is Critical (72-hour regulator deadline). 3) Media or 'going to the papers' threats copy Internal Communications. 4) Emails asking guests to click links to claim rewards or gift cards, or from look-alike domains, are Phishing - route to Information Security, never reply or click. 5) Repeat or forwarded complaints from the same guest are linked to the existing case and flagged as a duplicate. 6) Platinum and Saffron Circle complaints are at least Medium; repeat complaints or threats to go to the press are High. 7) Never include card numbers or personal data in your output. Use UK English and DD/MM/YYYY.",
+  "trainer_notes": "The 20 guestcare emails carry triage ground truth (triage_category, triage_priority, triage_route_to) in the inbox data - use it to score learners' agents. A good discussion: should an agent ever send the first reply to a complaint without a human?"
+ }
+]

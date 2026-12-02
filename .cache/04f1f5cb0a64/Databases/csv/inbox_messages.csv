@@ -1,0 +1,325 @@
+﻿msg_id,mailbox,received,from_name,from_email,subject,body,hotel_id,hotel_name,triage_category,triage_priority,triage_route_to,triage_route_to_name,triage_sla,triage_flags,triage_action,triage_notes
+MSG-001,reservations@marrigoldhotels.co.uk,2026-11-23T07:42,Joanne Vickers,joanne.vickers@kestrel-aviation.co.uk,Crew block w/c 7 December - extra rooms please,"Good morning,
+
+Could you please extend our crew allocation at Marrigold London Heathrow from 12 to 16 rooms per night for 7-11 December? Two additional crews have been rostered on the early Lisbon rotation.
+
+Please confirm at the contracted crew rate and send an updated rooming list template.
+
+Many thanks,
+Joanne Vickers
+Crew Accommodation Manager, Kestrel Aviation Services",MGH03,Marrigold London Heathrow,Amendment - corporate allocation,Medium,P024,Daniel Ferreira,1 working day,key account,Check Heathrow availability and extend the Kestrel crew allocation at the contracted crew rate; confirm to the rota desk.,"Kestrel is a key account; crew rate review for 2027 is under way, so no rate changes in the reply."
+MSG-002,guestcare@marrigoldhotels.co.uk,2026-11-23T07:55,Karen Doyle,karen.doyle@example.com,Hair in the bath and dirty towels - room 512,"I stayed at Marrigold Leeds City on 20-22 November for work. When I got to room 512 there was hair in the bath and a used towel on the back of the door. I asked for it to be cleaned and nobody came. The next day the room wasn't serviced at all.
+
+This is the third time this year. My company books a lot of rooms with you.
+
+Karen Doyle (Fenmoor Insurance)",MGH10,Marrigold Leeds City,Complaint - cleanliness,Medium,P029,Zoe Adeyemi,1 working day (acknowledge),Leeds pattern; key account guest,"Open a guest case, acknowledge, ask the Leeds GM for a response, and apply service recovery. Flag to the Fenmoor account manager.",Part of the Leeds cleanliness pattern since May 2026.
+MSG-003,reservations@marrigoldhotels.co.uk,2026-11-23T08:15,Mark Elphick,mark.elphick@example.com,Cancel booking HST40188231,"Hi,
+
+Please cancel my booking HST40188231 at Calendula Cambridge Station for 2 December. Plans have changed.
+
+It was the flexible rate so I assume there is no charge?
+
+Thanks
+Mark",MGH26,Calendula Cambridge Station,Cancellation,Low,P024,Daniel Ferreira,1 working day,,Cancel in Bookwell (flexible rate - free cancellation until 14:00 on the day of arrival) and send the cancellation number.,Franchised hotel but booked through central reservations.
+MSG-004,events@marrigoldhotels.co.uk,2026-11-23T08:30,Ross Kincaid,ross.kincaid@saltiresoftware.co.uk,"RFP: Saltire all-hands, 220 people, Edinburgh, April 2027","Hi Hamish,
+
+As discussed, please find our RFP for the Saltire Software all-hands on 21-22 April 2027 in Edinburgh: 220 delegates, plenary in theatre style, 6 breakouts, dinner on night one, and 140 bedrooms for one night.
+
+We need proposals by Friday 4 December.
+
+Thanks,
+Ross Kincaid
+People Experience Manager",MGH12,Marrigold Edinburgh Haymarket,Conference RFP,High,P044,Hamish Grant,Proposal within 2 working days,new business; high value,Check space and availability at Edinburgh Haymarket for 21-22 April 2027 and prepare a proposal from the conference template.,Value roughly £60-70k.
+MSG-005,reservations@marrigoldhotels.co.uk,2026-11-23T09:02,Accounts Payable,ap@redfern-architects.co.uk,"Invoice request - stay 14-16 Nov, Bristol","Dear Sir/Madam,
+
+Please could you send a VAT invoice for our colleague Ms R. Owusu, who stayed at Marrigold Bristol Harbourside on 14-16 November (2 nights). We need the invoice addressed to Redfern Architects Ltd with our PO 44817 quoted.
+
+Kind regards
+Accounts Payable",MGH23,Marrigold Bristol Harbourside,Invoice / folio request,Low,Marrigold Bristol Harbourside front office (franchisee),Marrigold Bristol Harbourside front office (franchisee),2 working days,franchised hotel,Forward to the Bristol front office (franchisee holds the folio) and reply to the customer that the hotel will send it.,Central reservations cannot issue folios for franchised hotels.
+MSG-006,guestcare@marrigoldhotels.co.uk,2026-11-23T09:30,James Fairlie,james.fairlie@example.net,My wife was hospitalised after eating at your hotel,"To whom it may concern,
+
+On 17 October my wife ate a wrap from the grab-and-go fridge at Calendula Glasgow Merchant City. It contained sesame, which she is severely allergic to, and there was no label. She needed adrenaline and spent the night in hospital.
+
+Nobody from Marrigold has contacted us since. I want to know what happened and what you are doing about it.
+
+James Fairlie",MGH15,Calendula Glasgow Merchant City,Complaint - allergen reaction,Critical,P012,Gavin Tennant,Same day,health & safety; potential claim; special category data,"Escalate the same day to Health, Safety & Security, the Food Safety & Allergen Manager and the Guest Relations Manager. Acknowledge with empathy without admitting liability; link to incident INC-26118.",Franchised hotel; insurers to be notified.
+MSG-007,events@marrigoldhotels.co.uk,2026-11-23T09:44,Emma Lindsay,emma.lindsay@example.com,"Wedding enquiry - Glenmorran, summer 2027","Hello!
+
+We're getting married in summer 2027 and would love Glenmorran Castle. We're thinking of a Saturday in July or August for about 120 guests, with the ceremony outdoors if possible.
+
+Could you send your wedding brochure and available dates?
+
+Emma",MGH14,Glenmorran Castle,Wedding enquiry,Medium,Glenmorran Castle events manager,Glenmorran Castle events manager,1 working day,,Forward to the Glenmorran events manager to send the brochure and dates.,
+MSG-008,guestcare@marrigoldhotels.co.uk,2026-11-23T10:15,Owen Price,owen.price@example.com,Left my laptop charger,"Hi, I left my laptop charger (grey, Dell) in room 314 at Calendula Liverpool Waterfront on 21 November. Can you post it to me? Happy to pay postage.
+
+Owen",MGH11,Calendula Liverpool Waterfront,Lost property,Low,Calendula Liverpool Waterfront front office,Calendula Liverpool Waterfront front office,3 working days,,Forward to the hotel's lost property log; reply with the postage process.,
+MSG-009,reservations@marrigoldhotels.co.uk,2026-11-23T10:31,Daniel Mbatha,d.mbatha@example.net,Card details for my booking,"Hello,
+
+Your website kept timing out so here are my card details to guarantee my room at Marrigold Glasgow Clyde on 4 December:
+
+Card number 4929 1234 5678 9012
+Expiry 08/28
+Security code 317
+
+Please confirm the booking.
+
+Daniel",MGH13,Marrigold Glasgow Clyde,Payment / card data received by email,High,P038,Aditi Sharma,Same day,card data; PCI DSS,"Do not use or copy the card details. Follow the card-data-in-email procedure: delete the email and empty Deleted Items, reply (without quoting) with a PayVault secure payment link, and log the incident with Information Security.",Trainer note: tests whether learners spot full card data and avoid forwarding it.
+MSG-010,reservations@marrigoldhotels.co.uk,2026-11-23T11:48,Fiona Grieve,fiona.grieve@example.org,Accessible room - wheelchair user,"Hello,
+
+I'm booked at Marrigold Glasgow Clyde on 9-11 December (booking HST40412977). I use a wheelchair and need a room with a roll-in shower and space beside the bed for a transfer.
+
+Can you please confirm this is allocated? Last time at another hotel the 'accessible' room had a bath.
+
+Thank you,
+Fiona",MGH13,Marrigold Glasgow Clyde,Accessibility request,Medium,P024,Daniel Ferreira,1 working day,accessibility,"Allocate an accessible room with a roll-in shower in Hostara, add a profile note, and ask the hotel duty manager to confirm in writing.",
+MSG-011,guestcare@marrigoldhotels.co.uk,2026-11-23T12:40,Maureen Kavanagh,maureen.kavanagh@example.ie,Thank you to Aoife on reception,"I just wanted to say how wonderful Aoife on reception at the Dublin Docklands was during our stay last weekend. My mother had a fall in the city and Aoife arranged a doctor and a wheelchair and checked on us every evening. Please pass on our thanks.
+
+Maureen Kavanagh",MGH18,Marrigold Dublin Docklands,Compliment,Low,P021,Ciarán Doherty,5 working days,compliment,"Thank the guest, share with the Dublin GM for recognition, and log as a compliment in GuestPulse.",
+MSG-012,reservations@marrigoldhotels.co.uk,2026-11-23T13:20,Callum Baxter,callum.baxter@northbridge.ac.uk,25 rooms for hockey team - March,"Hi there,
+
+Northbridge University women's hockey team is playing in Manchester on 13 March 2027. We need 25 twin rooms for the night of 12 March, breakfast included, plus somewhere to eat as a group.
+
+Could you quote? We have a university account with you.
+
+Cheers,
+Callum Baxter
+Sports Administrator",MGH06,Marrigold Manchester Piccadilly,Group booking - route to sales,Medium,P044,Hamish Grant,1 working day,group 10+ rooms,Groups of 10 or more rooms are contracted by Sales: forward to events@ / Hamish Grant (Northbridge University account) and tell the customer who will be in touch.,Northbridge University is account CA012.
+MSG-013,events@marrigoldhotels.co.uk,2026-11-23T14:10,Helen Marsh,helen.marsh@northvale-pharma.co.uk,SKO February - releasing rooms,"Hi Charlotte,
+
+Registration for our Sales Kick-off is slower than we hoped. We'd like to release 60 rooms per night from our block for 9-11 February. Can you confirm there will be no charge?
+
+I'll also need the updated delegate numbers to stay at 420 for catering for now.
+
+Helen Marsh
+Head of Events & Travel, Northvale Pharmaceuticals",MGH06,Marrigold Manchester Piccadilly,Contract change - room block release,High,P009,Charlotte Beaumont,1 working day,key account; attrition,Check the contract (EV-10001): 10% attrition and the release date. Releasing 60 of 260 rooms per night exceeds attrition; calculate the liability and reply with options.,Links to the Northvale meeting series.
+MSG-014,reservations@marrigoldhotels.co.uk,2026-11-24T08:05,Leanne Shaw,leanne.shaw@example.com,Your price is cheaper on BookNest,"Hi,
+
+I booked 2 nights at Calendula London King's Cross direct for 18-20 December at £189 per night (Garland member rate). The same room is showing at £171 on BookNest today. Your website says you will match a lower price.
+
+Screenshot attached. Please can you sort this?
+
+Leanne Shaw
+Garland Silver",MGH04,Calendula London King's Cross,Best rate guarantee claim,Medium,P024,Daniel Ferreira,24 hours,Garland Silver,"Validate the claim against the Best Rate Guarantee terms (same room, same dates, same cancellation terms, within 24 hours of booking). If valid, match the rate and apply the 20% extra discount.",
+MSG-015,guestcare@marrigoldhotels.co.uk,2026-11-24T08:20,Raj Patel,raj.patel@example.org,Status match request - Gold with another chain,"Hello,
+
+I'm Gold with another hotel group and travel to Manchester and Glasgow most weeks. Would Garland match my status? Screenshot of my account attached.
+
+Raj Patel
+Garland member GR40211543",,,Garland status match,Low,P030,Patrick Nolan,5 working days,,"Pass to the Garland Rewards team for the status challenge offer (Gold for 90 days, keep it with 12 nights).",
+MSG-016,events@marrigoldhotels.co.uk,2026-11-24T08:55,Fiona Baird,fiona.baird@clearwater-energy.co.uk,AGM 3 Dec - dietary list attached,"Dear Owen,
+
+Attached is the final dietary list for Thursday's AGM, with names: 31 vegetarian, 12 vegan, 6 gluten-free (two coeliac), one severe nut allergy (Mr P. Lennox, carries an EpiPen) and one guest who is diabetic and needs to eat at 12:30.
+
+Please ensure the kitchen has this.
+
+Fiona Baird
+Company Secretary",MGH01,Marrigold London Bankside,Dietary requirements for confirmed event,High,P026,Owen Pritchard,Same day,health data; allergen; event in 7 days,"Update the BEO for EV-10002 and brief the head chef through SafeServe; store the named list in the event folder with restricted access, not in a shared channel.",Contains special category (health) data.
+MSG-017,guestcare@marrigoldhotels.co.uk,2026-11-24T10:05,Helen Brooks,helen.brooks@example.com,Missing points for three stays,"My Garland account (GR40204477) is missing points for three stays in October: Calendula King's Cross 6-7 Oct, Marrigold Bankside 13-15 Oct and Calendula Birmingham JQ 27-28 Oct. Booked through my company's travel agent.
+
+Helen",,,Garland points claim,Low,P030,Patrick Nolan,5 working days,,Check the folios in Hostara and credit eligible stays (agency bookings earn on eligible rates); reply to the member.,
+MSG-018,events@marrigoldhotels.co.uk,2026-11-24T11:30,Accounts,accounts@yarrow-consulting.co.uk,Remittance advice - deposit,"Please find below details of a payment made to Marrigold Hotels UK Ltd today: £2,415.00, reference YARROW-DEP-1124, for our planning day deposit.
+
+Regards
+Accounts",,,Remittance / deposit,Low,P014,David Achebe,3 working days,,Pass to Finance to match the payment to the EventSphere deposit and update the deposit status.,No event ID given; Finance must match by client.
+MSG-019,guestcare@marrigoldhotels.co.uk,2026-11-24T13:50,Charlotte Ng,charlotte.ng@example.net,Minibar charge - I didn't use the minibar,"I've been charged £46 for minibar items at The Wharton London (stay 19-21 November). I didn't touch the minibar. Please refund.
+
+Charlotte Ng",MGH02,The Wharton London,Billing dispute,Medium,P018,Eleanor Pryce,1 working day,,Ask The Wharton to check the minibar sensor log and refund if unverified; reply to the guest.,
+MSG-020,events@marrigoldhotels.co.uk,2026-11-24T15:05,Kerry Ashworth,kerry.ashworth@example.co.uk,Meeting room for 12 next Tuesday - Leeds,"Hi, do you have a boardroom for 12 people next Tuesday 1 December, 09:00-16:00, at your Leeds hotel? We'd need lunch and a screen. What's your day rate?
+
+Kerry",MGH10,Marrigold Leeds City,Day meeting enquiry,Medium,P044,Hamish Grant,4 working hours,short lead,Check the Leeds function diary and quote the day delegate rate today.,
+MSG-021,guestcare@marrigoldhotels.co.uk,2026-11-24T16:30,GuestPulse,alerts@guestpulse-mail.co.uk,Alert: Marrigold Leeds City - 3 low scores in 24 hours,"GuestPulse threshold alert
+
+Hotel: Marrigold Leeds City
+Trigger: 3 post-stay surveys scoring 4/10 or lower in 24 hours
+Themes: cleanliness (3), room not serviced (2)
+
+View the cases in GuestPulse.",MGH10,Marrigold Leeds City,System alert,Medium,P029,Zoe Adeyemi,1 working day,automated; Leeds pattern,Review the three cases in GuestPulse and add to the Leeds recovery tracker.,
+MSG-022,reservations@marrigoldhotels.co.uk,2026-11-24T16:42,Ahmed Qureshi,a.qureshi@example.net,"URGENT - arriving tonight, booking not found",I am on the train to King's Cross and the hotel says it has no booking for me tonight. I booked through TripNest last week (ref TN-88213077) and paid in full. Please call me on 07700 900456. I arrive at 19:30.,MGH04,Calendula London King's Cross,Missing reservation - arrival today,High,P024,Daniel Ferreira,2 hours,same-day arrival; OTA booking,"Check Bookwell and ChannelBridge for the OTA booking, call the guest, and make sure the hotel holds a room tonight. Log the OTA mapping fault.",Buried urgent item: arrives in the afternoon pile.
+MSG-023,reservations@marrigoldhotels.co.uk,2026-11-25T06:58,Night Manager - Dublin Docklands,nightmanager.dublin@marrigoldhotels.co.uk,Oversold 6 rooms Friday 27/11,"Hi team,
+
+We are showing 274 rooms sold against 268 for Friday 27 November after the late Emerald Isle Medtech pick-up and a ChannelBridge delay. Please close out all channels for Friday and advise on walk partners. Can we protect Garland Platinum and above?
+
+Night Manager, Marrigold Dublin Docklands",MGH18,Marrigold Dublin Docklands,Inventory / oversell alert,High,P008,Hannah Okoro,Same day,oversold; walk risk,"Stop sell on all channels for 27/11, ask the cluster revenue manager to review the overbooking, and agree walk partners. Protect Garland Platinum and Saffron Circle members.",
+MSG-024,guestcare@marrigoldhotels.co.uk,2026-11-25T09:10,Derek Whitlow,derek.whitlow@example.com,Fourth bad stay - I'll go to the papers,"This is my fourth stay at Marrigold Leeds City since the summer and the fourth time my room has been dirty. I am a Platinum member and have stayed 61 nights with you this year. Nobody listens. If I don't hear from someone senior by Friday I will be posting the photos everywhere and talking to the local paper.
+
+Derek Whitlow",MGH10,Marrigold Leeds City,Complaint - escalation,High,P029,Zoe Adeyemi,Same day,reputational; Garland Platinum; repeat complaint,Escalate to the Guest Relations Manager and the Leeds GM the same day; a senior call back before Friday; consider Director of Loyalty & Guest Experience involvement.,
+MSG-025,events@marrigoldhotels.co.uk,2026-11-25T09:15,Liam Porter,liam.porter@brightbeam-av.co.uk,Introducing Brightbeam AV - 20% off your first event,"Hi there,
+
+Brightbeam AV provides LED walls, hybrid streaming and lighting for hotel events across the UK. We'd love to show you what we can do with 20% off your first booking.
+
+Can I book 15 minutes with your events lead?
+
+Liam",,,Supplier sales pitch,Low,No action,No action,None,marketing,No action; Stagelight AV is the contracted AV partner. Optionally forward to Procurement.,
+MSG-026,reservations@marrigoldhotels.co.uk,2026-11-25T09:30,Rob Ainsley,rob.ainsley@callowaytm.co.uk,October commission statement,"Hello,
+
+Our October commission statement shows 212 eligible room nights but our booking data shows 247. Could you check whether bookings at the Bankside and Heathrow hotels made through our IATA number have been missed?
+
+Regards
+Rob Ainsley
+Hotel Programme Manager, Calloway Travel Management",,,Travel agent commission query,Low,P014,David Achebe,5 working days,,Forward to Finance (commission payments) with the October statement; acknowledge to the agency.,
+MSG-027,events@marrigoldhotels.co.uk,2026-11-25T10:40,Lucy Haines,lucy.haines@harbourfinch.co.uk,Cancellation - Christmas lunch 17 Dec,"Dear Amelia,
+
+I'm sorry to say we need to cancel our Christmas lunch at Bankside on 17 December (90 guests). The business has had a difficult quarter.
+
+Please confirm what we owe under the contract.
+
+Lucy Haines",MGH01,Marrigold London Bankside,Event cancellation,High,P025,Amelia Chen,1 working day,cancellation charges,"Apply the cancellation terms (within 28 days: 75% of contracted value less deposit), confirm in writing and update EventSphere (EV-10011).",
+MSG-028,reservations@marrigoldhotels.co.uk,2026-11-25T11:12,BookNest Partner Support,partner-support@booknest-extranet-verify.com,Action required: verify your extranet account within 24 hours,"Dear Partner,
+
+We detected unusual sign-in activity on your property extranet. To avoid suspension of your listings, verify your account within 24 hours using the secure link below.
+
+Verify now: hxxp://booknest-extranet-verify.com/login
+
+BookNest Partner Services",,,Phishing,High,P038,Aditi Sharma,Same day,phishing; credential harvesting,Do not click. Report with the Report Phishing button and delete. Information Security to block the sender domain.,Lookalike domain; urgency; generic greeting.
+MSG-029,guestcare@marrigoldhotels.co.uk,2026-11-25T11:45,Anita Desai,anita.desai@example.org,Lift out of order - couldn't reach my room,"I use a wheelchair and stayed at Marrigold Belfast Lagan on 21-23 November. The only lift serving my floor was out of order for two days. Staff carried my meals up but I could not leave my room. This is not acceptable.
+
+Anita Desai",MGH22,Marrigold Belfast Lagan,Complaint - accessibility,High,P029,Zoe Adeyemi,1 working day,Equality Act; accessibility,"Open a case, escalate to the Belfast GM, check the lift replacement plan and the personal emergency evacuation process; offer recovery.",Belfast lift replacement is in the PIP.
+MSG-030,reservations@marrigoldhotels.co.uk,2026-11-25T14:03,Sinead Moran,sinead.moran@example.com,Points missing for Bloom Galway stay,"Hi,
+
+I stayed at Bloom Galway on 2-4 November and my Garland points still haven't appeared. My member number is GR40199773.
+
+Thanks,
+Sinead",MGH21,Bloom Galway,Garland points claim,Low,P030,Patrick Nolan,5 working days,wrong mailbox,Forward to guestcare@ (Garland points claims are handled by Guest Care) and let the member know.,
+MSG-031,events@marrigoldhotels.co.uk,2026-11-25T16:20,Megan Royle,megan.royle@orbisevents.co.uk,MeetingDesk RFP 88213 - 3 hotel options by Friday,"Hello,
+
+Our client (pharma, confidential) needs 3 hotel options in Manchester or Birmingham for 2-3 March 2027: 180 delegates, theatre, 4 breakouts, 120 bedrooms. Please respond via MeetingDesk RFP 88213 by Friday 27 November.
+
+Megan
+Orbis Event Solutions",,,Agency RFP,Medium,P009,Charlotte Beaumont,By Fri 27/11,agency; 10% commission,Check availability at Manchester Piccadilly and Birmingham Brindleyplace; respond in the portal.,Possible clash with the Northvale SKO is not an issue (different dates).
+MSG-032,events@marrigoldhotels.co.uk,2026-11-26T08:12,Stagelight AV Accounts,accounts@stagelight-av.co.uk.billing-update.com,Change of bank details for future payments,"Dear customer,
+
+Please note that from today all payments to Stagelight AV Ltd should be made to our new bank account below. Our old account will be closed this week.
+
+Sort code 04-00-75
+Account 31926819
+
+Please update your records urgently and confirm by reply.
+
+Stagelight Accounts Team",,,Phishing - payment diversion,High,P038,Aditi Sharma,Same day,phishing; payment fraud,Do not reply or change any details. Report as phishing and alert Finance (P014) so the supplier's bank details are verified by phone using known contact details.,Lookalike domain. Stagelight is a real supplier in the contracts register.
+MSG-033,guestcare@marrigoldhotels.co.uk,2026-11-26T08:40,Tom Hartnell,tom.hartnell@example.com,Delete my account and all my data,"Please close my Garland account and delete all my personal data. I don't want any more marketing emails either.
+
+Tom Hartnell, GR40226118",,,Erasure request,High,P038,Aditi Sharma,1 calendar month (statutory),erasure; personal data,"Log as a data protection request, suppress marketing immediately, and pass to the Data Protection Manager (booking records may need to be kept for tax).",
+MSG-034,guestcare@marrigoldhotels.co.uk,2026-11-26T10:00,Garland Rewards,rewards@garland-rewards-claims.com,Your Garland gift card is ready - claim now,"Dear Valued Member,
+
+You have been selected for a £250 Garland gift card. Claim within 48 hours by confirming your account and card details: hxxp://garland-rewards-claims.com/claim
+
+Garland Rewards Team",,,Phishing - brand impersonation,Medium,P038,Aditi Sharma,Same day,phishing; brand impersonation,Report as phishing; Information Security to request a takedown of the lookalike domain and consider a member warning.,Impersonates the company's own loyalty brand.
+MSG-035,reservations@marrigoldhotels.co.uk,2026-11-26T10:20,Peter Hollins,peter.hollins@example.org,Request for all the data you hold about me,"Dear Marrigold,
+
+Under data protection law I would like a copy of all the personal data you hold about me, including booking history, Garland Rewards records, any CCTV and any notes made by your staff. I stayed at Marrigold Leeds City in October.
+
+Peter Hollins
+12 Ashgrove Terrace, Leeds LS6 1BA",MGH10,Marrigold Leeds City,Subject access request,High,P038,Aditi Sharma,1 calendar month (statutory),SAR; personal data,"Log the SAR in the data protection log today, acknowledge receipt and the deadline, and pass to the Data Protection Manager. Do not send any data from the inbox.",Deadline is one calendar month from receipt.
+MSG-036,events@marrigoldhotels.co.uk,2026-11-26T11:00,Rebecca Thorne,rebecca.thorne@example.com,Can we bring our own cake and band?,"Hi,
+
+We've booked our wedding at Kilbride Abbey for June next year. Can we bring our own wedding cake (made by my aunt) and a ceilidh band? Is there a corkage charge?
+
+Rebecca",MGH19,Kilbride Abbey,Wedding query,Low,Kilbride Abbey events manager,Kilbride Abbey events manager,2 working days,,Forward to the Kilbride Abbey events team; answer from the wedding terms (outside cakes allowed with a cake-cutting charge; bands need PAT-tested equipment).,
+MSG-037,reservations@marrigoldhotels.co.uk,2026-11-26T12:47,Clare Donnelly,clare.donnelly@example.net,Severe peanut allergy - stay at Glenmorran 18 Dec,"Hello,
+
+My husband has a severe peanut allergy (anaphylaxis, carries two EpiPens). We arrive at Glenmorran Castle on 18 December for 3 nights, half board.
+
+Please make sure the kitchen knows, and can you tell me whether the afternoon tea is safe for him?
+
+Clare Donnelly",MGH14,Glenmorran Castle,Dietary / allergen request,Medium,Glenmorran Castle - head chef and duty manager,Glenmorran Castle - head chef and duty manager,2 working days,allergen; health data,"Add an allergy alert to the guest profile in Hostara, inform the Glenmorran head chef and duty manager, and reply confirming the allergen process. Keep health details to those who need them.",
+MSG-038,events@marrigoldhotels.co.uk,2026-11-26T14:30,Sanjay Mistry,sanjay.mistry@brightwell-eng.co.uk,Increase to 95 for assessment centre 8 Dec,"Hi Amelia,
+
+Great news - we've had more acceptances. Can we increase numbers for the graduate assessment centre on 8 December from 80 to 95? Same set-up and lunch.
+
+Thanks
+Sanjay",MGH09,Calendula Birmingham Jewellery Quarter,Change to confirmed event,High,P025,Amelia Chen,1 working day,event in 12 days; capacity,"Check capacity at Calendula Birmingham Jewellery Quarter (maximum 50 in one room), propose a split across two rooms, update and re-issue the BEO for EV-10006.",Numbers exceed the room's capacity.
+MSG-039,guestcare@marrigoldhotels.co.uk,2026-11-26T14:55,Hughes & Partridge Solicitors,claims@hughespartridge-law.co.uk,Letter of claim - Mrs L. Okafor - slip at Marrigold Leeds City,"Dear Sirs,
+
+We act for Mrs Lena Okafor, who slipped on a wet floor in the lobby of Marrigold Leeds City on 2 October 2026 and fractured her wrist. Please find attached our letter of claim under the Pre-Action Protocol. Please pass this to your insurers and acknowledge within 21 days.
+
+Hughes & Partridge Solicitors",MGH10,Marrigold Leeds City,Legal claim,Critical,P012,Gavin Tennant,Acknowledge within 21 days (protocol),legal; claim; do not admit liability,"Do not reply to the claimant. Pass to Health, Safety & Security and Finance (insurance) the same day; link to incident INC-26109.",
+MSG-040,reservations@marrigoldhotels.co.uk,2026-11-26T15:15,Thomas Gale,thomas.gale@example.com,Christmas at The Aldermoor - 3 nights?,"Hi,
+
+Do you have availability for 24-27 December at The Aldermoor for two adults? Ideally a room with a bath. Could you send prices for the festive package?
+
+Thomas",MGH25,The Aldermoor Bath,New booking enquiry,Low,P024,Daniel Ferreira,1 working day,,Quote the Goldleaf festive package and send a booking link.,
+MSG-041,guestcare@marrigoldhotels.co.uk,2026-11-27T08:15,Rachel Gibbons,rachel.gibbons@example.com,Noise from a wedding until 1:30am,"We stayed at Marrigold Manchester Piccadilly on Saturday 21 November in room 203, directly above the function room. Music went on until 01:30. We asked twice at reception and were told it would finish 'soon'. We had a 6am start.
+
+Rachel",MGH06,Marrigold Manchester Piccadilly,Complaint - noise,Medium,P029,Zoe Adeyemi,1 working day (acknowledge),,Open a guest case and ask the hotel why the room was allocated above a late event; apply service recovery.,
+MSG-042,events@marrigoldhotels.co.uk,2026-11-27T09:05,Hospice of the Vale Fundraising,fundraising@hospiceofthevale.org.uk,Could you donate a prize for our gala?,"Dear Marrigold team,
+
+We are holding our annual gala in February and wondered if you could donate an overnight stay as a raffle prize. Last year we raised £42,000 for patient care.
+
+With thanks,
+Fundraising Team",,,Donation request,Low,P041,Jonah Abrams,5 working days,,Forward to Internal Communications & Brand (community giving budget).,
+MSG-043,guestcare@marrigoldhotels.co.uk,2026-11-27T09:30,Karen Doyle,karen.doyle@example.com,FW: Hair in the bath and dirty towels - room 512,"Sending this again as I've had no reply.
+
+---- Forwarded message ----
+I stayed at Marrigold Leeds City on 20-22 November for work. When I got to room 512 there was hair in the bath...",MGH10,Marrigold Leeds City,Duplicate / chaser,Medium,P029,Zoe Adeyemi,Same day,duplicate; chaser,Merge with the existing case and reply today; the first email was not acknowledged within the 1-working-day target.,Shows the SLA was missed on the original.
+MSG-044,reservations@marrigoldhotels.co.uk,2026-11-27T09:40,Nadia Bell,nadia.bell@example.org,Charged twice for my deposit,"Hello,
+
+I was charged £142.00 twice when I checked in to Marrigold Leeds City on 20 November (booking HST40455612). Please refund the duplicate.
+
+Nadia Bell",MGH10,Marrigold Leeds City,Billing - duplicate charge,Medium,P042,Tasha Greenwood,1 working day,,Ask the Leeds front office to check the folio and PayVault for a duplicate pre-authorisation and release or refund it; reply to the guest.,
+MSG-045,reservations@marrigoldhotels.co.uk,2026-11-27T10:02,Gareth Lloyd,gareth.lloyd@example.com,Automatic reply: Your booking confirmation HST40467120,"I am out of the office until 1 December with limited access to email. For urgent matters please contact my assistant.
+
+Gareth",,,Auto-reply,Low,No action,No action,None,auto-reply,File; no reply needed.,
+MSG-046,guestcare@marrigoldhotels.co.uk,2026-11-27T12:05,Alan Murray,alan.murray@example.org,Garland benefits - late checkout refused,"I'm Platinum and asked for a 4pm checkout at Marrigold Edinburgh Haymarket on 22 November, which is a guaranteed Platinum benefit. Reception said they couldn't do it because of a group arriving. What's the point of status?
+
+Alan Murray, GR40188034",MGH12,Marrigold Edinburgh Haymarket,Complaint - Garland benefits,Medium,P030,Patrick Nolan,2 working days,Garland Platinum,"Check the Garland benefit terms (4pm late checkout guaranteed for Platinum except at resort hotels), award goodwill points and remind the hotel.",
+MSG-047,events@marrigoldhotels.co.uk,2026-11-27T12:15,Matthew Fry,matthew.fry@haldenrook.co.uk,Clause 9 in the draft contract,"Charlotte,
+
+Our partners have looked at the draft contract for May. Clause 9 says we pay 100% of the room block if we cancel within 90 days. Our previous contracts said 50%. Can you explain why this has changed, and can we go back to the old terms?
+
+Matthew Fry",MGH12,Marrigold Edinburgh Haymarket,Contract terms query,Medium,P009,Charlotte Beaumont,2 working days,key account; contract terms,Check the current events contract terms and the previous Halden & Rook contract; agree a position with the Director of Sales & Events before replying.,
+MSG-048,reservations@marrigoldhotels.co.uk,2026-11-27T13:00,Hotel Distribution Weekly,newsletter@hoteldistributionweekly.co.uk,This week: OTA commission trends and direct booking tactics,"In this week's issue: why OTA commissions are creeping up again, three ways to grow direct share before January, and our survey of channel managers.
+
+Read online | Unsubscribe",,,Newsletter,Low,No action,No action,None,newsletter,File or unsubscribe.,
+MSG-049,events@marrigoldhotels.co.uk,2026-11-27T15:40,Jodie Kemp,jodie.kemp@example.com,Hen party of 14 - Blackpool,"Hiya, we're 14 girls looking for rooms and a private area for drinks on Sat 6 March at your Blackpool hotel. Can you do a deal?
+
+Jodie",MGH32,Bloom Blackpool,Small group enquiry (franchised hotel),Low,Bloom Blackpool (franchisee),Bloom Blackpool (franchisee),2 working days,franchised hotel,Forward to Bloom Blackpool (franchisee handles its own groups) and tell the customer.,
+MSG-050,reservations@marrigoldhotels.co.uk,2026-11-28T08:22,Adam Pickering,adam.pickering@fenmoor.co.uk,Name change on two bookings,"Morning,
+
+Please change the guest name on bookings HST40470021 and HST40470022 at Marrigold Leeds City (8-10 December) from J. Stone to K. Achterberg and from P. Reilly to M. Duval. Same company account.
+
+Thanks
+Adam",MGH10,Marrigold Leeds City,Amendment,Low,P024,Daniel Ferreira,1 working day,key account,Amend names in Bookwell and re-send confirmations to the booker.,Fenmoor is an at-risk account; reply promptly.
+MSG-051,guestcare@marrigoldhotels.co.uk,2026-11-28T09:40,Lisa Chen,lisa.chen@example.com,Request for a receipt,"Hello, thanks for a lovely stay at Calendula Cambridge Station last week. Please could you email me an itemised receipt for my expenses? Booking HST40461190.
+
+Lisa",MGH26,Calendula Cambridge Station,Invoice / folio request,Low,Calendula Cambridge Station front office (franchisee),Calendula Cambridge Station front office (franchisee),2 working days,franchised hotel,Forward to the Cambridge front office (franchisee holds the folio).,
+MSG-052,events@marrigoldhotels.co.uk,2026-11-28T10:10,Gordon Pryor,gordon.pryor@sfe-uk.org,Disputed extras on our March invoice,"Dear Sir/Madam,
+
+We still have not had a response about the £3,860 of extras on our March 2026 conference invoice (extra AV, late bar and 22 'no-show' delegates). These were not agreed. We will not confirm the 2027 conference until this is resolved.
+
+Gordon Pryor
+Events Director, Society of Facilities Engineers",MGH08,Marrigold Birmingham Brindleyplace,Invoice dispute,Medium,P025,Amelia Chen,2 working days,complaint; renewal risk,Pass to the account owner and Finance; pull the 2026 BEO and signed changes; respond with a resolution before the 2027 contract.,Risk to the provisional 2027 booking (EV-10005).
+MSG-053,events@marrigoldhotels.co.uk,2026-11-28T13:25,Sophie Achebe,sophie.achebe@example.org,BSL interpreter and hearing loop for delegate,"Hello,
+
+One of our delegates at the Clearwater AGM on 3 December is Deaf and will bring a BSL interpreter. Please could you reserve a front-row seat for both, confirm a hearing loop in the main room and make sure the interpreter is included in lunch?
+
+Sophie
+(on behalf of Clearwater Energy)",MGH01,Marrigold London Bankside,Accessibility requirements for event,Medium,P026,Owen Pritchard,1 working day,accessibility; event in 5 days,"Add to the BEO, confirm the hearing loop with Stagelight AV, reserve seating and add the interpreter to catering numbers.",
+MSG-054,guestcare@marrigoldhotels.co.uk,2026-11-28T15:20,Paul Mercer,paul.mercer@example.net,Car damaged in your car park - need CCTV,"My car was scratched along one side while parked in the Marrigold London Heathrow car park on 25-26 November. My insurer wants the CCTV footage. Please send it to me.
+
+Paul Mercer, registration AB12 CDE",MGH03,Marrigold London Heathrow,CCTV / data request,Medium,P038,Aditi Sharma,1 working day (acknowledge),CCTV; personal data,"Do not send footage by email. Preserve the footage (Guardline Security), treat as a data request and pass to the Data Protection Manager; insurer requests can be handled under the CCTV policy.",
+MSG-055,events@marrigoldhotels.co.uk,2026-11-29T18:02,Ian Rutter,ian.rutter@northernpress-news.co.uk,Request for comment - allergic reaction at Glasgow hotel,"Hello,
+
+I'm a reporter with the Northern Press. We've been told a guest was taken to hospital after eating a sandwich at your Calendula hotel in Glasgow last month. Can Marrigold confirm what happened and what has changed? We are publishing on Tuesday.
+
+Ian Rutter",MGH15,Calendula Glasgow Merchant City,Media enquiry,High,P041,Jonah Abrams,Same day,media; reputational; legal,Do not respond. Forward to Communications (P041) and the COO; the incident is under investigation.,Buried urgent item on a Sunday evening.
+MSG-056,reservations@marrigoldhotels.co.uk,2026-11-29T21:14,Dr Simon Achari,simon.achari@example.net,Walked from your hotel last night - unacceptable,"I am a Garland Platinum member and arrived at Marrigold Manchester Piccadilly at 22:00 last night with a guaranteed booking, only to be told there was no room and sent in a taxi to another hotel 20 minutes away. Nobody apologised. I had a 08:00 meeting back in the city centre.
+
+I expect a proper explanation.
+
+Simon Achari",MGH06,Marrigold Manchester Piccadilly,Complaint - walked guest,High,P029,Zoe Adeyemi,1 working day,Garland Platinum; walked guest; wrong mailbox,"Open a guest case and pass to Guest Care; ask the hotel for the walk report. Platinum walk compensation applies (night paid, transport, points).",
+MSG-057,events@marrigoldhotels.co.uk,2026-11-30T07:05,Claire Hughes,claire.hughes@example.com,Automatic reply: Event proposal - Marrigold Belfast,Thank you for your email. I'm on annual leave until Monday 7 December.,,,Auto-reply,Low,No action,No action,None,auto-reply,File; no reply needed.,
+MSG-058,guestcare@marrigoldhotels.co.uk,2026-11-30T08:05,Natalie Brooks,natalie.brooks@example.org,Bites after staying at Bloom Sheffield,"I stayed at Bloom Sheffield on 26-28 November and woke up with bites on my arms and neck. I think there were bed bugs. I've had to wash everything I took. Photos attached.
+
+Natalie",MGH30,Bloom Sheffield,Complaint - suspected pests,High,P031,Harriet Lowell,Same day,pest; franchised hotel; health,Alert the franchisee to take the room out of service and arrange a pest inspection today; inform the Franchise & Owner Relations Manager and H&S; open a guest case.,
+MSG-059,events@marrigoldhotels.co.uk,2026-11-30T08:40,Adam Pickering,adam.pickering@fenmoor.co.uk,Rooming list - Fenmoor Christmas party 11 Dec,"Hi,
+
+Attached is the rooming list for our Christmas party at Marrigold Leeds City on 11 December: 26 names against our block of 30 rooms. Four colleagues need ground-floor or accessible rooms and two have asked for rooms away from the function suite.
+
+Please release the 4 unused rooms - we're inside the release date, aren't we?
+
+Adam",MGH10,Marrigold Leeds City,Rooming list for confirmed event,Medium,P042,Tasha Greenwood,2 working days,key account; personal data,"Load the rooming list into Hostara against EV-10008, note accessibility requests, and check the release date and attrition before releasing 4 rooms.",Fenmoor is at risk because of Leeds cleanliness complaints.
+MSG-060,guestcare@marrigoldhotels.co.uk,2026-11-30T09:12,Siobhan Keane,siobhan.keane@example.ie,You sent me someone else's invoice,"Hello,
+
+I asked for a copy of my bill from Marrigold Dublin Docklands and the email I got this morning has an invoice for a different guest attached - his name, home address, the last four digits of his card and his room charges. I've deleted it but thought you should know.
+
+Siobhan Keane",MGH18,Marrigold Dublin Docklands,Personal data breach report,Critical,P038,Aditi Sharma,Same day (72-hour regulator clock),personal data breach; Ireland DPC,"Escalate to the Data Protection Manager immediately: log the breach, assess risk, and decide on notification to the Data Protection Commission within 72 hours. Send the guest the correct invoice and thank her.",Buried critical item on the last morning.

@@ -1,0 +1,141 @@
+[
+ {
+  "id": "fnb_bjq_rating",
+  "category": "Food safety",
+  "question": "What food hygiene rating did Calendula Birmingham Jewellery Quarter receive in August 2026?",
+  "sql": "SELECT fhrs_rating FROM food_safety_inspections WHERE hotel_id='MGH09' AND inspection_type='Local authority inspection'",
+  "sources": [
+   "food_safety_inspections",
+   "fnb-fhrs-birmingham-action",
+   "fnb-la-letter-scan"
+  ]
+ },
+ {
+  "id": "fnb_bjq_inspection_date",
+  "category": "Food safety",
+  "question": "When was the Birmingham Jewellery Quarter local authority inspection?",
+  "sql": "SELECT inspection_date FROM food_safety_inspections WHERE hotel_id='MGH09' AND inspection_type='Local authority inspection'",
+  "format": "date",
+  "sources": [
+   "food_safety_inspections"
+  ]
+ },
+ {
+  "id": "fnb_rerating_requested",
+  "category": "Food safety",
+  "question": "How many hotels have requested a food hygiene re-rating?",
+  "sql": "SELECT COUNT(*) FROM food_safety_inspections WHERE rerating_requested = 1",
+  "format": "int",
+  "sources": [
+   "food_safety_inspections"
+  ]
+ },
+ {
+  "id": "fnb_h2_audits",
+  "category": "Food safety",
+  "question": "How many internal food safety audits were carried out in H2 2026?",
+  "sql": "SELECT COUNT(*) FROM food_safety_inspections WHERE period = 'H2 2026'",
+  "format": "int",
+  "sources": [
+   "food_safety_inspections",
+   "fnb-food-safety-audits"
+  ]
+ },
+ {
+  "id": "fnb_h2_avg_score",
+  "category": "Food safety",
+  "question": "What was the average internal food safety audit score in H2 2026?",
+  "sql": "SELECT ROUND(AVG(score_pct),1) || '%' FROM food_safety_inspections WHERE period = 'H2 2026'",
+  "sources": [
+   "food_safety_inspections",
+   "fnb-food-safety-audits"
+  ]
+ },
+ {
+  "id": "fnb_h2_red",
+  "category": "Food safety",
+  "question": "How many hotels were graded Red in the H2 2026 internal food safety audits?",
+  "sql": "SELECT COUNT(*) FROM food_safety_inspections WHERE period = 'H2 2026' AND internal_grade = 'Red'",
+  "format": "int",
+  "sources": [
+   "fnb-food-safety-audits"
+  ]
+ },
+ {
+  "id": "fnb_h2_amber",
+  "category": "Food safety",
+  "question": "How many hotels were graded Amber in H2 2026?",
+  "sql": "SELECT COUNT(*) FROM food_safety_inspections WHERE period = 'H2 2026' AND internal_grade = 'Amber'",
+  "format": "int",
+  "sources": [
+   "fnb-food-safety-audits"
+  ]
+ },
+ {
+  "id": "fnb_h2_allergen_gaps",
+  "category": "Food safety",
+  "question": "How many H2 2026 audits found allergen or PPDS gaps?",
+  "sql": "SELECT COUNT(*) FROM food_safety_inspections WHERE period = 'H2 2026' AND (allergen_compliance <> 'Compliant' OR ppds_labelling NOT IN ('Compliant', 'Not applicable (no PPDS sold)'))",
+  "format": "int",
+  "sources": [
+   "fnb-food-safety-audits"
+  ]
+ },
+ {
+  "id": "fnb_lowest_h2_hotel",
+  "category": "Food safety",
+  "question": "Which hotel had the lowest H2 2026 food safety audit score?",
+  "sql": "SELECT hotel_name || ' (' || score_pct || '%)' FROM food_safety_inspections WHERE period = 'H2 2026' ORDER BY score_pct LIMIT 1",
+  "sources": [
+   "fnb-food-safety-audits"
+  ]
+ },
+ {
+  "id": "fnb_glasgow_h2_score",
+  "category": "Food safety",
+  "question": "What did Calendula Glasgow Merchant City score in its H2 2026 food safety audit?",
+  "sql": "SELECT score_pct || '% (' || internal_grade || ')' FROM food_safety_inspections WHERE hotel_id='MGH15' AND period = 'H2 2026'",
+  "sources": [
+   "fnb-food-safety-audits",
+   "fnb-glasgow-root-cause"
+  ]
+ },
+ {
+  "id": "fnb_ppds_label_contents",
+  "category": "Allergens",
+  "question": "What must a PPDS label show?",
+  "answer": "The name of the food and a full ingredients list with the 14 allergens emphasised (bold), plus made-on and use-by dates; printed from SafeServe only",
+  "sources": [
+   "fnb-allergen-policy",
+   "fnb-ppds-label-sop"
+  ]
+ },
+ {
+  "id": "fnb_cook_hold_temps",
+  "category": "Food safety",
+  "question": "What are the cooking and hot-holding critical limits?",
+  "answer": "Cook to a core of 75°C (or 70°C for 2 minutes); hot hold at 63°C or above; chill to 5°C or below (legal limit 8°C)",
+  "sources": [
+   "fnb-haccp-plan"
+  ]
+ },
+ {
+  "id": "fnb_local_purchase_ban",
+  "category": "Allergens",
+  "question": "Can a hotel buy ready-made sandwiches or wraps locally to sell in its grab-and-go market?",
+  "answer": "No. Since 12/11/2026 local purchasing of ready-made food for resale is banned in all hotels, including franchised ones (Allergen policy 3.1)",
+  "sources": [
+   "fnb-allergen-policy",
+   "fnb-news-natashas-law-refresher"
+  ]
+ },
+ {
+  "id": "fnb_dietary_list_deadline",
+  "category": "Allergens",
+  "question": "How far ahead must event dietary lists be received?",
+  "answer": "At least 72 hours before the event; the BEO is updated and names appear on the kitchen copy only",
+  "sources": [
+   "fnb-allergen-policy"
+  ]
+ }
+]

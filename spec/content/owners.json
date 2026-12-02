@@ -1,0 +1,1994 @@
+[
+ {
+  "id": "own-hma-summary",
+  "type": "docx",
+  "title": "Hotel Management Agreement - Standard Key Terms",
+  "site": "owners",
+  "library": "Agreements",
+  "category": "Agreement summary",
+  "author": "P013",
+  "owner": "P013",
+  "folder": "Standard terms",
+  "approved_by": "P006",
+  "created": "2023-06-12",
+  "modified": "2026-02-02",
+  "version": "3.1",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "HMA",
+   "management agreement",
+   "base fee",
+   "incentive fee",
+   "performance test",
+   "owners"
+  ],
+  "summary": "Plain-English summary of the standard Marrigold hotel management agreement (HMA): term, fees (base 3% of total revenue, 3.5% Goldleaf; incentive 8% of GOP above the owner's priority return, 10% Goldleaf), the RGI performance test, reporting, capex and termination.",
+  "blocks": [
+   {
+    "callout": "This is a summary for colleagues. The signed agreement for each hotel prevails; several older HMAs have variations - check the hotel's agreement before quoting a term to an owner.",
+    "title": "Summary only"
+   },
+   {
+    "h1": "1. The deal in one paragraph"
+   },
+   {
+    "p": "The owner owns the hotel and employs (through Marrigold as agent) the hotel team. Marrigold manages the hotel day to day under one of its brands, in return for fees. The owner keeps the profit after fees and pays for capital expenditure. There are {{sql:SELECT COUNT(*) FROM hotels WHERE operating_model = 'Managed'|int}} managed hotels in the portfolio."
+   },
+   {
+    "h1": "2. Key terms"
+   },
+   {
+    "table": {
+     "columns": [
+      "Term",
+      "Standard position"
+     ],
+     "rows": [
+      [
+       "Initial term",
+       "15-20 years, with one 10-year extension at Marrigold's option"
+      ],
+      [
+       "Base fee",
+       "3% of total hotel revenue (3.5% for Goldleaf Collection hotels), paid monthly"
+      ],
+      [
+       "Incentive fee",
+       "8% of gross operating profit (GOP) above the owner's priority return (10% for Goldleaf), calculated monthly and trued up annually"
+      ],
+      [
+       "Owner's priority return",
+       "Set per hotel as a fixed annual amount, normally 9-10% of the owner's total investment"
+      ],
+      [
+       "Brand and system charges",
+       "Reservations, Garland, sales and marketing and technology charged at cost on an agreed allocation"
+      ],
+      [
+       "FF&E reserve",
+       "4% of total revenue from year 3"
+      ],
+      [
+       "Budget",
+       "Marrigold proposes the annual budget by 31 October; owner approval by 15 December"
+      ],
+      [
+       "Reporting",
+       "Monthly owner report within 15 days of month end; annual audited accounts"
+      ],
+      [
+       "Performance test",
+       "If the hotel's RGI is below 92 for two consecutive full years, the owner may terminate, unless Marrigold chooses to cure by paying the shortfall"
+      ],
+      [
+       "Termination",
+       "For cause; on sale of the hotel (with a termination fee); for failure of the performance test"
+      ]
+     ],
+     "caption": "Standard HMA terms"
+    }
+   },
+   {
+    "h1": "3. The performance test in practice"
+   },
+   {
+    "numbered": [
+     "Measured on full calendar years using the agreed competitive set (RGI = hotel RevPAR / compset RevPAR x 100).",
+     "Both years must be below 92. One bad year does not trigger it.",
+     "If triggered, the owner has 90 days to serve notice. Marrigold may cure by paying the owner the difference between actual GOP and the GOP the hotel would have made at an RGI of 92.",
+     "Extraordinary events (force majeure, major refurbishment closures) are excluded."
+    ]
+   },
+   {
+    "table": {
+     "sql": "SELECT h.hotel_name AS Hotel, h.performance_test_rgi AS 'Test threshold', ROUND(100.0 * SUM(CASE WHEN m.month BETWEEN '2025-01' AND '2025-12' THEN m.room_revenue_gbp END) / SUM(CASE WHEN m.month BETWEEN '2025-01' AND '2025-12' THEN m.compset_revpar_gbp * m.rooms_available END), 1) AS 'RGI 2025', ROUND(100.0 * SUM(CASE WHEN m.month BETWEEN '2026-01' AND '2026-11' THEN m.room_revenue_gbp END) / SUM(CASE WHEN m.month BETWEEN '2026-01' AND '2026-11' THEN m.compset_revpar_gbp * m.rooms_available END), 1) AS 'RGI 2026 YTD' FROM hotels h JOIN hotel_month m USING (hotel_id) WHERE h.operating_model = 'Managed' GROUP BY h.hotel_id ORDER BY 4",
+     "caption": "Managed hotels against the performance test"
+    }
+   },
+   {
+    "p": "No managed hotel is close to triggering the test on full years. Leeds City is the one to watch: its 2026 RGI is {{fact:rev_leeds_rgi_ytd}}, but {{fact:rev_leeds_rgi_may_nov}} since May."
+   },
+   {
+    "h1": "4. Capital expenditure"
+   },
+   {
+    "bullets": [
+     "Owner funds capex and brand-standard upgrades (PIPs) agreed in the annual budget.",
+     "Emergency life-safety capex can be spent by Marrigold and recovered from the owner.",
+     "Disputes on capex go to an independent hotel consultant."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "own-franchise-summary",
+  "type": "docx",
+  "title": "Franchise Agreement - Standard Key Terms",
+  "site": "owners",
+  "library": "Agreements",
+  "category": "Agreement summary",
+  "author": "P031",
+  "owner": "P031",
+  "folder": "Standard terms",
+  "approved_by": "P006",
+  "created": "2023-06-12",
+  "modified": "2026-02-02",
+  "version": "2.4",
+  "status": "Approved",
+  "classification": "Confidential",
+  "tags": [
+   "franchise",
+   "royalty",
+   "system fee",
+   "PIP",
+   "performance test",
+   "default"
+  ],
+  "summary": "Plain-English summary of the standard Marrigold franchise agreement: royalty 4.5-5.5% of rooms revenue, 3% system fee, brand standards and audits, PIP obligations, the RGI performance test (below 95 for two years), default and the 90-day cure period.",
+  "blocks": [
+   {
+    "h1": "1. The deal"
+   },
+   {
+    "p": "A franchisee owns and operates the hotel under one of our brands. Marrigold provides the brand, Garland, central reservations, distribution, brand standards and training. The franchisee employs the team and pays fees. There are {{sql:SELECT COUNT(*) FROM hotels WHERE operating_model = 'Franchised'|int}} franchised hotels."
+   },
+   {
+    "h1": "2. Key terms"
+   },
+   {
+    "table": {
+     "columns": [
+      "Term",
+      "Standard position"
+     ],
+     "rows": [
+      [
+       "Term",
+       "10-15 years; renewal by mutual agreement, conditional on PIP"
+      ],
+      [
+       "Royalty",
+       "4.5% (Bloom), 5% (Calendula), 5.5% (Marrigold Hotels) of rooms revenue"
+      ],
+      [
+       "System fee",
+       "3% of rooms revenue - reservations, Garland, digital and sales"
+      ],
+      [
+       "Garland",
+       "Points cost charged per stay at the programme rate"
+      ],
+      [
+       "Brand standards",
+       "Annual brand audit; pass mark 85; re-audit within 90 days of a fail or conditional pass"
+      ],
+      [
+       "PIP",
+       "Property improvement plan at signing and before renewal; dates are binding"
+      ],
+      [
+       "Performance test",
+       "RGI below 95 for two consecutive years: Marrigold may serve a default notice"
+      ],
+      [
+       "Default",
+       "Written notice; 90-day cure period; termination if not cured, with liquidated damages"
+      ],
+      [
+       "Suppliers",
+       "Food and amenity suppliers from the approved list only"
+      ]
+     ],
+     "caption": "Standard franchise terms"
+    }
+   },
+   {
+    "h1": "3. Default process"
+   },
+   {
+    "numbered": [
+     "Meet the franchisee and set out the problem; agree a plan if possible.",
+     "Serve a written default notice (Development & Owner Relations, legal review).",
+     "90-day cure period with monthly check-ins.",
+     "If not cured: final notice, then termination and de-branding within 60 days."
+    ]
+   },
+   {
+    "h1": "4. Where franchised hotels stand"
+   },
+   {
+    "table": {
+     "sql": "SELECT hotel_name AS Hotel, owner_name AS Franchisee, agreement_expiry AS Expires, pip_status AS PIP, royalty_fee_pct AS 'Royalty %' FROM hotels WHERE operating_model = 'Franchised' ORDER BY agreement_expiry"
+    }
+   },
+   {
+    "h1": "5. Approved suppliers"
+   },
+   {
+    "p": "Since the Glasgow Merchant City incident in October 2026, franchisees have been reminded in writing that food sold to guests must come from approved suppliers and that every pre-packed for direct sale item must carry a full label. A PPDS self-check went to every franchised hotel with a market in November."
+   }
+  ]
+ },
+ {
+  "id": "own-blackpool-default-notice",
+  "type": "docx",
+  "title": "Bloom Blackpool - Notice of Default (draft)",
+  "site": "owners",
+  "library": "Owner Correspondence",
+  "category": "Letter",
+  "author": "P031",
+  "owner": "P031",
+  "folder": "Pennine Hospitality Group",
+  "modified_by": "P006",
+  "created": "2026-11-20",
+  "modified": "2026-11-27",
+  "version": "0.3",
+  "status": "Draft",
+  "classification": "Confidential",
+  "tags": [
+   "Blackpool",
+   "Pennine",
+   "default notice",
+   "performance test",
+   "PIP",
+   "franchise"
+  ],
+  "summary": "Draft notice of default to Pennine Hospitality Group for Bloom Blackpool: failure of the RGI performance test for 2025 and 2026, the PIP overdue since June 2023 and the missed brand re-audit; 90-day cure period. With review comments.",
+  "blocks": [
+   {
+    "p": "[DRAFT - not for sending. Meeting with Diane Merrick first, then serve in December.]"
+   },
+   {
+    "p": "Ms Diane Merrick\nManaging Director\nPennine Hospitality Group Ltd"
+   },
+   {
+    "p": "Dear Diane,"
+   },
+   {
+    "h2": "Bloom Blackpool - franchise agreement: notice of default"
+   },
+   {
+    "p": "We write under the franchise agreement for Bloom Blackpool to give formal notice of default on the grounds set out below."
+   },
+   {
+    "h3": "1. Performance test"
+   },
+   {
+    "p": "The hotel's RevPAR index (RGI) against its agreed competitive set was {{fact:own_blackpool_rgi_2025}} in 2025 and is {{fact:own_blackpool_rgi_2026}} for 2026 to date, below the threshold of {{sql:SELECT performance_test_rgi FROM hotels WHERE hotel_id = 'MGH32'}} in each year.",
+    "comment": [
+     {
+      "by": "P036",
+      "text": "2026 is year to date (January-November). The test is on full calendar years - we can't serve on 2026 until December is in. Suggest dating the notice in January or saying 'is forecast to be below'."
+     },
+     {
+      "by": "P006",
+      "text": "Agree with Megan. Serve in early January on the full year; use December for the meeting with Diane."
+     }
+    ]
+   },
+   {
+    "h3": "2. Property improvement plan"
+   },
+   {
+    "p": "The PIP agreed at conversion (exterior signage and bedroom soft furnishings) was due for completion in June 2023 and remains incomplete. The hotel's PIP status is recorded as: {{sql:SELECT pip_status FROM hotels WHERE hotel_id = 'MGH32'}}."
+   },
+   {
+    "h3": "3. Brand standards"
+   },
+   {
+    "p": "The brand audit on 28/05/2026 ({{sql:SELECT audit_id FROM brand_audits WHERE hotel_id = 'MGH32' AND audit_date = '2026-05-28'}}) resulted in a conditional pass at {{sql:SELECT overall_score FROM brand_audits WHERE hotel_id = 'MGH32' AND audit_date = '2026-05-28'}} with {{sql:SELECT actions_open FROM brand_audits WHERE hotel_id = 'MGH32' AND audit_date = '2026-05-28'|int}} actions open. The re-audit due by 26/08/2026 has not taken place.",
+    "comment": {
+     "by": "P033",
+     "text": "We tried to book the re-audit twice (July and September) and the hotel asked to postpone both times. Worth saying so - it shows we gave them the chance."
+    }
+   },
+   {
+    "h3": "4. What happens next"
+   },
+   {
+    "p": "You have 90 days from the date of this notice to cure the defaults: complete the PIP (or agree a funded, dated programme acceptable to us), pass a brand re-audit, and present a trading plan to restore the RGI to 95 or above. If the defaults are not cured we may terminate the franchise agreement."
+   },
+   {
+    "p": "We value our relationship with Pennine and the success of Bloom Sheffield and Bloom Nottingham. We would much rather agree a recovery plan than end the franchise, and we propose a meeting in December to discuss it.",
+    "comment": {
+     "by": "P031",
+     "text": "Diane will read this as a threat to Sheffield and Nottingham too. Can we make clear in the meeting that the other two hotels are not affected?"
+    }
+   },
+   {
+    "p": "Yours sincerely,"
+   },
+   {
+    "p": "Alasdair Fraser\nChief Development Officer, Marrigold Hotels UK Ltd"
+   }
+  ]
+ },
+ {
+  "id": "own-bristol-renewal-paper",
+  "type": "docx",
+  "title": "Bristol Harbourside - Franchise Renewal Options",
+  "site": "owners",
+  "library": "Agreements",
+  "category": "Paper",
+  "author": "P031",
+  "owner": "P031",
+  "folder": "Severn Crossing Hotels",
+  "approved_by": "P006",
+  "created": "2026-11-23",
+  "modified": "2026-11-26",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "Bristol",
+   "Severn Crossing",
+   "renewal",
+   "PIP",
+   "franchise",
+   "options"
+  ],
+  "summary": "Options paper for the Marrigold Bristol Harbourside franchise, which expires 31/12/2027: trading and RGI, the overdue bedroom and bathroom PIP, and three options (conditional 10-year renewal, short extension, non-renewal) ahead of the 12/01/2027 meeting with Severn Crossing Hotels.",
+  "blocks": [
+   {
+    "h1": "1. The question"
+   },
+   {
+    "p": "The franchise agreement for Marrigold Bristol Harbourside ({{sql:SELECT rooms FROM hotels WHERE hotel_id = 'MGH23'}} rooms, franchisee Severn Crossing Hotels Ltd, Owain Rees) expires on {{sql:SELECT agreement_expiry FROM hotels WHERE hotel_id = 'MGH23'|date}}. The franchisee wants a 10-year renewal. The bedroom and bathroom PIP was due in February 2026 and has not started. We meet Owain on 12/01/2027 and need a recommended position."
+   },
+   {
+    "h1": "2. Performance"
+   },
+   {
+    "kv": [
+     [
+      "RGI 2025",
+      "{{fact:own_bristol_rgi_2025}}"
+     ],
+     [
+      "RGI 2026 (Jan-Nov)",
+      "{{fact:own_bristol_rgi_2026}}"
+     ],
+     [
+      "Franchise test threshold",
+      "{{sql:SELECT performance_test_rgi FROM hotels WHERE hotel_id = 'MGH23'}}"
+     ],
+     [
+      "Fees 2026 (Jan-Nov)",
+      "{{sql:SELECT SUM(franchise_fee_gbp) FROM hotel_month WHERE hotel_id = 'MGH23' AND month BETWEEN '2026-01' AND '2026-11'|gbp}}"
+     ],
+     [
+      "Latest brand audit",
+      "{{sql:SELECT overall_score || ' (' || result || ', ' || audit_date || ')' FROM brand_audits WHERE hotel_id = 'MGH23' ORDER BY audit_date DESC LIMIT 1}}"
+     ]
+    ]
+   },
+   {
+    "table": {
+     "sql": "SELECT month AS Month, ROUND(occupancy, 3) AS Occupancy, adr_gbp AS ADR, revpar_gbp AS RevPAR, rgi AS RGI, guest_satisfaction AS 'Guest score' FROM hotel_month WHERE hotel_id = 'MGH23' AND month BETWEEN '2025-11' AND '2026-11' ORDER BY month",
+     "format": {
+      "Occupancy": "pct",
+      "ADR": "gbp2",
+      "RevPAR": "gbp2"
+     },
+     "caption": "Last 13 months"
+    }
+   },
+   {
+    "p": "RGI has slipped from just under 100 to the mid-90s. Guest comments point to tired bedrooms and bathrooms - exactly what the PIP was meant to fix. The hotel is not yet failing the franchise test but is close to the line."
+   },
+   {
+    "h1": "3. Options"
+   },
+   {
+    "table": {
+     "columns": [
+      "Option",
+      "What it means",
+      "For",
+      "Against"
+     ],
+     "rows": [
+      [
+       "A. Conditional 10-year renewal",
+       "Renew from 01/01/2028 only if the PIP is completed by 31/12/2027, funded through an escrow account opened by 30/06/2027",
+       "Keeps a strong city location and fees; gives the franchisee certainty to raise finance",
+       "Risk that the PIP slips again"
+      ],
+      [
+       "B. Short extension",
+       "2-year extension to 31/12/2029 with a PIP deadline in 2028",
+       "Buys time",
+       "Doesn't fix the product; franchisee can't finance a PIP on a 2-year term"
+      ],
+      [
+       "C. Non-renewal",
+       "Let the agreement expire; look for a new Bristol partner",
+       "Protects the brand",
+       "Loses fees; no Marrigold Hotels in Bristol for 2-3 years"
+      ]
+     ],
+     "caption": "Options"
+    }
+   },
+   {
+    "h1": "4. Recommendation"
+   },
+   {
+    "p": "Option A. Severn Crossing also runs Marrigold Cardiff Bay well and pays on time; the problem is funding, not willingness. A renewal with an escrowed PIP fund and hard dates gives both sides what they need. Decision required by 30/06/2027."
+   },
+   {
+    "h1": "5. For the 12/01 meeting"
+   },
+   {
+    "bullets": [
+     "Trading and guest scores 2026",
+     "Revised PIP programme and funding plan from the franchisee",
+     "Our conditions: escrow, dates, re-audit",
+     "Royalty: hold at 5.5%; system fee unchanged",
+     "Timetable to a decision"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "own-oxford-renewal",
+  "type": "docx",
+  "title": "Calendula Oxford Botley - Franchise Renewal Memo",
+  "site": "owners",
+  "library": "Agreements",
+  "category": "Memo",
+  "author": "P031",
+  "owner": "P031",
+  "folder": "Granta Property Investments",
+  "approved_by": "P006",
+  "created": "2026-11-16",
+  "modified": "2026-11-16",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "Oxford",
+   "Granta",
+   "renewal",
+   "franchise",
+   "Calendula"
+  ],
+  "summary": "Memo on the Calendula Oxford Botley franchise renewal (expires 30/06/2027): trading, the bathroom PIP in progress, Granta's requests on royalty and a recommendation to renew for 10 years at a stepped royalty.",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "To",
+      "Alasdair Fraser"
+     ],
+     [
+      "From",
+      "Harriet Lowell"
+     ],
+     [
+      "Date",
+      "16/11/2026"
+     ],
+     [
+      "Subject",
+      "Calendula Oxford Botley - renewal"
+     ]
+    ]
+   },
+   {
+    "h1": "Summary"
+   },
+   {
+    "p": "Granta Property Investments (Simon Adeleke) wants to renew the Oxford Botley franchise for 10 years from 01/07/2027. The hotel trades well and passed its brand audit on 12/11/2026 with {{sql:SELECT overall_score FROM brand_audits WHERE audit_id = 'BSA-5054'}}. The bathroom PIP is in progress and on time. Granta has asked for the royalty to fall from 5% to 4.5%."
+   },
+   {
+    "h1": "Trading"
+   },
+   {
+    "kv": [
+     [
+      "RGI 2025",
+      "{{sql:SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE hotel_id = 'MGH27' AND month BETWEEN '2025-01' AND '2025-12'}}"
+     ],
+     [
+      "RGI 2026 (Jan-Nov)",
+      "{{sql:SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE hotel_id = 'MGH27' AND month BETWEEN '2026-01' AND '2026-11'}}"
+     ],
+     [
+      "Fees 2026 (Jan-Nov)",
+      "{{sql:SELECT SUM(franchise_fee_gbp) FROM hotel_month WHERE hotel_id = 'MGH27' AND month BETWEEN '2026-01' AND '2026-11'|gbp}}"
+     ],
+     [
+      "PIP",
+      "{{sql:SELECT pip_status FROM hotels WHERE hotel_id = 'MGH27'}}"
+     ]
+    ]
+   },
+   {
+    "h1": "Recommendation"
+   },
+   {
+    "numbered": [
+     "Renew for 10 years from 01/07/2027.",
+     "Stepped royalty: 4.5% for years 1-2 (while the bathroom PIP completes and Granta absorbs the cost), 5% from year 3.",
+     "Granta to complete the bathroom PIP by 31/03/2027 as planned.",
+     "Granta's interest in a third Calendula (Reading or Milton Keynes) to be explored separately - not linked to this renewal."
+    ]
+   },
+   {
+    "p": "Heads of terms to Granta by 18/12/2026."
+   }
+  ]
+ },
+ {
+  "id": "own-pip-tracker",
+  "type": "xlsx",
+  "title": "PIP & Capex Tracker",
+  "site": "owners",
+  "library": "PIPs & Capex",
+  "category": "Tracker",
+  "author": "P032",
+  "owner": "P032",
+  "folder": "Tracker",
+  "created": "2026-01-10",
+  "modified": "2026-11-27",
+  "version": "Nov 2026",
+  "status": "Live",
+  "classification": "Confidential",
+  "tags": [
+   "PIP",
+   "capex",
+   "tracker",
+   "overdue",
+   "refurbishment"
+  ],
+  "summary": "Tracker of property improvement plans and major capex across the portfolio: status, agreement expiry, latest brand audit and the overdue PIPs at Blackpool and Bristol.",
+  "sheets": [
+   {
+    "name": "PIP status",
+    "sql": "SELECT h.hotel_id AS 'Hotel ID', h.hotel_name AS Hotel, h.operating_model AS Model, h.owner_name AS Owner, h.pip_status AS 'PIP status', h.last_renovation AS 'Last renovation', h.agreement_expiry AS 'Agreement expiry', (SELECT overall_score || ' ' || result FROM brand_audits b WHERE b.hotel_id = h.hotel_id ORDER BY audit_date DESC LIMIT 1) AS 'Latest audit' FROM hotels h ORDER BY CASE WHEN h.pip_status LIKE 'Overdue%' THEN 0 WHEN h.pip_status LIKE 'In progress%' THEN 1 WHEN h.pip_status LIKE 'Agreed%' THEN 2 ELSE 3 END, h.hotel_name"
+   },
+   {
+    "name": "Open PIPs",
+    "columns": [
+     "Hotel",
+     "Scope",
+     "Due",
+     "Funding",
+     "Status",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Bloom Blackpool",
+      "Exterior signage; bedroom soft furnishings (132 rooms)",
+      "06/2023",
+      "Franchisee",
+      "Overdue",
+      "Default notice being prepared"
+     ],
+     [
+      "Marrigold Bristol Harbourside",
+      "Bedrooms and bathrooms (205 rooms)",
+      "02/2026",
+      "Franchisee",
+      "Overdue",
+      "Escrow condition in renewal options"
+     ],
+     [
+      "Calendula Oxford Botley",
+      "Bathrooms",
+      "03/2027",
+      "Franchisee",
+      "In progress",
+      "On time"
+     ],
+     [
+      "Marrigold Birmingham Brindleyplace",
+      "Public areas",
+      "03/2027",
+      "Owner",
+      "In progress",
+      "On budget"
+     ],
+     [
+      "Marrigold Belfast Lagan",
+      "Lift replacement (2 guest lifts)",
+      "05/2027",
+      "Owner",
+      "In progress",
+      "Owner querying cost - see capex request"
+     ],
+     [
+      "Marrigold Leeds City",
+      "Bedrooms",
+      "2027",
+      "Owner",
+      "Agreed",
+      "Owner may defer - fund exit 2028"
+     ],
+     [
+      "Marrigold Edinburgh Haymarket",
+      "Bedrooms",
+      "From 10/2027",
+      "Owner",
+      "Agreed",
+      "Owner wants it after the August festivals"
+     ]
+    ]
+   },
+   {
+    "name": "Capex requests",
+    "columns": [
+     "Hotel",
+     "Request",
+     "Amount (GBP)",
+     "Submitted",
+     "Owner decision"
+    ],
+    "rows": [
+     [
+      "Marrigold Belfast Lagan",
+      "Replace two guest lifts",
+      "486,000",
+      "14/10/2026",
+      "Querying"
+     ],
+     [
+      "Marrigold Leeds City",
+      "Deep clean all rooms (funded by Marrigold brand fund)",
+      "38,500",
+      "18/11/2026",
+      "Not required - Marrigold funded"
+     ],
+     [
+      "Glenmorran Castle",
+      "Boiler replacement",
+      "124,000",
+      "02/09/2026",
+      "Approved"
+     ],
+     [
+      "Calendula Aberdeen Airport",
+      "Car park resurfacing",
+      "61,500",
+      "21/10/2026",
+      "Approved"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "own-pipeline",
+  "type": "xlsx",
+  "title": "Development Pipeline",
+  "site": "owners",
+  "library": "Development Pipeline",
+  "category": "Tracker",
+  "author": "P032",
+  "owner": "P032",
+  "folder": "Pipeline",
+  "created": "2026-02-01",
+  "modified": "2026-11-27",
+  "version": "Nov 2026",
+  "status": "Live",
+  "classification": "Confidential",
+  "tags": [
+   "development",
+   "pipeline",
+   "conversions",
+   "Limerick",
+   "Inverness",
+   "Full Bloom 2030"
+  ],
+  "summary": "Signed and in-negotiation development deals: Bloom Limerick conversion (LOI signed 14/10/2026), the Bloom Inverness 40-room extension (planning granted 09/11/2026) and five earlier-stage deals, with rooms, stage and expected opening.",
+  "sheets": [
+   {
+    "name": "Pipeline",
+    "columns": [
+     "Project",
+     "Type",
+     "Partner",
+     "City",
+     "Rooms",
+     "Brand",
+     "Contract",
+     "Stage",
+     "Expected opening"
+    ],
+    "rows": [
+     [
+      "Bloom Limerick",
+      "Conversion",
+      "Westshore Hotels Ltd",
+      "Limerick",
+      "112",
+      "Bloom",
+      "Franchise",
+      "LOI signed 14/10/2026",
+      "Q3 2027"
+     ],
+     [
+      "Bloom Inverness extension",
+      "Extension",
+      "Highland Gateway Hotels Ltd",
+      "Inverness",
+      "40",
+      "Bloom",
+      "Franchise (existing)",
+      "Planning granted 09/11/2026",
+      "Spring 2028"
+     ],
+     [
+      "Calendula Newcastle Quayside",
+      "New build",
+      "Tyneside Urban Developments Ltd",
+      "Newcastle",
+      "180",
+      "Calendula",
+      "Management",
+      "Heads of terms",
+      "2029"
+     ],
+     [
+      "Bloom Stirling",
+      "Conversion",
+      "Forthview Leisure Ltd",
+      "Stirling",
+      "74",
+      "Bloom",
+      "Franchise",
+      "In negotiation",
+      "2027"
+     ],
+     [
+      "Marrigold Belfast Titanic Quarter",
+      "New build",
+      "Lagan Quay Developments Ltd",
+      "Belfast",
+      "210",
+      "Marrigold Hotels",
+      "Management",
+      "Feasibility",
+      "2029"
+     ],
+     [
+      "Goldleaf - Lake District country house",
+      "Conversion",
+      "Private family owner",
+      "Cumbria",
+      "48",
+      "Goldleaf Collection",
+      "Management",
+      "Early talks",
+      "2028"
+     ],
+     [
+      "Calendula Heathrow T5 (fourth airport hotel)",
+      "New build",
+      "Airside Hotel Investors LLP",
+      "London",
+      "260",
+      "Calendula",
+      "Management",
+      "Site search",
+      "2029"
+     ]
+    ]
+   },
+   {
+    "name": "Current portfolio",
+    "sql": "SELECT brand AS Brand, operating_model AS Model, COUNT(*) AS Hotels, SUM(rooms) AS Rooms FROM hotels GROUP BY brand, operating_model ORDER BY brand",
+    "totals": [
+     "Hotels",
+     "Rooms"
+    ]
+   },
+   {
+    "name": "Notes",
+    "text": [
+     "Full Bloom 2030 target: 45 hotels by 2030 (from {{sql:SELECT COUNT(*) FROM hotels|int}} today).",
+     "Stages: Early talks > Feasibility > Heads of terms / LOI > Signed > Under construction > Open.",
+     "Only signed deals (LOI or better) count towards the 2030 target in board reporting."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "own-pipeline-deck",
+  "type": "pptx",
+  "title": "Development Pipeline Update - Q4 2026",
+  "site": "owners",
+  "library": "Development Pipeline",
+  "category": "Report",
+  "author": "P006",
+  "owner": "P006",
+  "folder": "Board updates",
+  "created": "2026-11-24",
+  "modified": "2026-11-26",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "development",
+   "pipeline",
+   "board",
+   "Full Bloom 2030",
+   "Limerick",
+   "Inverness"
+  ],
+  "summary": "Q4 2026 development update for the executive committee: portfolio today, signed deals (Bloom Limerick, Inverness extension), deals in negotiation, owner relationships at risk and the path to 45 hotels by 2030.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Development Pipeline Update",
+    "subtitle": "Q4 2026",
+    "meta": "Alasdair Fraser, Chief Development Officer - 26/11/2026"
+   },
+   {
+    "layout": "kpis",
+    "title": "Where we are",
+    "kpis": [
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM hotels|int}}",
+      "label": "Hotels open"
+     },
+     {
+      "value": "{{sql:SELECT SUM(rooms) FROM hotels|int}}",
+      "label": "Rooms"
+     },
+     {
+      "value": "2",
+      "label": "Deals signed in 2026"
+     },
+     {
+      "value": "45",
+      "label": "Full Bloom 2030 target (hotels)"
+     }
+    ]
+   },
+   {
+    "layout": "table",
+    "title": "Signed and active deals",
+    "table": {
+     "columns": [
+      "Project",
+      "Rooms",
+      "Stage",
+      "Opening"
+     ],
+     "rows": [
+      [
+       "Bloom Limerick",
+       "112",
+       "LOI signed 14/10/2026",
+       "Q3 2027"
+      ],
+      [
+       "Bloom Inverness extension",
+       "40",
+       "Planning granted 09/11/2026",
+       "Spring 2028"
+      ],
+      [
+       "Calendula Newcastle Quayside",
+       "180",
+       "Heads of terms",
+       "2029"
+      ],
+      [
+       "Bloom Stirling",
+       "74",
+       "In negotiation",
+       "2027"
+      ],
+      [
+       "Marrigold Belfast Titanic Quarter",
+       "210",
+       "Feasibility",
+       "2029"
+      ]
+     ]
+    }
+   },
+   {
+    "layout": "two_column",
+    "title": "Bloom Limerick and Inverness",
+    "left": [
+     "Bloom Limerick: conversion of The Shannon Quay Hotel with Westshore Hotels (our partner in Cork and Galway)",
+     "LOI signed 14/10/2026; franchise agreement by February 2027",
+     "112 rooms; light-touch PIP; opening Q3 2027"
+    ],
+    "right": [
+     "Bloom Inverness: +40 rooms on the car park site",
+     "Planning granted 09/11/2026",
+     "Highland Gateway funding; opening spring 2028"
+    ]
+   },
+   {
+    "layout": "table",
+    "title": "Owner relationships at Red or Amber",
+    "table": {
+     "sql": "SELECT owner_name AS Owner, relationship_manager AS 'Relationship manager', relationship_rag AS RAG FROM owners WHERE relationship_rag IN ('Red', 'Amber') ORDER BY relationship_rag DESC, owner_name"
+    },
+    "notes": "Northpoint (Leeds) and Pennine (Blackpool) are Red. Growing with Westshore and Highland Gateway while fixing Leeds and Blackpool is the message for the owner conference."
+   },
+   {
+    "layout": "bullets",
+    "title": "Risks to the 2030 target",
+    "bullets": [
+     "Exits: Blackpool (default) and Bristol (renewal) could take us down by two",
+     "Northpoint fund exit in 2028 - three managed hotels change hands",
+     "Construction costs for new builds",
+     "Owner confidence if Leeds doesn't recover"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "own-northpoint-letter",
+  "type": "docx",
+  "title": "Letter from Northpoint Real Estate Fund II - Marrigold Leeds City",
+  "site": "owners",
+  "library": "Owner Correspondence",
+  "category": "Letter",
+  "author": "P013",
+  "owner": "P013",
+  "folder": "Northpoint Real Estate Fund II",
+  "created": "2026-11-02",
+  "modified": "2026-11-02",
+  "version": "Received",
+  "status": "Received",
+  "classification": "Confidential",
+  "tags": [
+   "Northpoint",
+   "Leeds",
+   "owner complaint",
+   "BrightStay",
+   "base fee",
+   "performance test"
+  ],
+  "summary": "Letter of 02/11/2026 from Greg Lawson, Investment Director at Northpoint Real Estate Fund II, owner of Marrigold Leeds City: concerns about trading and cleanliness since housekeeping was outsourced, and requests for a recovery plan, BrightStay's removal and a base fee credit from June.",
+  "blocks": [
+   {
+    "p": "Northpoint Real Estate Fund II LP\n2 November 2026"
+   },
+   {
+    "p": "Alasdair Fraser, Chief Development Officer\nFiona McCallum, Head of Owner Relations\nMarrigold Hotels UK Ltd"
+   },
+   {
+    "p": "Dear Alasdair and Fiona,"
+   },
+   {
+    "h2": "Marrigold Leeds City"
+   },
+   {
+    "p": "I am writing to set out the Fund's serious concerns about the performance of Marrigold Leeds City since May."
+   },
+   {
+    "p": "In January to April the hotel was beating its competitive set comfortably. Since housekeeping was outsourced to BrightStay on 1 May, the RevPAR index has fallen into the mid-90s, gross operating profit is well behind budget and the hotel has not earned an incentive fee since May - which tells you what has happened to our returns. Meanwhile your base fee has been paid in full every month."
+   },
+   {
+    "p": "The hotel failed its brand audit in September with cleanliness the worst section. Our asset manager stayed in October and found the bathroom in her room had not been cleaned. We understand one of the hotel's largest corporate clients has complained twice."
+   },
+   {
+    "p": "The Fund requests:"
+   },
+   {
+    "numbered": [
+     "A written recovery plan with weekly measures, by the end of November.",
+     "The removal of BrightStay, or a clear plan B if you will not remove them.",
+     "A credit of the base fee for June to November, given that the decision to outsource was Marrigold's.",
+     "Monthly calls with me until the hotel is back above its competitive set."
+    ]
+   },
+   {
+    "p": "I would also remind you of the performance test in clause 14 of the management agreement. We are not invoking it today, but the Fund has an exit planned for 2028 and cannot carry an underperforming asset into a sale."
+   },
+   {
+    "p": "I suggest we speak on 12 November."
+   },
+   {
+    "p": "Yours sincerely,"
+   },
+   {
+    "p": "Greg Lawson\nInvestment Director, Northpoint Real Estate Fund II LP"
+   }
+  ]
+ },
+ {
+  "id": "own-northpoint-reply",
+  "type": "docx",
+  "title": "Reply to Northpoint - Marrigold Leeds City (draft)",
+  "site": "owners",
+  "library": "Owner Correspondence",
+  "category": "Letter",
+  "author": "P006",
+  "owner": "P006",
+  "folder": "Northpoint Real Estate Fund II",
+  "modified_by": "P013",
+  "created": "2026-11-19",
+  "modified": "2026-11-20",
+  "version": "0.4",
+  "status": "Draft",
+  "classification": "Confidential",
+  "tags": [
+   "Northpoint",
+   "Leeds",
+   "reply",
+   "base fee",
+   "deep clean",
+   "BrightStay",
+   "draft"
+  ],
+  "summary": "Draft reply from Alasdair Fraser to Greg Lawson after the 18/11 executive committee: no base fee credit; instead Marrigold funds a £38,500 deep clean of every room and the re-audit, BrightStay served a performance notice, recovery plan v2 and monthly calls. With review comments.",
+  "blocks": [
+   {
+    "p": "Greg Lawson, Investment Director\nNorthpoint Real Estate Fund II LP"
+   },
+   {
+    "p": "Dear Greg,"
+   },
+   {
+    "h2": "Marrigold Leeds City"
+   },
+   {
+    "p": "Thank you for your letter of 2 November and for the call on 12 November. You were right to raise this, and I am sorry for where the hotel is. Leeds City was beating its competitive set at an RGI of {{fact:rev_leeds_rgi_jan_apr}} in January to April; since May it has been {{fact:rev_leeds_rgi_may_nov}}. That is not acceptable to us either."
+   },
+   {
+    "h3": "Base fee"
+   },
+   {
+    "p": "Our executive committee considered your request for a base fee credit for June to November on 18 November. We have decided not to credit the base fee. The base fee pays for the management services the hotel continues to receive, and crediting it would set a precedent across the portfolio.",
+    "comment": [
+     {
+      "by": "P013",
+      "text": "Greg will stop reading here. Can we lead with what we ARE doing and put the fee decision after it?"
+     },
+     {
+      "by": "P001",
+      "text": "Agree with Fiona - lead with the deep clean and the BrightStay notice. Keep the 'precedent' line out; it sounds like it's about us, not him."
+     }
+    ]
+   },
+   {
+    "h3": "What we will do"
+   },
+   {
+    "bullets": [
+     "Marrigold will pay for a deep clean of all {{sql:SELECT rooms FROM hotels WHERE hotel_id = 'MGH10'}} rooms (£38,500, from our central brand fund), which started on 23 November.",
+     "Marrigold will pay for the brand re-audit, now booked for 8 December.",
+     "We served BrightStay with a formal performance notice on 20 November: a 30-day cure period, with termination for cause if the January KPIs are missed.",
+     "Plan B - bringing housekeeping back in-house or a new contractor - is in the recovery plan, with the TUPE implications.",
+     "Recovery plan v2 will reach you by 27 November, with weekly KPIs every Monday.",
+     "Monthly calls with you until the RGI is back above 100."
+    ],
+    "comment": {
+     "by": "P002",
+     "text": "Check: £38,500 is approved from the brand fund (not the hotel P&L), so it doesn't hit the owner's GOP. Worth saying explicitly - it's the bit he'll value."
+    }
+   },
+   {
+    "h3": "Performance test"
+   },
+   {
+    "p": "On the performance test: the test in the management agreement is an RGI below 92 for two consecutive full years. Leeds City's RGI for 2026 to date is {{fact:rev_leeds_rgi_ytd}}. We have no intention of letting it get near that line."
+   },
+   {
+    "p": "I will call you after the re-audit on 8 December."
+   },
+   {
+    "p": "Yours sincerely,"
+   },
+   {
+    "p": "Alasdair Fraser\nChief Development Officer"
+   }
+  ]
+ },
+ {
+  "id": "own-owner-conference-deck",
+  "type": "pptx",
+  "title": "Owner Conference 2026",
+  "site": "owners",
+  "library": "Owner Correspondence",
+  "category": "Presentation",
+  "author": "P006",
+  "owner": "P006",
+  "folder": "Owner conference 2026",
+  "approved_by": "P001",
+  "created": "2026-09-08",
+  "modified": "2026-09-22",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "owner conference",
+   "owners",
+   "Full Bloom 2030",
+   "performance",
+   "Garland",
+   "fees"
+  ],
+  "summary": "Deck for the owner and franchisee conference at The Wharton London on 24/09/2026: the portfolio, trading to August, Garland and direct booking, brand standards, Full Bloom 2030 and what we ask of owners.",
+  "slides": [
+   {
+    "layout": "title",
+    "title": "Owner Conference 2026",
+    "subtitle": "Growing together",
+    "meta": "The Wharton London - 24/09/2026"
+   },
+   {
+    "layout": "kpis",
+    "title": "Our portfolio",
+    "kpis": [
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM hotels|int}}",
+      "label": "Hotels"
+     },
+     {
+      "value": "{{sql:SELECT SUM(rooms) FROM hotels|int}}",
+      "label": "Rooms"
+     },
+     {
+      "value": "{{sql:SELECT COUNT(*) FROM owners|int}}",
+      "label": "Owners and franchisees"
+     },
+     {
+      "value": "{{sql:SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-08'}}",
+      "label": "Portfolio RGI Jan-Aug"
+     }
+    ]
+   },
+   {
+    "layout": "chart",
+    "title": "RevPAR against budget, 2026",
+    "chart": {
+     "type": "line",
+     "sql": "SELECT month AS Month, ROUND(SUM(room_revenue_gbp) / SUM(rooms_available), 2) AS RevPAR, ROUND(SUM(budget_revpar_gbp * rooms_available) / SUM(rooms_available), 2) AS Budget FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-08' GROUP BY month ORDER BY month"
+    }
+   },
+   {
+    "layout": "chart",
+    "title": "RGI by brand, Jan-Aug 2026",
+    "chart": {
+     "type": "bar",
+     "sql": "SELECT brand AS Brand, ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) AS RGI FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-08' GROUP BY brand ORDER BY 2 DESC"
+    }
+   },
+   {
+    "layout": "bullets",
+    "title": "Garland and direct",
+    "bullets": [
+     "Garland members are around half of all room nights",
+     "Direct share up; OTA share down year on year",
+     "Winter campaign to Garland members in December",
+     "Garland points cost for franchisees held for 2027"
+    ]
+   },
+   {
+    "layout": "bullets",
+    "title": "Brand standards",
+    "bullets": [
+     "One brand audit a year; pass mark 85",
+     "Cleanliness is the section that drives guest scores most",
+     "Allergen labelling (PPDS) - zero tolerance",
+     "Approved suppliers only"
+    ]
+   },
+   {
+    "layout": "steps",
+    "title": "Full Bloom 2030",
+    "steps": [
+     {
+      "title": "Grow",
+      "text": "45 hotels by 2030 - Bloom conversions in Ireland and Scotland"
+     },
+     {
+      "title": "Perform",
+      "text": "RGI 105+ across the portfolio"
+     },
+     {
+      "title": "Invest",
+      "text": "Every hotel on a current PIP"
+     },
+     {
+      "title": "Partner",
+      "text": "Monthly owner reporting, quarterly reviews"
+     }
+    ]
+   },
+   {
+    "layout": "quote",
+    "quote": "Our owners' success is our success. When a hotel is struggling, we will say so early and fix it together.",
+    "by": "Imogen Hartley-Rowe, Chief Executive Officer"
+   }
+  ]
+ },
+ {
+  "id": "own-conversion-checklist",
+  "type": "docx",
+  "title": "Bloom Conversion Checklist",
+  "site": "owners",
+  "library": "Development Pipeline",
+  "category": "Checklist",
+  "author": "P032",
+  "owner": "P032",
+  "folder": "Templates",
+  "approved_by": "P006",
+  "created": "2024-04-08",
+  "modified": "2026-10-20",
+  "version": "2.2",
+  "status": "Approved",
+  "classification": "Internal",
+  "tags": [
+   "Bloom",
+   "conversion",
+   "checklist",
+   "brand standards",
+   "opening"
+  ],
+  "summary": "Checklist for converting an independent or other-brand hotel to Bloom by Marrigold, from LOI to opening day: legal, PIP, technology, people, Garland, sales and distribution, food safety and the opening audit.",
+  "blocks": [
+   {
+    "h1": "Stage 1 - LOI to franchise agreement (8-12 weeks)"
+   },
+   {
+    "numbered": [
+     "Site visit and brand fit report (Development Manager).",
+     "Feasibility: RevPAR uplift, compset and fee forecast.",
+     "LOI signed; exclusivity period agreed.",
+     "PIP survey and costed PIP agreed with the franchisee.",
+     "Franchise agreement and PIP schedule signed (legal)."
+    ]
+   },
+   {
+    "h1": "Stage 2 - Pre-conversion (12-20 weeks)"
+   },
+   {
+    "table": {
+     "columns": [
+      "Workstream",
+      "Must be done",
+      "Owner"
+     ],
+     "rows": [
+      [
+       "Technology",
+       "Hostara PMS, YieldPilot, ChannelBridge connected; PCI scan passed",
+       "Technology & Data"
+      ],
+      [
+       "Garland",
+       "Hotel set up; front desk trained on tiers and benefits",
+       "Garland team"
+      ],
+      [
+       "Distribution",
+       "Rates and codes loaded; OTA contracts moved to Marrigold terms",
+       "Revenue & Distribution"
+      ],
+      [
+       "People",
+       "Brand standards and service recovery training; tips policy explained",
+       "People & Culture"
+      ],
+      [
+       "Food safety",
+       "Allergen matrix, PPDS labels, approved suppliers only",
+       "Food Safety & Allergen Manager"
+      ],
+      [
+       "Health & safety",
+       "Fire risk assessment, PEEPs process, SafeTrak set up",
+       "HS&S"
+      ],
+      [
+       "Signage",
+       "Exterior and interior Bloom signage installed",
+       "Franchisee"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Stage 3 - Opening"
+   },
+   {
+    "bullets": [
+     "Soft opening audit 2 weeks before; full brand audit within 90 days.",
+     "Garland launch offer to local members.",
+     "Owner and franchisee monthly reporting from month 1."
+    ]
+   },
+   {
+    "callout": "Since October 2026: no food is sold to guests until the Food Safety & Allergen Manager has signed off the allergen matrix, PPDS labels and supplier list.",
+    "title": "Food safety sign-off"
+   }
+  ]
+ },
+ {
+  "id": "own-signed-loi-scan",
+  "type": "scan",
+  "title": "Signed Letter of Intent - Bloom Limerick (Westshore Hotels)",
+  "site": "owners",
+  "library": "Development Pipeline",
+  "category": "Contract",
+  "author": "P032",
+  "owner": "P032",
+  "folder": "Bloom Limerick",
+  "created": "2026-10-14",
+  "quality": "good",
+  "letterhead": true,
+  "classification": "Confidential",
+  "tags": [
+   "LOI",
+   "Limerick",
+   "Westshore",
+   "Bloom",
+   "conversion",
+   "signed",
+   "scan"
+  ],
+  "summary": "Scanned signed letter of intent dated 14/10/2026 between Marrigold Hotels UK Ltd and Westshore Hotels Ltd for the conversion of The Shannon Quay Hotel, Limerick to Bloom Limerick (112 rooms). Image only.",
+  "blocks": [
+   {
+    "h2": "Letter of intent - non-binding except clauses 6 and 7"
+   },
+   {
+    "form": [
+     [
+      "Parties",
+      "Marrigold Hotels UK Ltd and Westshore Hotels Ltd"
+     ],
+     [
+      "Hotel",
+      "The Shannon Quay Hotel, Limerick"
+     ],
+     [
+      "Brand",
+      "Bloom by Marrigold"
+     ],
+     [
+      "Rooms",
+      "112"
+     ],
+     [
+      "Agreement",
+      "Franchise, 15 years"
+     ],
+     [
+      "Royalty",
+      "4.5% of rooms revenue"
+     ],
+     [
+      "System fee",
+      "3% of rooms revenue"
+     ],
+     [
+      "Target opening",
+      "Q3 2027"
+     ],
+     [
+      "Exclusivity",
+      "90 days"
+     ]
+    ],
+    "ink": "blue"
+   },
+   {
+    "checks": [
+     [
+      "PIP survey to be completed within 30 days",
+      true
+     ],
+     [
+      "Westshore to fund the PIP",
+      true
+     ],
+     [
+      "Marrigold to provide a pre-opening team",
+      true
+     ]
+    ]
+   },
+   {
+    "signature": "P006",
+    "date": "2026-10-14"
+   },
+   {
+    "hand": "For Westshore Hotels Ltd: R. Gilmartin, Director  14/10/26",
+    "ink": "blue"
+   },
+   {
+    "stamp": "Received",
+    "date": "2026-10-16"
+   },
+   {
+    "hand": "Copy to Legal + Harriet. Diary exclusivity end 12/01/27 - VD",
+    "ink": "red"
+   }
+  ]
+ },
+ {
+  "id": "own-site-photo",
+  "type": "image",
+  "title": "Bloom Inverness extension - site layout sketch",
+  "site": "owners",
+  "library": "Development Pipeline",
+  "category": "Site plan",
+  "author": "P032",
+  "owner": "P032",
+  "kind": "whiteboard",
+  "folder": "Bloom Inverness extension",
+  "created": "2026-11-11",
+  "summary": "Photo of the whiteboard sketch from the Bloom Inverness extension kick-off on 11/11/2026: the new 40-room wing on the car park site, parking re-provision, phasing and open issues.",
+  "tags": [
+   "Inverness",
+   "extension",
+   "site plan",
+   "Bloom",
+   "development"
+  ],
+  "heading": "Bloom Inverness - +40 room wing (planning granted 09/11)",
+  "columns": [
+   {
+    "heading": "New wing",
+    "items": [
+     "3 floors x 13-14 rooms",
+     "4 accessible rooms (ground)",
+     "Link corridor to main building",
+     "!Lift - 2nd lift needed?"
+    ]
+   },
+   {
+    "heading": "Site",
+    "items": [
+     "Built on rear car park",
+     "Lose 38 spaces -> overflow lease",
+     "Coach drop-off moves to front",
+     "~Bike store~ - in planning cond."
+    ]
+   },
+   {
+    "heading": "Phasing",
+    "items": [
+     "Enabling works Mar 27",
+     "Build Apr 27 - Jan 28",
+     "Open spring 2028",
+     "!Keep noise down Jun-Aug (peak)"
+    ]
+   }
+  ],
+  "footer": "Highland Gateway funding. VD / KM. Next: cost plan by 15/01"
+ },
+ {
+  "id": "own-fee-calc",
+  "type": "xlsx",
+  "title": "Fee Calculation - October 2026",
+  "site": "owners",
+  "library": "Owner Reports",
+  "category": "Calculation",
+  "author": "P036",
+  "owner": "P036",
+  "folder": "Fees/2026-10",
+  "approved_by": "P014",
+  "created": "2026-11-10",
+  "modified": "2026-11-10",
+  "version": "Oct 2026",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "fees",
+   "base fee",
+   "incentive fee",
+   "royalty",
+   "October 2026",
+   "owners"
+  ],
+  "summary": "Calculation of management and franchise fees for October 2026 by hotel and owner: total revenue, base fee, GOP and incentive fee for managed hotels; rooms revenue and franchise fees for franchised hotels.",
+  "sheets": [
+   {
+    "name": "Managed",
+    "sql": "SELECT m.hotel_name AS Hotel, h.owner_name AS Owner, m.total_revenue_gbp AS 'Total revenue', h.base_fee_pct AS 'Base fee %', m.base_fee_gbp AS 'Base fee', m.gop_gbp AS GOP, h.incentive_fee_pct AS 'Incentive %', m.incentive_fee_gbp AS 'Incentive fee', m.base_fee_gbp + m.incentive_fee_gbp AS 'Total fees' FROM hotel_month m JOIN hotels h USING (hotel_id) WHERE m.month = '2026-10' AND h.operating_model = 'Managed' ORDER BY m.hotel_name",
+    "format": {
+     "Total revenue": "gbp",
+     "Base fee": "gbp",
+     "GOP": "gbp",
+     "Incentive fee": "gbp",
+     "Total fees": "gbp"
+    },
+    "totals": [
+     "Total revenue",
+     "Base fee",
+     "GOP",
+     "Incentive fee",
+     "Total fees"
+    ]
+   },
+   {
+    "name": "Franchised",
+    "sql": "SELECT m.hotel_name AS Hotel, h.owner_name AS Franchisee, m.room_revenue_gbp AS 'Rooms revenue', h.royalty_fee_pct AS 'Royalty %', h.system_fee_pct AS 'System fee %', m.franchise_fee_gbp AS 'Franchise fees' FROM hotel_month m JOIN hotels h USING (hotel_id) WHERE m.month = '2026-10' AND h.operating_model = 'Franchised' ORDER BY m.hotel_name",
+    "format": {
+     "Rooms revenue": "gbp",
+     "Franchise fees": "gbp"
+    },
+    "totals": [
+     "Rooms revenue",
+     "Franchise fees"
+    ]
+   },
+   {
+    "name": "No incentive fee",
+    "sql": "SELECT m.hotel_name AS Hotel, m.gop_gbp AS GOP, m.budget_gop_gbp AS 'Budget GOP', ROUND(m.gop_margin, 3) AS 'GOP margin' FROM hotel_month m JOIN hotels h USING (hotel_id) WHERE m.month = '2026-10' AND h.operating_model = 'Managed' AND m.incentive_fee_gbp = 0 ORDER BY m.hotel_name",
+    "format": {
+     "GOP": "gbp",
+     "Budget GOP": "gbp",
+     "GOP margin": "pct"
+    }
+   },
+   {
+    "name": "Notes",
+    "text": [
+     "Fees invoiced to owners on 12/11/2026, payable within 30 days.",
+     "Incentive fee is zero where GOP is below the owner's priority return for the month.",
+     "Dublin Docklands and Kilbride Abbey: fees calculated in EUR and shown here in GBP at the month-end rate."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "own-messy-owner-data",
+  "type": "xlsx",
+  "title": "Owner Contacts Export (raw)",
+  "site": "owners",
+  "library": "Owner Correspondence",
+  "category": "Data export",
+  "author": "P013",
+  "owner": "P013",
+  "folder": "Exports",
+  "created": "2026-11-18",
+  "modified": "2026-11-18",
+  "version": "Raw",
+  "status": "Raw export",
+  "classification": "Confidential",
+  "tags": [
+   "owners",
+   "contacts",
+   "raw export",
+   "data cleaning",
+   "CRM"
+  ],
+  "summary": "Raw export of owner and franchisee contacts and hotels from the old owner relations spreadsheet, for loading into the CRM. Known problems: inconsistent names and RAG values, mixed date formats, duplicates.",
+  "sheets": [
+   {
+    "name": "Owners",
+    "sql": "SELECT o.owner_id AS 'Owner ID', o.owner_name AS Owner, o.owner_type AS Type, o.country AS Country, o.primary_contact AS Contact, o.contact_role AS Role, o.contact_email AS Email, o.relationship_manager AS 'Relationship manager', o.relationship_rag AS RAG, h.hotel_name AS Hotel, h.operating_model AS Model, h.agreement_start AS 'Agreement start', h.agreement_expiry AS 'Agreement expiry', h.rooms AS Rooms FROM owners o JOIN hotels h ON h.owner_id = o.owner_id ORDER BY o.owner_id, h.hotel_name",
+    "messy": {
+     "rate": 0.1,
+     "duplicates": 0.05,
+     "skip_columns": [
+      "Owner ID"
+     ]
+    }
+   },
+   {
+    "name": "Read me",
+    "text": [
+     "From 'Owner master v7 FINAL (2).xlsx', 18/11/2026.",
+     "One row per owner per hotel. Clean before loading: one contact per owner, UK dates, consistent RAG (Red/Amber/Green)."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "own-leeds-performance-test-note",
+  "type": "docx",
+  "title": "Leeds City - Performance Test Position",
+  "site": "owners",
+  "library": "Agreements",
+  "category": "Briefing",
+  "author": "P013",
+  "owner": "P013",
+  "folder": "Northpoint Real Estate Fund II",
+  "approved_by": "P006",
+  "created": "2026-11-10",
+  "modified": "2026-11-10",
+  "version": "1.0",
+  "status": "Final",
+  "classification": "Confidential",
+  "tags": [
+   "Leeds",
+   "performance test",
+   "HMA",
+   "Northpoint",
+   "RGI"
+  ],
+  "summary": "Briefing for the 12/11 owner call: what the Leeds City management agreement says about the performance test, where the hotel stands (not triggered) and what would happen if the May-November run-rate continued through 2027.",
+  "blocks": [
+   {
+    "h1": "What the agreement says"
+   },
+   {
+    "p": "Clause 14: the owner may terminate if the hotel's RGI is below {{sql:SELECT performance_test_rgi FROM hotels WHERE hotel_id = 'MGH10'}} for two consecutive full calendar years, unless Marrigold cures by paying the GOP shortfall. Force majeure and refurbishment closures are excluded."
+   },
+   {
+    "h1": "Where Leeds stands"
+   },
+   {
+    "kv": [
+     [
+      "RGI 2025",
+      "{{sql:SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2025-01' AND '2025-12'}}"
+     ],
+     [
+      "RGI 2026 to date",
+      "{{fact:rev_leeds_rgi_ytd}}"
+     ],
+     [
+      "RGI January-April 2026",
+      "{{fact:rev_leeds_rgi_jan_apr}}"
+     ],
+     [
+      "RGI since May 2026",
+      "{{fact:rev_leeds_rgi_may_nov}}"
+     ],
+     [
+      "GOP May-November vs budget",
+      "{{fact:own_leeds_gop_may_nov}} vs {{fact:own_leeds_budget_gop_may_nov}}"
+     ],
+     [
+      "Base fee May-November",
+      "{{fact:own_leeds_base_fee_may_nov}}"
+     ]
+    ]
+   },
+   {
+    "table": {
+     "sql": "SELECT month AS Month, rgi AS RGI, ROUND(gop_margin, 3) AS 'GOP margin', base_fee_gbp AS 'Base fee', incentive_fee_gbp AS 'Incentive fee' FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-01' AND '2026-11' ORDER BY month",
+     "format": {
+      "GOP margin": "pct",
+      "Base fee": "gbp",
+      "Incentive fee": "gbp"
+     }
+    }
+   },
+   {
+    "h1": "Assessment"
+   },
+   {
+    "bullets": [
+     "The test is not triggered: 2026 will finish well above the threshold because January-April was strong.",
+     "If the May-November run-rate (mid-90s) continued for the whole of 2027 and 2028, the test still would not be triggered on its own - but the owner's real leverage is commercial, not contractual: the 2028 fund exit and the other two Northpoint hotels.",
+     "The incentive fee has been zero since May. That is the owner's point about shared pain - we are already losing that income."
+    ]
+   },
+   {
+    "h1": "Line to take on 12/11"
+   },
+   {
+    "p": "Acknowledge the problem, confirm the test is not in play, and move the conversation to the recovery plan and the BrightStay options. Don't commit on the fee credit - it goes to the executive committee on 18/11."
+   }
+  ]
+ },
+ {
+  "id": "own-belfast-lift-capex",
+  "type": "docx",
+  "title": "Capex Request - Marrigold Belfast Lagan Guest Lift Replacement",
+  "site": "owners",
+  "library": "PIPs & Capex",
+  "category": "Capex request",
+  "author": "P032",
+  "owner": "P032",
+  "folder": "Marrigold Belfast Lagan",
+  "approved_by": "P006",
+  "created": "2026-10-14",
+  "modified": "2026-11-12",
+  "version": "1.1",
+  "status": "Submitted",
+  "classification": "Confidential",
+  "tags": [
+   "capex",
+   "Belfast",
+   "lifts",
+   "Lagan Quay",
+   "accessibility"
+  ],
+  "summary": "Capex request to Lagan Quay Developments for replacing the two guest lifts at Marrigold Belfast Lagan (£486,000): why, options, phasing and the guest impact, with the owner's questions answered.",
+  "blocks": [
+   {
+    "kv": [
+     [
+      "Hotel",
+      "{{sql:SELECT hotel_name FROM hotels WHERE hotel_id = 'MGH22'}}"
+     ],
+     [
+      "Owner",
+      "{{sql:SELECT owner_name FROM hotels WHERE hotel_id = 'MGH22'}}"
+     ],
+     [
+      "Request",
+      "Replace both guest lifts (installed 2009)"
+     ],
+     [
+      "Amount",
+      "£486,000 including fees and contingency"
+     ],
+     [
+      "Timing",
+      "January-May 2027, one lift at a time"
+     ]
+    ]
+   },
+   {
+    "h1": "Why now"
+   },
+   {
+    "bullets": [
+     "The lifts are 17 years old and parts are no longer made for the controllers.",
+     "There were 14 breakdowns in the 12 months to September 2026; on three occasions both lifts were out at once.",
+     "Guests with mobility needs were stranded twice - one complaint escalated to Guest Relations (see guestcare mailbox, 25/11).",
+     "The insurer's engineer has rated both lifts 'replace within 12 months'."
+    ]
+   },
+   {
+    "h1": "Options"
+   },
+   {
+    "table": {
+     "columns": [
+      "Option",
+      "Cost",
+      "Comment"
+     ],
+     "rows": [
+      [
+       "Full replacement (recommended)",
+       "£486,000",
+       "25-year life; lowest running cost; one lift always working"
+      ],
+      [
+       "Modernise controllers only",
+       "£212,000",
+       "Car and motors stay; likely full replacement within 5 years"
+      ],
+      [
+       "Do nothing",
+       "£0 now",
+       "Rising breakdowns; Equality Act risk; guest complaints"
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Owner's questions (12/11)"
+   },
+   {
+    "numbered": [
+     "Can it wait until 2028? - Not safely; the insurer's report says 12 months.",
+     "Can the work avoid summer? - Yes: January to May.",
+     "Will we lose revenue? - Rooms on upper floors sold with a notice; no closures planned."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "own-owner-reports",
+  "type": "series",
+  "site": "owners",
+  "library": "Owner Reports",
+  "folder": "{{row.owner_name}}/2026-10",
+  "sql": "SELECT m.*, h.owner_name, h.owner_id, h.gm_name, h.rooms, h.base_fee_pct, h.incentive_fee_pct, h.performance_test_rgi, h.pip_status, h.agreement_expiry, o.primary_contact, o.relationship_manager_id, o.relationship_manager, (SELECT SUM(base_fee_gbp + incentive_fee_gbp) FROM hotel_month y WHERE y.hotel_id = m.hotel_id AND y.month BETWEEN '2026-01' AND '2026-10') AS fees_ytd, p.occupancy AS ly_occupancy, p.adr_gbp AS ly_adr, p.revpar_gbp AS ly_revpar, p.total_revenue_gbp AS ly_total_revenue, p.gop_gbp AS ly_gop, p.rgi AS ly_rgi, ROUND(100.0 * (m.revpar_gbp / m.budget_revpar_gbp - 1), 1) AS revpar_var_pct, ROUND(100.0 * (m.revpar_gbp / p.revpar_gbp - 1), 1) AS revpar_yoy_pct, CASE WHEN m.hotel_id = 'MGH10' THEN 'October was another difficult month. RevPAR was well behind budget and the RGI stayed in the mid-90s, driven by cleanliness complaints since housekeeping moved to BrightStay in May. GOP was below the priority return, so no incentive fee was earned. Recovery actions are set out in the Leeds recovery plan; the brand re-audit is now booked for 08/12/2026 and a performance notice has been served on BrightStay.' WHEN m.hotel_id = 'MGH18' THEN 'An excellent month. Dublin Docklands continued well ahead of budget and its competitive set, helped by strong conference and corporate demand. The one concern is guests walked on sold-out nights; an overbooking cap (2%, 5 rooms) is being introduced from 01/12/2026. Figures shown in GBP; the EUR version is attached for the owner.' WHEN m.hotel_id = 'MGH12' THEN 'A steady month after the festival summer. The 2027 bedroom refurbishment is planned from October 2027, after the August festivals, as the owner asked.' WHEN m.hotel_id = 'MGH22' THEN 'Trading was in line with the year. The guest lift replacement capex request (£486,000) is with the owner; lift breakdowns continue to generate complaints.' WHEN m.hotel_id = 'MGH09' THEN 'Trading held up despite the food hygiene rating of 3 and the local press coverage; the hotel has requested a re-rating visit.' WHEN m.revpar_gbp >= m.budget_revpar_gbp THEN 'A good month: RevPAR ahead of budget and the hotel continues to outperform its competitive set.' WHEN m.revpar_gbp >= 0.95 * m.budget_revpar_gbp THEN 'RevPAR was slightly behind budget, mainly on rate, while the hotel held its share against the competitive set.' ELSE 'RevPAR was behind budget. The hotel team is focusing on group and corporate business for the first quarter to close the gap.' END AS commentary, CASE WHEN m.incentive_fee_gbp = 0 THEN 'No incentive fee was earned in October because GOP was below the owner''s priority return.' ELSE 'An incentive fee was earned on GOP above the owner''s priority return.' END AS incentive_line, CASE WHEN h.brand = 'Goldleaf Collection' THEN 'Goldleaf Collection fees: base fee ' || h.base_fee_pct || '% of total revenue; incentive fee ' || h.incentive_fee_pct || '% of GOP above the priority return.' ELSE 'Base fee ' || h.base_fee_pct || '% of total revenue; incentive fee ' || h.incentive_fee_pct || '% of GOP above the priority return.' END AS fee_terms FROM hotel_month m JOIN hotels h ON h.hotel_id = m.hotel_id JOIN owners o ON o.owner_id = h.owner_id LEFT JOIN hotel_month p ON p.hotel_id = m.hotel_id AND p.month = '2025-10' WHERE m.month = '2026-10' AND h.operating_model = 'Managed' ORDER BY m.hotel_name",
+  "filename": "Owner Report October 2026 - {{row.hotel_name}}",
+  "author": "{{row.relationship_manager_id}}",
+  "classification": "Confidential",
+  "category": "Owner report",
+  "doc_type_label": "Owner Report",
+  "tags": [
+   "owner report",
+   "October 2026",
+   "{{row.hotel_name}}",
+   "{{row.owner_name}}"
+  ],
+  "template": {
+   "type": "docx",
+   "title": "Owner Report - {{row.hotel_name}} - October 2026",
+   "created": "2026-11-13",
+   "modified": "2026-11-13",
+   "version": "Final",
+   "status": "Final",
+   "summary": "October 2026 owner report for {{row.hotel_name}} ({{row.owner_name}}): RevPAR {{row.revpar_gbp|gbp2}} ({{row.revpar_var_pct}}% vs budget), RGI {{row.rgi}}, GOP {{row.gop_gbp|gbp}}, fees {{row.base_fee_gbp|gbp}} base and {{row.incentive_fee_gbp|gbp}} incentive.",
+   "blocks": [
+    {
+     "kv": [
+      [
+       "Hotel",
+       "{{row.hotel_name}} ({{row.rooms}} rooms)"
+      ],
+      [
+       "Owner",
+       "{{row.owner_name}}"
+      ],
+      [
+       "Owner contact",
+       "{{row.primary_contact}}"
+      ],
+      [
+       "Period",
+       "October 2026 (closed)"
+      ],
+      [
+       "General Manager",
+       "{{row.gm_name}}"
+      ],
+      [
+       "Relationship manager",
+       "{{row.relationship_manager}}"
+      ]
+     ]
+    },
+    {
+     "h1": "1. Summary"
+    },
+    {
+     "p": "{{row.commentary}}"
+    },
+    {
+     "h1": "2. Key performance indicators"
+    },
+    {
+     "table": {
+      "sql": "SELECT 'Occupancy' AS KPI, printf('%.1f%%', 100 * a.occupancy) AS Actual, printf('%.1f%%', 100 * a.budget_occupancy) AS Budget, printf('%.1f%%', 100 * p.occupancy) AS 'October 2025' FROM hotel_month a JOIN hotel_month p ON p.hotel_id = a.hotel_id AND p.month = '2025-10' WHERE a.hotel_id = '{{row.hotel_id}}' AND a.month = '2026-10' UNION ALL SELECT 'ADR', printf('£%.2f', a.adr_gbp), printf('£%.2f', a.budget_adr_gbp), printf('£%.2f', p.adr_gbp) FROM hotel_month a JOIN hotel_month p ON p.hotel_id = a.hotel_id AND p.month = '2025-10' WHERE a.hotel_id = '{{row.hotel_id}}' AND a.month = '2026-10' UNION ALL SELECT 'RevPAR', printf('£%.2f', a.revpar_gbp), printf('£%.2f', a.budget_revpar_gbp), printf('£%.2f', p.revpar_gbp) FROM hotel_month a JOIN hotel_month p ON p.hotel_id = a.hotel_id AND p.month = '2025-10' WHERE a.hotel_id = '{{row.hotel_id}}' AND a.month = '2026-10' UNION ALL SELECT 'Total revenue', printf('£%,d', CAST(a.total_revenue_gbp AS INTEGER)), printf('£%,d', CAST(a.budget_total_revenue_gbp AS INTEGER)), printf('£%,d', CAST(p.total_revenue_gbp AS INTEGER)) FROM hotel_month a JOIN hotel_month p ON p.hotel_id = a.hotel_id AND p.month = '2025-10' WHERE a.hotel_id = '{{row.hotel_id}}' AND a.month = '2026-10' UNION ALL SELECT 'GOP', printf('£%,d', CAST(a.gop_gbp AS INTEGER)), printf('£%,d', CAST(a.budget_gop_gbp AS INTEGER)), printf('£%,d', CAST(p.gop_gbp AS INTEGER)) FROM hotel_month a JOIN hotel_month p ON p.hotel_id = a.hotel_id AND p.month = '2025-10' WHERE a.hotel_id = '{{row.hotel_id}}' AND a.month = '2026-10' UNION ALL SELECT 'RGI', printf('%.1f', a.rgi), '100.0', printf('%.1f', p.rgi) FROM hotel_month a JOIN hotel_month p ON p.hotel_id = a.hotel_id AND p.month = '2025-10' WHERE a.hotel_id = '{{row.hotel_id}}' AND a.month = '2026-10' UNION ALL SELECT 'Guest satisfaction', printf('%.1f', a.guest_satisfaction), '-', printf('%.1f', p.guest_satisfaction) FROM hotel_month a JOIN hotel_month p ON p.hotel_id = a.hotel_id AND p.month = '2025-10' WHERE a.hotel_id = '{{row.hotel_id}}' AND a.month = '2026-10'",
+      "caption": "October 2026"
+     }
+    },
+    {
+     "p": "RevPAR was {{row.revpar_var_pct}}% against budget and {{row.revpar_yoy_pct}}% against October 2025."
+    },
+    {
+     "h1": "3. Last 12 months"
+    },
+    {
+     "table": {
+      "sql": "SELECT month AS Month, ROUND(occupancy, 3) AS Occupancy, adr_gbp AS ADR, revpar_gbp AS RevPAR, budget_revpar_gbp AS 'Budget RevPAR', rgi AS RGI, gop_gbp AS GOP, ROUND(gop_margin, 3) AS 'GOP margin' FROM hotel_month WHERE hotel_id = '{{row.hotel_id}}' AND month BETWEEN '2025-11' AND '2026-10' ORDER BY month",
+      "format": {
+       "Occupancy": "pct",
+       "ADR": "gbp2",
+       "RevPAR": "gbp2",
+       "Budget RevPAR": "gbp2",
+       "GOP": "gbp",
+       "GOP margin": "pct"
+      }
+     }
+    },
+    {
+     "h1": "4. Fees"
+    },
+    {
+     "kv": [
+      [
+       "Base fee (October)",
+       "{{row.base_fee_gbp|gbp}}"
+      ],
+      [
+       "Incentive fee (October)",
+       "{{row.incentive_fee_gbp|gbp}}"
+      ],
+      [
+       "Fees year to date (January-October)",
+       "{{row.fees_ytd|gbp}}"
+      ]
+     ]
+    },
+    {
+     "p": "{{row.incentive_line}} {{row.fee_terms}}"
+    },
+    {
+     "h1": "5. Guest cases and capital"
+    },
+    {
+     "table": {
+      "sql": "SELECT category AS 'Case category', COUNT(*) AS 'Cases in October' FROM guest_cases WHERE hotel_id = '{{row.hotel_id}}' AND opened_date BETWEEN '2026-10-01' AND '2026-10-31' GROUP BY category ORDER BY 2 DESC"
+     }
+    },
+    {
+     "p": "PIP status: {{row.pip_status}}. Management agreement expires {{row.agreement_expiry|date}}. Performance test threshold: RGI {{row.performance_test_rgi}} for two consecutive full years."
+    },
+    {
+     "p": "Figures are from the closed October management accounts. Please contact {{row.relationship_manager}} with any questions."
+    }
+   ]
+  }
+ },
+ {
+  "id": "own-news-inverness-extension",
+  "type": "page",
+  "site": "owners",
+  "news": true,
+  "title": "Planning granted for 40 more rooms at Bloom Inverness",
+  "author": "P006",
+  "created": "2026-11-12",
+  "summary": "Bloom Inverness will grow by 40 rooms after planning permission was granted on 9 November - our first extension of a converted hotel.",
+  "blocks": [
+   {
+    "p": "Highland Council granted planning permission on 9 November for a three-storey, 40-room extension at Bloom Inverness. The hotel, which converted to Bloom in March 2025 with {{sql:SELECT rooms FROM hotels WHERE hotel_id = 'MGH17'}} rooms, has run at high occupancy through the summer and turns away coach and walking-tour groups most weekends from May to September."
+   },
+   {
+    "h2": "What's planned"
+   },
+   {
+    "bullets": [
+     "40 new rooms in a wing on the rear car park, including four accessible rooms on the ground floor.",
+     "A link corridor to the existing building and a new coach drop-off at the front.",
+     "Enabling works from March 2027, opening in spring 2028.",
+     "Funded by our franchisee, Highland Gateway Hotels."
+    ]
+   },
+   {
+    "quote": "When we converted to Bloom we hoped for a good first year. We didn't expect to be building again within three. The Garland members have found us.",
+    "by": "Kirsteen Munro, Highland Gateway Hotels"
+   },
+   {
+    "p": "It's the second piece of good development news this autumn, after we signed a letter of intent with Westshore Hotels in October to bring Bloom to Limerick. Both projects count towards our Full Bloom 2030 goal of 45 hotels."
+   },
+   {
+    "p": "Thank you to Vikram Desai and Harriet Lowell, and to Calum Mackenzie and the team in Inverness."
+   }
+  ]
+ },
+ {
+  "id": "own-page-who-looks-after-which-owner",
+  "type": "page",
+  "site": "owners",
+  "news": false,
+  "title": "Who looks after which owner",
+  "author": "P013",
+  "created": "2026-06-01",
+  "summary": "The owners and franchisees of our hotels, the Marrigold colleague who manages each relationship, and how to raise an owner issue.",
+  "blocks": [
+   {
+    "p": "Every hotel has an owner. Most of the time you won't deal with them directly, but if an owner contacts you, or you have something an owner should hear about (a serious incident, press, a big capex need), go through their relationship manager."
+   },
+   {
+    "table": {
+     "sql": "SELECT o.owner_name AS Owner, o.owner_type AS Type, o.primary_contact AS 'Owner contact', o.relationship_manager AS 'Marrigold contact', (SELECT COUNT(*) FROM hotels h WHERE h.owner_id = o.owner_id) AS Hotels FROM owners o ORDER BY o.relationship_manager, o.owner_name"
+    }
+   },
+   {
+    "h2": "How to raise an owner issue"
+   },
+   {
+    "numbered": [
+     "Tell your GM and area director first.",
+     "Email the relationship manager with the facts and what you need.",
+     "Never send figures to an owner that haven't been through the monthly owner report or Finance.",
+     "Anything legal or contractual goes to Alasdair Fraser."
+    ]
+   },
+   {
+    "p": "Managed hotels: Fiona McCallum, Head of Owner Relations. Franchised hotels: Harriet Lowell, Franchise & Owner Relations Manager."
+   }
+  ]
+ }
+]

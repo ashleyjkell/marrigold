@@ -1,0 +1,47 @@
+[
+ {
+  "id": "chat_storm_manchester_walkins",
+  "category": "Operations",
+  "question": "How many walk-in guests did Manchester Piccadilly take on the STORM rate during Storm Hollis?",
+  "answer": "52, at BAR minus 20%",
+  "sources": [
+   "ch-ops-north-gms"
+  ]
+ },
+ {
+  "id": "chat_storm_rate",
+  "category": "Operations",
+  "question": "What rate was offered to stranded travellers during Storm Hollis?",
+  "answer": "A STORM rate at BAR -20% for Manchester Piccadilly, Manchester Airport, Edinburgh and Glasgow Clyde, overriding YieldPilot for that night",
+  "sources": [
+   "ch-ops-north-gms"
+  ]
+ },
+ {
+  "id": "chat_festive_wraps",
+  "category": "Food & beverage",
+  "question": "Where are grab-and-go wraps still sold in December 2026?",
+  "answer": "Only hotels with a full-time chef at breakfast: Bankside, The Wharton, Heathrow, King's Cross, Manchester Piccadilly, Edinburgh, Glasgow Clyde, Dublin and Birmingham Brindleyplace",
+  "sources": [
+   "ch-fnb-festive-ppds"
+  ]
+ },
+ {
+  "id": "chat_dublin_oversell_cause",
+  "category": "Revenue",
+  "question": "Why did Dublin oversell for 27/11 despite the YieldPilot cap?",
+  "answer": "A wholesaler allocation did not respect the 3% overbooking cap; it was removed for December Fridays and Saturdays",
+  "sources": [
+   "ch-rev-festive-pace"
+  ]
+ },
+ {
+  "id": "chat_salary_file",
+  "category": "Data protection",
+  "question": "How was the overshared salary file discovered?",
+  "answer": "A Copilot pilot user in Manchester asked what a revenue manager earns and Copilot returned the salary from the colleague directory export; she reported it",
+  "sources": [
+   "ch-ppl-hrbp"
+  ]
+ }
+]

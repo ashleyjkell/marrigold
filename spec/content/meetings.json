@@ -1,0 +1,2716 @@
+[
+ {
+  "type": "meeting",
+  "title": "Weekly Commercial Call",
+  "organiser": "P004",
+  "attendees": [
+   "P008",
+   "P009",
+   "P011",
+   "P003",
+   "P015",
+   "P016",
+   "P023"
+  ],
+  "optional": [
+   "P043"
+  ],
+  "duration": 60,
+  "location": "Microsoft Teams Meeting",
+  "series": "commercial-call",
+  "site": "hub",
+  "classification": "Confidential",
+  "description": "Weekly commercial call for the leadership of Revenue, Sales, Loyalty and Operations (Tuesdays 09:00-10:00). Standing agenda: festive pace, hotels of concern, groups and key accounts, distribution, Garland, action log. Elena Petrova keeps the action log in the meeting chat.",
+  "agenda": [
+   "Action log",
+   "December pace and festive pickup",
+   "Hotels of concern: Leeds City, Dublin Docklands walks",
+   "Groups and key accounts: Northvale SKO, Fenmoor",
+   "Garland and campaigns",
+   "AOB"
+  ],
+  "id": "mtg-commercial-call-2026-11-03",
+  "start": "2026-11-03T09:00",
+  "summary": "First November commercial call: December pace 61.8% on the books, behind last year; Leeds re-audit on 15/11 at risk; Dublin has walked 22 guests since September; EventSphere re-tender paper requested.",
+  "tags": [
+   "commercial call",
+   "pace",
+   "Leeds",
+   "Dublin walks",
+   "Northvale",
+   "EventSphere"
+  ],
+  "transcript": [
+   {
+    "from": "P004",
+    "text": "Morning, everyone. Let's make a start, it's just gone nine. Elena, are you on? You've got the action log up?",
+    "t": "00:00:04"
+   },
+   {
+    "from": "P043",
+    "text": "Morning, Marcus. Yes, I've dropped it in the chat. Only two open from last week and both are on today's agenda."
+   },
+   {
+    "from": "P004",
+    "text": "Great. Hannah, pace first please."
+   },
+   {
+    "from": "P008",
+    "text": "Morning. So December's sitting at 61.8% on the books for the portfolio against 62.9 same time last year. So we're about a point behind. London's fine, it's actually slightly ahead, the Goldleaf hotels are flying, Glenmorran's nearly full for Hogmanay already. The drag is the North. Leeds is miles behind and Blackpool's, well, Blackpool.",
+    "t": "00:00:40"
+   },
+   {
+    "from": "P004",
+    "text": "How much of that is Leeds on its own?"
+   },
+   {
+    "from": "P008",
+    "text": "Leeds is about eleven points behind same time last year. On a two-hundred-and-twenty-room hotel that's maybe a fifth of the portfolio gap on its own. And it's corporate, it's not leisure. The Fenmoor production just isn't coming through."
+   },
+   {
+    "from": "P015",
+    "text": "Which, um, sorry, can I come in there? Callum here. That's exactly what I'm hearing from Rachel. Fenmoor's booker, Adam Pickering, complained again last week. Another room with hair in the bath. That's the third time since June."
+   },
+   {
+    "from": "P004",
+    "text": "Okay. Let's do Leeds properly now then, since we're there. Callum, where are we on the re-audit?",
+    "t": "00:02:15"
+   },
+   {
+    "from": "P015",
+    "text": "So, the re-audit's booked for the fifteenth with QualityLens. Honestly, I think it's at risk. The September audit was {{sql:SELECT overall_score FROM brand_audits WHERE audit_id = 'BSA-5020'}}, a fail, with {{sql:SELECT actions_raised FROM brand_audits WHERE audit_id = 'BSA-5020'}} actions raised and {{sql:SELECT actions_open FROM brand_audits WHERE audit_id = 'BSA-5020'}} still showing open. Rachel's made progress on the bedrooms, but the bathrooms are still the problem and that's BrightStay's team."
+   },
+   {
+    "from": "P003",
+    "text": "Siobhán here. I'd rather we didn't go into a re-audit we're going to fail twice. A second fail goes to the owner and it goes on the brand record. Callum, can you speak to QualityLens and find out what the options are? I'm not saying move it, I'm saying know what the options are."
+   },
+   {
+    "from": "P015",
+    "text": "Yeah, I'll speak to them this week. I'll come back by Friday."
+   },
+   {
+    "from": "P004",
+    "text": "And BrightStay? Are they actually staffed now?"
+   },
+   {
+    "from": "P015",
+    "text": "Better than August. They're still running about five room attendants short on weekends and filling with their own agency people, who don't know the checklist. Jack Allan, the housekeeping contract manager we kept on our payroll, is checking every room before release, but that's one person against {{sql:SELECT rooms FROM hotels WHERE hotel_id = 'MGH10'}} rooms."
+   },
+   {
+    "from": "P009",
+    "text": "Can I just add, from sales, Fenmoor's Christmas party is in Leeds on the eleventh of December. {{sql:SELECT delegates FROM events WHERE event_id = 'EV-10008'}} people and a {{sql:SELECT room_block FROM events WHERE event_id = 'EV-10008'}}-room block. If those rooms aren't right, we lose the 2027 deal. Hamish is already nervous."
+   },
+   {
+    "from": "P004",
+    "text": "Understood. Charlotte, can Hamish get in front of Adam Pickering before the party? Face to face, not email."
+   },
+   {
+    "from": "P009",
+    "text": "He's trying to get a slot next week. I'll make sure it happens."
+   },
+   {
+    "from": "P004",
+    "text": "Right. Dublin. Kirsty.",
+    "t": "00:07:30"
+   },
+   {
+    "from": "P023",
+    "text": "Morning. So Dublin's still the good-news hotel on rate, but we walked another four on Saturday. That takes us to twenty-two guests walked since the first of September. Most of them are Friday and Saturday nights with a big event in the city."
+   },
+   {
+    "from": "P011",
+    "text": "Aisling here. And two of those twenty-two were Platinum. I've had both of them on the phone. That's the bit that worries me, not the number."
+   },
+   {
+    "from": "P023",
+    "text": "Agreed. YieldPilot's overbooking on peak nights is set at four per cent, which is eleven rooms. The no-show rate in Dublin just doesn't support that any more because the hotel's so full of committed business. I want to put a proposal together for a lower cap."
+   },
+   {
+    "from": "P004",
+    "text": "Good. When?"
+   },
+   {
+    "from": "P023",
+    "text": "Next Tuesday? I need Elena to pull the no-show and cancellation history first."
+   },
+   {
+    "from": "P043",
+    "text": "I can do that by Thursday."
+   },
+   {
+    "from": "P004",
+    "text": "Okay, overbooking cap proposal for next week then. Sophie, anything from the south before we go to groups?",
+    "t": "00:10:10"
+   },
+   {
+    "from": "P016",
+    "text": "Sorry, I was on mute. Nothing dramatic. Bankside's party season is strong, the Wharton's fine. Bristol's soft, Owain's still not committed a date for the PIP works, Harriet's chasing. That's an owners' issue more than a commercial one."
+   },
+   {
+    "from": "P004",
+    "text": "Thanks. Charlotte, groups."
+   },
+   {
+    "from": "P009",
+    "text": "Northvale first. The SKO's on the ninth to the eleventh of February at Manchester Piccadilly. Rooming list is at four hundred and forty-eight against {{fact:sal_northvale_contracted_rn}} contracted room nights. That's fine for this far out. Helen's mentioned registration's slower than she'd like, but nothing formal.",
+    "t": "00:11:05"
+   },
+   {
+    "from": "P004",
+    "text": "Keep an eye on it. They had that restructure announced, didn't they?"
+   },
+   {
+    "from": "P009",
+    "text": "They did, in their regional sales team. I'll get a proper account call in the diary with Helen this month."
+   },
+   {
+    "from": "P009",
+    "text": "Second thing, and I know I keep saying this, EventSphere. The contract expired at the end of September and we're month-to-month. Stuart in procurement needs a re-tender paper from us before he'll go to market."
+   },
+   {
+    "from": "P004",
+    "text": "Then let's get it written. Can you bring a draft next week?"
+   },
+   {
+    "from": "P009",
+    "text": "Next week. Yes. I'll do it."
+   },
+   {
+    "from": "P004",
+    "text": "Aisling, Garland?",
+    "t": "00:13:40"
+   },
+   {
+    "from": "P011",
+    "text": "Quick one. Winter Bloom, the winter Garland campaign, is on track for the first of December. Patrick's pulling the member extract this week and it goes to Saffron Digital for the build. That's it."
+   },
+   {
+    "from": "P004",
+    "text": "Lovely. Any other business? ... No? Elena, can you read the actions back?"
+   },
+   {
+    "from": "P043",
+    "text": "Callum to talk to QualityLens about the Leeds re-audit options by Friday. Charlotte to get Hamish in front of Fenmoor before the party. Kirsty, with my data, a Dublin overbooking cap proposal for next week. Charlotte, EventSphere re-tender draft next week. Charlotte, Northvale account call this month."
+   },
+   {
+    "from": "P004",
+    "text": "Perfect. Thanks all. Same time next week."
+   }
+  ],
+  "recap": {
+   "summary": "December pace is 61.8% on the books against 62.9% at the same time last year, with Leeds the biggest drag. Leeds City's re-audit on 15/11 is at risk after the September fail, with BrightStay still short-staffed at weekends and Fenmoor complaining again. Dublin has walked 22 guests since 01/09, two of them Platinum; Kirsty Holloway will propose a lower overbooking cap. Northvale pickup is on track for now. Charlotte Beaumont will draft the EventSphere re-tender paper.",
+   "topics": [
+    {
+     "title": "December pace",
+     "t": "00:00:40",
+     "text": "Portfolio December occupancy on the books is 61.8% vs 62.9% STLY. London and the Goldleaf hotels are ahead; Leeds (about 11 points behind STLY) and Blackpool drag the North."
+    },
+    {
+     "title": "Leeds City",
+     "t": "00:02:15",
+     "text": "The September audit scored {{sql:SELECT overall_score FROM brand_audits WHERE audit_id = 'BSA-5020'}} (fail) with {{sql:SELECT actions_raised FROM brand_audits WHERE audit_id = 'BSA-5020'}} actions raised. The 15/11 re-audit is at risk: bathrooms are still below standard and BrightStay is around five room attendants short at weekends. Fenmoor's booker complained a third time; the Fenmoor Christmas party at Leeds is on 11/12."
+    },
+    {
+     "title": "Dublin Docklands walks",
+     "t": "00:07:30",
+     "text": "22 guests walked since 01/09, two of them Garland Platinum. YieldPilot overbooks 4% (11 rooms) on peak nights, which the no-show rate no longer supports."
+    },
+    {
+     "title": "Groups and EventSphere",
+     "t": "00:11:05",
+     "text": "Northvale SKO rooming list at 448 of {{fact:sal_northvale_contracted_rn}} contracted room nights; registration slower than the client hoped. EventSphere has been month-to-month since its contract expired on 30/09/2026; procurement needs a re-tender paper."
+    },
+    {
+     "title": "Garland",
+     "t": "00:13:40",
+     "text": "The Winter Bloom campaign is on track for 01/12; the member extract goes to Saffron Digital this week."
+    }
+   ],
+   "decisions": [
+    "Leeds re-audit stays booked for 15/11 for now; options to be understood before any change."
+   ],
+   "actions": [
+    {
+     "action": "Ask QualityLens about options for the Leeds City re-audit and report back",
+     "owner": "P015",
+     "due": "2026-11-06"
+    },
+    {
+     "action": "Arrange a face-to-face meeting between Hamish Grant and Fenmoor before the 11/12 Christmas party",
+     "owner": "P009",
+     "due": "2026-11-13"
+    },
+    {
+     "action": "Propose a lower overbooking cap for Dublin Docklands peak nights",
+     "owner": "P023",
+     "due": "2026-11-10"
+    },
+    {
+     "action": "Pull Dublin no-show and cancellation history for the overbooking review",
+     "owner": "P043",
+     "due": "2026-11-05"
+    },
+    {
+     "action": "Draft the EventSphere re-tender paper for procurement",
+     "owner": "P009",
+     "due": "2026-11-10"
+    },
+    {
+     "action": "Book a Northvale account call with Helen Marsh",
+     "owner": "P009",
+     "due": "2026-11-20"
+    }
+   ]
+  }
+ },
+ {
+  "type": "meeting",
+  "title": "Weekly Commercial Call",
+  "organiser": "P004",
+  "attendees": [
+   "P008",
+   "P009",
+   "P011",
+   "P003",
+   "P015",
+   "P016",
+   "P023"
+  ],
+  "optional": [
+   "P043"
+  ],
+  "duration": 60,
+  "location": "Microsoft Teams Meeting",
+  "series": "commercial-call",
+  "site": "hub",
+  "classification": "Confidential",
+  "description": "Weekly commercial call for the leadership of Revenue, Sales, Loyalty and Operations (Tuesdays 09:00-10:00). Standing agenda: festive pace, hotels of concern, groups and key accounts, distribution, Garland, action log. Elena Petrova keeps the action log in the meeting chat.",
+  "agenda": [
+   "Action log",
+   "December pace and festive pickup",
+   "Hotels of concern: Leeds City, Dublin Docklands walks",
+   "Groups and key accounts: Northvale SKO, Fenmoor",
+   "Garland and campaigns",
+   "AOB"
+  ],
+  "id": "mtg-commercial-call-2026-11-10",
+  "start": "2026-11-10T09:00",
+  "summary": "Commercial call: pace 63.5% vs 63.9% STLY; Leeds re-audit moved from 15/11 to 08/12; Dublin walks up to 27 and the overbooking cap proposal slips a week; EventSphere paper slips; Northvale account call booked for 19/11.",
+  "tags": [
+   "commercial call",
+   "pace",
+   "Leeds",
+   "re-audit",
+   "Dublin walks",
+   "EventSphere"
+  ],
+  "transcript": [
+   {
+    "from": "P004",
+    "text": "Morning all. Let's go. Elena, action log?",
+    "t": "00:00:03"
+   },
+   {
+    "from": "P043",
+    "text": "Morning. Six actions from last week. Two done, my Dublin data and Charlotte booking Northvale. The rest are on today's agenda."
+   },
+   {
+    "from": "P004",
+    "text": "Thanks. Hannah, pace."
+   },
+   {
+    "from": "P008",
+    "text": "December's at 63.5% against 63.9 same time last year. So we've closed most of the gap in a week. Christmas party nights picked up well in London and Manchester, the eleventh and the eighteenth especially.",
+    "t": "00:00:35"
+   },
+   {
+    "from": "P004",
+    "text": "Good. Leeds?"
+   },
+   {
+    "from": "P008",
+    "text": "Still behind. Still the biggest single drag."
+   },
+   {
+    "from": "P004",
+    "text": "Callum. QualityLens.",
+    "t": "00:01:30"
+   },
+   {
+    "from": "P015",
+    "text": "Yes, so I spoke to them on Thursday. Um, Rachel's view, and I agree with her honestly, is that we're not ready for the fifteenth. The bathrooms aren't there. QualityLens can do Tuesday the eighth of December. Same auditor, M. Okonkwo, which I think is actually helpful because she knows what she saw in September."
+   },
+   {
+    "from": "P003",
+    "text": "I'm not thrilled about this, I'll be honest. The fifteenth was the date in the report. We're going to be overdue on our own re-audit and the owner will see that."
+   },
+   {
+    "from": "P015",
+    "text": "I know. But going on the fifteenth and failing again is worse. Much worse."
+   },
+   {
+    "from": "P004",
+    "text": "Siobhán, it's your call really."
+   },
+   {
+    "from": "P003",
+    "text": "Okay. Move it to the eighth. But Callum, I want Rachel to send me a weekly note on the open actions every Friday until then, with photos. Not a spreadsheet, photos."
+   },
+   {
+    "from": "P015",
+    "text": "Understood. I'll set that up."
+   },
+   {
+    "from": "P009",
+    "text": "Can I ask that Fiona knows before Thursday? The Northpoint call is Thursday and Greg Lawson will ask."
+   },
+   {
+    "from": "P003",
+    "text": "Good point. Callum, tell Fiona today."
+   },
+   {
+    "from": "P004",
+    "text": "Fenmoor, Charlotte?",
+    "t": "00:05:20"
+   },
+   {
+    "from": "P009",
+    "text": "Hamish is seeing Adam Pickering in Leeds on Friday the thirteenth. He's taking Rachel with him."
+   },
+   {
+    "from": "P004",
+    "text": "Good. Dublin. Kirsty, the cap proposal?",
+    "t": "00:06:00"
+   },
+   {
+    "from": "P023",
+    "text": "Sorry, it's not ready. Elena got me the data, that's not the issue, but I wanted to model it against the YieldPilot forecast for December and the forecast export's been playing up since the update. Can I have another week?"
+   },
+   {
+    "from": "P004",
+    "text": "What's the walk count now?"
+   },
+   {
+    "from": "P023",
+    "text": "Twenty-seven since September. Five more at the weekend, there was a concert at the arena on Saturday."
+   },
+   {
+    "from": "P011",
+    "text": "Marcus, I'd push on this. Every week we wait is another weekend of walks. One of Saturday's five was a Gold member with a child."
+   },
+   {
+    "from": "P004",
+    "text": "Agreed. Kirsty, next week, no later. And in the meantime can we just manually drop the overbooking for the weekends in November?"
+   },
+   {
+    "from": "P023",
+    "text": "Yes. I'll take it down to two per cent manually for the remaining November weekends today."
+   },
+   {
+    "from": "P008",
+    "text": "I'm fine with that as an interim."
+   },
+   {
+    "from": "P004",
+    "text": "Right. Groups. Charlotte, EventSphere paper?",
+    "t": "00:09:15"
+   },
+   {
+    "from": "P009",
+    "text": "Hmm. Also not done. Sorry. Stuart wants the requirements in his template and I've only got halfway. Next week."
+   },
+   {
+    "from": "P004",
+    "text": "Okay. That's twice. Next week it's done."
+   },
+   {
+    "from": "P009",
+    "text": "Northvale: I've got an account call with Helen on Thursday the nineteenth. Rooming list's at four hundred and sixty-one. Still fine against the contract, but she's been a bit vague on email."
+   },
+   {
+    "from": "P016",
+    "text": "Sorry, Sophie here, just to say Bankside's got the Clearwater AGM on the third of December and they've sent the dietary list already. All good."
+   },
+   {
+    "from": "P004",
+    "text": "Great. Aisling, anything?",
+    "t": "00:11:40"
+   },
+   {
+    "from": "P011",
+    "text": "Nothing new. Winter Bloom's still on for the first. Extract's being finalised."
+   },
+   {
+    "from": "P004",
+    "text": "Okay. Elena, actions please."
+   },
+   {
+    "from": "P043",
+    "text": "Leeds re-audit moved to Tuesday eighth December, Siobhán's decision. Callum: weekly Friday photo update on Leeds actions to Siobhán, and tell Fiona today. Kirsty: drop Dublin overbooking to two per cent manually for November weekends today, and the cap proposal next week. Charlotte: EventSphere paper next week. Hamish and Rachel meet Fenmoor on the thirteenth."
+   },
+   {
+    "from": "P004",
+    "text": "Thanks, Elena. See you next week."
+   }
+  ],
+  "recap": {
+   "summary": "December pace improved to 63.5% vs 63.9% STLY. The COO agreed to move the Leeds City re-audit from 15/11 to 08/12 (same QualityLens auditor) because the hotel is not ready, with weekly photo updates to the COO. Dublin has now walked 27 guests since 01/09; overbooking will be cut to 2% manually for November weekends while the cap proposal is finished. The EventSphere paper slipped again. Hamish Grant and Rachel Whitcombe meet Fenmoor on 13/11.",
+   "topics": [
+    {
+     "title": "December pace",
+     "t": "00:00:35",
+     "text": "63.5% on the books vs 63.9% STLY; party nights 11/12 and 18/12 strong in London and Manchester; Leeds still the biggest drag."
+    },
+    {
+     "title": "Leeds re-audit",
+     "t": "00:01:30",
+     "text": "QualityLens offered Tuesday 08/12 with the same auditor. The COO agreed to move it from 15/11 rather than risk a second fail, with weekly Friday photo updates. Fiona McCallum to be told before the Northpoint call on 12/11."
+    },
+    {
+     "title": "Dublin walks",
+     "t": "00:06:00",
+     "text": "27 guests walked since 01/09 (five on the concert weekend, one a Gold member with a child). The cap proposal slipped a week; overbooking cut manually to 2% for the remaining November weekends."
+    },
+    {
+     "title": "Groups",
+     "t": "00:09:15",
+     "text": "EventSphere re-tender paper slipped again. Northvale call booked for 19/11; rooming list at 461. Clearwater AGM at Bankside on 03/12 is on track."
+    }
+   ],
+   "decisions": [
+    "Move the Leeds City re-audit from 15/11/2026 to 08/12/2026.",
+    "Interim: Dublin overbooking reduced to 2% for the remaining November weekends."
+   ],
+   "actions": [
+    {
+     "action": "Send weekly Friday photo update on Leeds audit actions to the COO",
+     "owner": "P015",
+     "due": "2026-11-13"
+    },
+    {
+     "action": "Tell Fiona McCallum about the new re-audit date before the Northpoint call",
+     "owner": "P015",
+     "due": "2026-11-10"
+    },
+    {
+     "action": "Reduce Dublin overbooking to 2% manually for November weekends",
+     "owner": "P023",
+     "due": "2026-11-10"
+    },
+    {
+     "action": "Present the Dublin overbooking cap proposal",
+     "owner": "P023",
+     "due": "2026-11-17"
+    },
+    {
+     "action": "Draft the EventSphere re-tender paper",
+     "owner": "P009",
+     "due": "2026-11-17"
+    }
+   ]
+  }
+ },
+ {
+  "type": "meeting",
+  "title": "Weekly Commercial Call",
+  "organiser": "P004",
+  "attendees": [
+   "P008",
+   "P009",
+   "P011",
+   "P003",
+   "P015",
+   "P016",
+   "P023"
+  ],
+  "optional": [
+   "P043"
+  ],
+  "duration": 60,
+  "location": "Microsoft Teams Meeting",
+  "series": "commercial-call",
+  "site": "hub",
+  "classification": "Confidential",
+  "description": "Weekly commercial call for the leadership of Revenue, Sales, Loyalty and Operations (Tuesdays 09:00-10:00). Standing agenda: festive pace, hotels of concern, groups and key accounts, distribution, Garland, action log. Elena Petrova keeps the action log in the meeting chat.",
+  "agenda": [
+   "Action log",
+   "December pace and festive pickup",
+   "Hotels of concern: Leeds City, Dublin Docklands walks",
+   "Groups and key accounts: Northvale SKO, Fenmoor",
+   "Garland and campaigns",
+   "AOB"
+  ],
+  "id": "mtg-commercial-call-2026-11-17",
+  "start": "2026-11-17T09:00",
+  "summary": "Commercial call: December now ahead of last year (65.2% vs 64.6%); tough Northpoint owner call reported, exec decides on Leeds tomorrow; Fenmoor meeting went well; Dublin walks 31 and the cap proposal pushed back by the GM; EventSphere paper slips to early December.",
+  "tags": [
+   "commercial call",
+   "pace",
+   "Leeds",
+   "Northpoint",
+   "Fenmoor",
+   "Dublin walks",
+   "EventSphere"
+  ],
+  "transcript": [
+   {
+    "from": "P004",
+    "text": "Morning. Hannah's going to be two minutes late, she's coming off another call, so let's do Leeds first. Elena, log?",
+    "t": "00:00:05"
+   },
+   {
+    "from": "P043",
+    "text": "Morning. Two done from last week: Callum's update to Siobhán and Kirsty's manual overbooking change. Kirsty's proposal and Charlotte's EventSphere paper are on the agenda."
+   },
+   {
+    "from": "P004",
+    "text": "Callum, Leeds. And the owner call."
+   },
+   {
+    "from": "P015",
+    "text": "Yeah. So the Northpoint call on Thursday was, um, difficult. Greg Lawson's very angry. He wants BrightStay out, he wants a credit on the base fee from June, and he mentioned the performance test, which he's clearly been reading up on. Alasdair's taking the fee credit question to exec tomorrow.",
+    "t": "00:00:50"
+   },
+   {
+    "from": "P003",
+    "text": "It's on my agenda for tomorrow. I'll say now, I don't think a fee credit's the right answer, but we need to show him something real."
+   },
+   {
+    "from": "P015",
+    "text": "On the actions themselves, I'll be honest about one thing. The QualityLens portal still shows {{sql:SELECT actions_open FROM brand_audits WHERE audit_id = 'BSA-5020'}} open, because nobody at the hotel has uploaded the evidence. On the ground it's better than that. Rachel reckons six are genuinely still open."
+   },
+   {
+    "from": "P003",
+    "text": "Then get the evidence uploaded. Whatever the portal says is what the owner sees."
+   },
+   {
+    "from": "P015",
+    "text": "Agreed. I've asked Tasha to do it this week."
+   },
+   {
+    "from": "P009",
+    "text": "Fenmoor update, if that's helpful now?",
+    "t": "00:03:40"
+   },
+   {
+    "from": "P004",
+    "text": "Go on."
+   },
+   {
+    "from": "P009",
+    "text": "Hamish and Rachel saw Adam Pickering on Friday. It went better than expected. Rachel was very straight with him. We've offered a walk-round of the Fenmoor rooms with Adam on the seventh of December, before the party, and a named supervisor for all Fenmoor bookings. He's accepted. The party's going ahead."
+   },
+   {
+    "from": "P004",
+    "text": "That's good. And 2027?"
+   },
+   {
+    "from": "P009",
+    "text": "Still at risk. He said, quote, the party's the test."
+   },
+   {
+    "from": "P008",
+    "text": "Sorry, I'm here now. Hannah joining.",
+    "t": "00:05:10"
+   },
+   {
+    "from": "P004",
+    "text": "Morning, Hannah. Perfect timing, pace please."
+   },
+   {
+    "from": "P008",
+    "text": "December's at 65.2% against 64.6 same time last year, so we're ahead for the first time this year. London and Manchester are carrying it. Leeds is still behind, Dublin's ahead, obviously."
+   },
+   {
+    "from": "P004",
+    "text": "Good. Dublin, then. Kirsty, the proposal?",
+    "t": "00:06:20"
+   },
+   {
+    "from": "P023",
+    "text": "So I've got a draft. It's a two per cent cap, five rooms, on any night forecast above ninety-five per cent, no overbooking at all on nights where Garland Platinum and above is more than a certain share of arrivals, and two agreed walk partners with a proper rate. But, um, I shared it with Ciarán and he's pushed back quite hard."
+   },
+   {
+    "from": "P004",
+    "text": "On what?"
+   },
+   {
+    "from": "P023",
+    "text": "Revenue. He says the overbooking is worth more than the walks cost him, and on pure numbers he's not wrong. Walks cost us a few thousand euros. The rooms we'd lose are worth more."
+   },
+   {
+    "from": "P011",
+    "text": "With respect, that's not the full cost. We had thirty-one walks at the weekend count. I've had Platinum members say they're moving their business. That's not in Ciarán's numbers."
+   },
+   {
+    "from": "P023",
+    "text": "Thirty-one is right, yes. Four more at the weekend."
+   },
+   {
+    "from": "P008",
+    "text": "I'll take this offline with Ciarán and Callum. Kirsty, finalise it and send it to me by next Tuesday and I'll sign it off."
+   },
+   {
+    "from": "P004",
+    "text": "Fine. But that's three weeks on this, so I want it agreed next week."
+   },
+   {
+    "from": "P004",
+    "text": "Northvale, Charlotte?",
+    "t": "00:10:30"
+   },
+   {
+    "from": "P009",
+    "text": "Rooming list's at four hundred and seventy. Helen's been hinting on email about drop-outs after their restructure. We've got the call on Thursday."
+   },
+   {
+    "from": "P004",
+    "text": "And EventSphere?"
+   },
+   {
+    "from": "P009",
+    "text": "I'm going to be honest, it's not going to happen this week either. Stuart's on leave until the twenty-third anyway. First week of December."
+   },
+   {
+    "from": "P004",
+    "text": "Okay. I'm writing first week of December and I'm going to hold you to it."
+   },
+   {
+    "from": "P011",
+    "text": "Garland quickly?",
+    "t": "00:12:15"
+   },
+   {
+    "from": "P004",
+    "text": "Go ahead."
+   },
+   {
+    "from": "P011",
+    "text": "Winter Bloom extract went to Saffron Digital yesterday. Send is on the first. Patrick's checking proofs this week."
+   },
+   {
+    "from": "P004",
+    "text": "Thanks. Elena, actions."
+   },
+   {
+    "from": "P043",
+    "text": "Tasha to upload Leeds evidence to the QualityLens portal this week, via Callum. Hannah, Ciarán and Callum to talk about the Dublin cap; Kirsty sends final proposal to Hannah by twenty-fourth. Charlotte: EventSphere paper first week of December. Fenmoor walk-round with Adam on seventh December, Hamish and Rachel."
+   },
+   {
+    "from": "P004",
+    "text": "Thanks everyone."
+   }
+  ],
+  "recap": {
+   "summary": "December pace moved ahead of last year for the first time (65.2% vs 64.6%). The Northpoint owner call on 12/11 was difficult: the owner wants BrightStay out, a base fee credit from June and referred to the performance test; the exec committee decides on 18/11. The QualityLens portal still shows {{sql:SELECT actions_open FROM brand_audits WHERE audit_id = 'BSA-5020'}} open actions because evidence has not been uploaded. Fenmoor accepted a pre-party walk-round on 07/12 and a named supervisor. Dublin walks reached 31; the GM pushed back on the 2% cap proposal. The EventSphere paper slipped to the first week of December.",
+   "topics": [
+    {
+     "title": "Leeds and the Northpoint call",
+     "t": "00:00:50",
+     "text": "Owner wants BrightStay out and a base fee credit from June and raised the performance test; fee credit goes to exec on 18/11. Portal still shows {{sql:SELECT actions_open FROM brand_audits WHERE audit_id = 'BSA-5020'}} open actions; about six genuinely open."
+    },
+    {
+     "title": "Fenmoor",
+     "t": "00:03:40",
+     "text": "Hamish Grant and Rachel Whitcombe met Adam Pickering on 13/11. Walk-round on 07/12 and a named supervisor agreed; the 11/12 party goes ahead; 2027 still at risk."
+    },
+    {
+     "title": "December pace",
+     "t": "00:05:10",
+     "text": "65.2% on the books vs 64.6% STLY: ahead for the first time, driven by London and Manchester."
+    },
+    {
+     "title": "Dublin overbooking cap",
+     "t": "00:06:20",
+     "text": "Draft: 2% cap (5 rooms) on nights forecast above 95%, no overbooking on Garland-heavy nights, two walk partners. The GM argues overbooking earns more than walks cost; 31 walks since 01/09. Hannah Okoro to resolve and sign off."
+    },
+    {
+     "title": "Groups and Garland",
+     "t": "00:10:30",
+     "text": "Northvale rooming list at 470 with hints of drop-outs; call on 19/11. EventSphere paper slips to the first week of December. Winter Bloom extract sent to Saffron Digital on 16/11."
+    }
+   ],
+   "decisions": [
+    "Hannah Okoro will sign off the Dublin overbooking cap once finalised."
+   ],
+   "actions": [
+    {
+     "action": "Upload Leeds audit evidence to the QualityLens portal",
+     "owner": "P015",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Send the final Dublin overbooking cap proposal to Hannah Okoro",
+     "owner": "P023",
+     "due": "2026-11-24"
+    },
+    {
+     "action": "Discuss the Dublin cap with Ciarán Doherty and Callum Reid",
+     "owner": "P008",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Draft the EventSphere re-tender paper",
+     "owner": "P009",
+     "due": "2026-12-04"
+    },
+    {
+     "action": "Fenmoor room walk-round with Adam Pickering",
+     "owner": "P009",
+     "due": "2026-12-07"
+    }
+   ]
+  }
+ },
+ {
+  "type": "meeting",
+  "title": "Weekly Commercial Call",
+  "organiser": "P004",
+  "attendees": [
+   "P008",
+   "P009",
+   "P011",
+   "P003",
+   "P015",
+   "P016",
+   "P023"
+  ],
+  "optional": [
+   "P043"
+  ],
+  "duration": 60,
+  "location": "Microsoft Teams Meeting",
+  "series": "commercial-call",
+  "site": "hub",
+  "classification": "Confidential",
+  "description": "Weekly commercial call for the leadership of Revenue, Sales, Loyalty and Operations (Tuesdays 09:00-10:00). Standing agenda: festive pace, hotels of concern, groups and key accounts, distribution, Garland, action log. Elena Petrova keeps the action log in the meeting chat.",
+  "agenda": [
+   "Action log",
+   "December pace and festive pickup",
+   "Hotels of concern: Leeds City, Dublin Docklands walks",
+   "Groups and key accounts: Northvale SKO, Fenmoor",
+   "Garland and campaigns",
+   "AOB"
+  ],
+  "id": "mtg-commercial-call-2026-11-24",
+  "start": "2026-11-24T09:00",
+  "summary": "Commercial call: December on the books ahead of last year; exec decisions on Leeds (no fee credit, deep clean, BrightStay notice); Dublin cap agreed from 01/12 after 32 walks; Northvale formally asks to release 60 rooms a night; Winter Bloom campaign paused over missing marketing consent.",
+  "tags": [
+   "commercial call",
+   "pace",
+   "Leeds",
+   "Dublin walks",
+   "Northvale",
+   "attrition",
+   "Garland",
+   "consent"
+  ],
+  "transcript": [
+   {
+    "from": "P004",
+    "text": "Morning, all. Busy one today, so let's crack on. Elena?",
+    "t": "00:00:04"
+   },
+   {
+    "from": "P043",
+    "text": "Morning. From last week: Leeds evidence is uploaded, Hannah's talked to Ciarán, and Kirsty's proposal is with Hannah. Charlotte's paper is due the fourth."
+   },
+   {
+    "from": "P004",
+    "text": "Hannah, pace."
+   },
+   {
+    "from": "P008",
+    "text": "Yesterday's flash has December at {{fact:rev_dec_otb_occ_2311}} on the books against {{fact:rev_dec_stly_occ_2311}} same time last year. So we're a point ahead and holding. Goldleaf and Dublin lead, Leeds and Blackpool still lag.",
+    "t": "00:00:30"
+   },
+   {
+    "from": "P004",
+    "text": "Good. Leeds. Siobhán, do you want to give the exec outcome?",
+    "t": "00:01:20"
+   },
+   {
+    "from": "P003",
+    "text": "Yes. So, exec last Wednesday. No base fee credit for Northpoint. Instead we're funding a deep clean of all {{sql:SELECT rooms FROM hotels WHERE hotel_id = 'MGH10'}} rooms, thirty-eight and a half thousand pounds out of the central brand fund, and we're paying for the re-audit. BrightStay got a formal performance notice on Friday, the twentieth. Thirty days to cure, and if they miss the January KPIs we can terminate for cause."
+   },
+   {
+    "from": "P015",
+    "text": "The deep clean started yesterday, by the way. Two floors a day. And the recovery plan version two goes to Greg by Friday."
+   },
+   {
+    "from": "P003",
+    "text": "And the re-audit is the eighth. I want to be clear with everyone on this call that we are overdue on our own re-audit. The fifteenth came and went. If anyone gets asked, that's the honest answer and the eighth is the date."
+   },
+   {
+    "from": "P009",
+    "text": "Thanks, Siobhán. Fenmoor's walk-round on the seventh is confirmed. Adam's sent the rooming list over this morning, actually."
+   },
+   {
+    "from": "P004",
+    "text": "Dublin. Kirsty.",
+    "t": "00:04:45"
+   },
+   {
+    "from": "P023",
+    "text": "So, we're at thirty-two walks now. One more on Saturday. Hannah signed off the cap yesterday. From the first of December, two per cent cap, so five rooms, on any night forecast above ninety-five per cent, and no overbooking on Garland-heavy nights. Walk partners are agreed with two hotels nearby."
+   },
+   {
+    "from": "P008",
+    "text": "And Ciarán's on board. Grudgingly. We've agreed to look at it again at the end of January with the numbers."
+   },
+   {
+    "from": "P023",
+    "text": "One worry though. Friday's looking very tight, there's a late pick-up from Emerald Isle Medtech, and ChannelBridge was lagging again on Sunday. I'm watching it."
+   },
+   {
+    "from": "P011",
+    "text": "Please do. Protect Platinum and Saffron Circle if it comes to it."
+   },
+   {
+    "from": "P004",
+    "text": "Northvale. Charlotte, I saw the email.",
+    "t": "00:07:40"
+   },
+   {
+    "from": "P009",
+    "text": "Yeah. So, Helen emailed events on Monday asking to release sixty rooms a night, so a hundred and twenty room nights, with no charge. That's after the restructure; she expects about sixty names a night to drop."
+   },
+   {
+    "from": "P004",
+    "text": "And where does that leave us against the contract?"
+   },
+   {
+    "from": "P009",
+    "text": "Contract is {{fact:sal_northvale_contracted_rn}} room nights, ten per cent attrition, so the floor is {{fact:sal_northvale_floor}}. They can release {{fact:sal_northvale_free_release}} room nights free, twenty-six a night. If they release sixty a night they're sixty-eight below the floor, and at the group rate of {{fact:sal_northvale_rate}} that's {{fact:sal_northvale_release_liability}}. The rooming list's at {{fact:sal_northvale_pickup}} today, but that includes the people she expects to drop."
+   },
+   {
+    "from": "P004",
+    "text": "We're not waiving ten grand on our biggest events client without getting something back."
+   },
+   {
+    "from": "P009",
+    "text": "No. Amelia's drafting options for Friday. My preferred one is we let them release the sixty, and waive the charge if they move at least sixty-eight room nights into the Customer Forum at Bankside in January at the group rate. They need rooms for that anyway."
+   },
+   {
+    "from": "P004",
+    "text": "I like that. Do it. And the review on the third still stands?"
+   },
+   {
+    "from": "P009",
+    "text": "Yes, cut-off review with Helen on the third. The contractual cut-off is the tenth of January."
+   },
+   {
+    "from": "P004",
+    "text": "Aisling, you had something on Garland.",
+    "t": "00:12:00"
+   },
+   {
+    "from": "P011",
+    "text": "I do, and it's not great. Patrick was checking the Winter Bloom proofs and noticed the extract that went to Saffron Digital doesn't have the consent filter applied. {{fact:gst_extract_no_consent}} of the {{fact:gst_extract_rows}} members haven't given marketing consent. That's {{fact:gst_extract_no_consent_pct}}."
+   },
+   {
+    "from": "P004",
+    "text": "Oh, for... okay. Has anything gone out?"
+   },
+   {
+    "from": "P011",
+    "text": "No. Nothing's been sent. I've told Saffron not to schedule anything and Patrick's emailed Aditi in data protection this morning."
+   },
+   {
+    "from": "P003",
+    "text": "Is that a breach? Do we have to report it?"
+   },
+   {
+    "from": "P011",
+    "text": "That's Aditi's call. My understanding is the data's gone to our own processor under contract, so probably not reportable, but the send definitely can't go out to those people. She'll tell us."
+   },
+   {
+    "from": "P004",
+    "text": "Then the campaign's paused until Aditi says otherwise. I'd rather go a week late than send it to people who said no."
+   },
+   {
+    "from": "P011",
+    "text": "Agreed. We'll re-cut the extract with the filter."
+   },
+   {
+    "from": "P004",
+    "text": "Charlotte, EventSphere's still the fourth?",
+    "t": "00:15:30"
+   },
+   {
+    "from": "P009",
+    "text": "Still the fourth. Stuart's back. It'll be there."
+   },
+   {
+    "from": "P004",
+    "text": "Okay. Elena, actions please."
+   },
+   {
+    "from": "P043",
+    "text": "Callum: recovery plan v2 to Greg by Friday twenty-seventh. Kirsty: Dublin cap live from first December, and watch Friday. Amelia, via Charlotte: Northvale options reply by Friday. Aisling and Patrick: Winter Bloom paused, extract re-cut with consent filter once Aditi's reviewed. Charlotte: EventSphere paper by fourth December."
+   },
+   {
+    "from": "P004",
+    "text": "Good. And I'm making this a standing weekly, by the way, same time, through to the end of January. Thanks, everyone."
+   }
+  ],
+  "recap": {
+   "summary": "December on the books is {{fact:rev_dec_otb_occ_2311}} vs {{fact:rev_dec_stly_occ_2311}} STLY. The COO reported the exec decisions on Leeds City: no base fee credit, a £38,500 deep clean of all {{sql:SELECT rooms FROM hotels WHERE hotel_id = 'MGH10'}} rooms funded centrally (started 23/11), the re-audit paid by Marrigold, and a formal BrightStay performance notice served on 20/11; the re-audit on 08/12 is overdue against the original 15/11. The Dublin 2% overbooking cap is signed off from 01/12 after 32 walks. Northvale has asked to release 60 rooms a night; releasing that many would cost {{fact:sal_northvale_release_liability}} under the 10% attrition clause, and a waiver tied to the January Customer Forum is the preferred option. The Winter Bloom campaign is paused because {{fact:gst_extract_no_consent}} members in the extract have no marketing consent.",
+   "topics": [
+    {
+     "title": "December pace",
+     "t": "00:00:30",
+     "text": "{{fact:rev_dec_otb_occ_2311}} on the books vs {{fact:rev_dec_stly_occ_2311}} STLY in the 23/11 flash; Goldleaf and Dublin lead, Leeds and Blackpool lag."
+    },
+    {
+     "title": "Leeds City: exec outcome",
+     "t": "00:01:20",
+     "text": "No fee credit. £38,500 deep clean (two floors a day from 23/11) and re-audit cost funded centrally. BrightStay performance notice on 20/11 with 30 days to cure; termination for cause if January KPIs are missed. Recovery plan v2 to the owner by 27/11. Re-audit 08/12 (overdue against 15/11)."
+    },
+    {
+     "title": "Dublin overbooking cap",
+     "t": "00:04:45",
+     "text": "32 walks since 01/09. From 01/12: 2% cap (5 rooms) on nights forecast above 95%, no overbooking on Garland-heavy nights, two walk partners. Friday 27/11 looks tight (Emerald Isle Medtech late pick-up, ChannelBridge lag)."
+    },
+    {
+     "title": "Northvale release request",
+     "t": "00:07:40",
+     "text": "Helen Marsh asked on 23/11 to release 60 rooms a night. Contract {{fact:sal_northvale_contracted_rn}} room nights, floor {{fact:sal_northvale_floor}}; {{fact:sal_northvale_free_release}} can go free; 60 a night would cost {{fact:sal_northvale_release_liability}}. Preferred option: waive if 68+ room nights move to the January Bankside Customer Forum. Cut-off 10/01/2027; review 03/12."
+    },
+    {
+     "title": "Winter Bloom consent issue",
+     "t": "00:12:00",
+     "text": "The extract sent to Saffron Digital had no consent filter: {{fact:gst_extract_no_consent}} of {{fact:gst_extract_rows}} members ({{fact:gst_extract_no_consent_pct}}) have no marketing consent. Nothing sent; campaign paused pending data protection review."
+    }
+   ],
+   "decisions": [
+    "Dublin Docklands overbooking cap of 2% on nights forecast above 95% from 01/12/2026, reviewed end of January.",
+    "Northvale: preferred option is to allow the 60-a-night release and waive the charge if Northvale books at least 68 room nights at the January Customer Forum.",
+    "Winter Bloom campaign paused until data protection confirms a consent-filtered extract.",
+    "Weekly Commercial Call becomes a standing weekly meeting through January 2027."
+   ],
+   "actions": [
+    {
+     "action": "Send Leeds recovery plan v2 to Greg Lawson",
+     "owner": "P015",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Put the Dublin overbooking cap live and monitor Friday 27/11",
+     "owner": "P023",
+     "due": "2026-12-01"
+    },
+    {
+     "action": "Send Northvale the release options reply (drafted by Amelia Chen)",
+     "owner": "P009",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Re-cut the Winter Bloom extract with the consent filter after data protection review",
+     "owner": "P011",
+     "due": "2026-12-04"
+    },
+    {
+     "action": "Deliver the EventSphere re-tender paper to procurement",
+     "owner": "P009",
+     "due": "2026-12-04"
+    }
+   ]
+  },
+  "recurrence": "weekly"
+ },
+ {
+  "id": "mtg-rev-strategy-workshop",
+  "type": "meeting",
+  "title": "Revenue strategy workshop 2027",
+  "organiser": "P008",
+  "attendees": [
+   "P004",
+   "P009",
+   "P011",
+   "P023",
+   "P024",
+   "P030",
+   "P043"
+  ],
+  "start": "2026-11-05T10:00",
+  "duration": 120,
+  "location": "Microsoft Teams Meeting",
+  "site": "revenue",
+  "classification": "Confidential",
+  "tags": [
+   "revenue strategy",
+   "2027",
+   "segmentation",
+   "direct share",
+   "Garland member rate",
+   "ChannelBridge",
+   "YieldPilot",
+   "overbooking"
+  ],
+  "summary": "Two-hour workshop to shape the 2027 revenue strategy: segment mix, the direct share target, the Garland member rate, Dublin overbooking, and the ChannelBridge and YieldPilot contract renewals.",
+  "description": "Pre-read: draft Revenue strategy 2027 deck and the channel mix analysis 2026. Hybrid - Pemberton House Room 3.2 and Teams. Output feeds the 2027 budget and the January GM conference.",
+  "agenda": [
+   "2026 in review: where the revenue came from",
+   "2027 segmentation and mix targets",
+   "Direct share and OTA cost",
+   "Garland member rate and member-only offers",
+   "Overbooking and walk policy (Dublin)",
+   "Systems: ChannelBridge expiry and YieldPilot renewal",
+   "Actions and owners"
+  ],
+  "transcript": [
+   {
+    "from": "P008",
+    "text": "Right, I think we've got everyone. Morning. Those of you in the room, help yourselves to coffee. Marcus, can you hear us okay from London?",
+    "t": "00:00:06"
+   },
+   {
+    "from": "P004",
+    "text": "Loud and clear. Slight echo, but fine."
+   },
+   {
+    "from": "P008",
+    "text": "Great. So, the point of today is to leave with a strategy we can actually put into the budget. Elena's going to run through 2026 first, then we argue about 2027."
+   },
+   {
+    "from": "P043",
+    "text": "Thanks, Hannah. Very quickly. Year to date, direct channels, so our website, app, reservations and Garland, are {{fact:rev_direct_share_ytd}} of room revenue. OTAs are {{fact:rev_ota_share_ytd}}. Direct is up on last year, OTA is down a bit, which is the right direction.",
+    "t": "00:01:30"
+   },
+   {
+    "from": "P004",
+    "text": "Up how much?"
+   },
+   {
+    "from": "P043",
+    "text": "Roughly two points on direct over the same ten months of 2025. OTA down about one and a half."
+   },
+   {
+    "from": "P008",
+    "text": "So, my proposal for 2027 is a direct share target of fifty-two per cent. That's ambitious but it's what Full Bloom needs."
+   },
+   {
+    "from": "P024",
+    "text": "Daniel here. Can I just flag, a chunk of 'direct' is my reservations team on the phone, and our conversion's dropped since we lost two agents in September. If we want fifty-two, I need those posts back."
+   },
+   {
+    "from": "P008",
+    "text": "Noted. Put the case in the budget, Daniel, and I'll support it."
+   },
+   {
+    "from": "P030",
+    "text": "From Garland's side, the member rate is our best direct lever. It's ten per cent off BAR today. Some of the team want twelve.",
+    "t": "00:05:10"
+   },
+   {
+    "from": "P011",
+    "text": "I'm not sure about twelve. It costs us on every member booking, including the ones who'd have booked direct anyway. I'd rather keep ten and do member-only packages. Breakfast included, late checkout, that kind of thing."
+   },
+   {
+    "from": "P008",
+    "text": "I agree with Aisling. Parity rules mean we can only offer the member rate behind a login anyway, and ten per cent is already clearly better than the OTAs."
+   },
+   {
+    "from": "P030",
+    "text": "Fair enough. Member-only packages from February, then? I can have the first three ready for the January campaign."
+   },
+   {
+    "from": "P004",
+    "text": "Do it. Keep ten per cent."
+   },
+   {
+    "from": "P008",
+    "text": "Segmentation. Kirsty?",
+    "t": "00:09:20"
+   },
+   {
+    "from": "P023",
+    "text": "So for 2027 I've split it five ways: retail transient, corporate negotiated, crew and contract, groups and events, and leisure packages. The big change is groups. Charlotte's pipeline for the first half is heavier than this year, but we keep displacing transient on peak nights. We need a displacement check on every group over twenty rooms."
+   },
+   {
+    "from": "P009",
+    "text": "That's fine as long as it doesn't slow my quotes down. Agencies want an answer in forty-eight hours."
+   },
+   {
+    "from": "P023",
+    "text": "Twenty-four-hour turnaround from us. Promise."
+   },
+   {
+    "from": "P008",
+    "text": "Okay. Dublin overbooking, while we're on displacement.",
+    "t": "00:13:00"
+   },
+   {
+    "from": "P023",
+    "text": "Twenty-two walks since September. YieldPilot's set to four per cent on peak nights. I'm putting a proposal to the commercial call for a lower cap."
+   },
+   {
+    "from": "P011",
+    "text": "Can we also make sure the walk policy compensation is actually being followed? I've had a member walked without a taxi."
+   },
+   {
+    "from": "P008",
+    "text": "Kirsty, check that with Ciarán. Next, systems.",
+    "t": "00:15:40"
+   },
+   {
+    "from": "P043",
+    "text": "ChannelBridge, the channel manager, expires on the thirty-first of December. Tomasz's team is doing the options paper. My worry is we're five weeks out and there's no decision."
+   },
+   {
+    "from": "P008",
+    "text": "I spoke to Tomasz on Monday. The realistic answer is a short extension with ChannelBridge while the re-tender runs. He's asking them for three months."
+   },
+   {
+    "from": "P004",
+    "text": "Three months at what price?"
+   },
+   {
+    "from": "P008",
+    "text": "Same price, he hopes. They know we've got no alternative live by January, so we'll see."
+   },
+   {
+    "from": "P043",
+    "text": "And YieldPilot ends on the thirty-first of January. I'd recommend we renew for two years. The rollout's only just bedded in and the forecast accuracy's improving."
+   },
+   {
+    "from": "P004",
+    "text": "Agreed in principle. Get me the numbers before I sign anything."
+   },
+   {
+    "from": "P024",
+    "text": "Sorry, one from me on ChannelBridge. It's been lagging on rate updates at weekends. Dublin had a delay on Sunday. If we're extending, can we get a service credit for that?"
+   },
+   {
+    "from": "P008",
+    "text": "Good shout. Elena, add it to what we send Tomasz.",
+    "t": "00:21:30"
+   },
+   {
+    "from": "P008",
+    "text": "Last thing. Leeds. I don't want us panic-discounting Leeds. The problem isn't price, it's the product. We hold the BAR floor and we don't chase occupancy with deep discounts until the re-audit's passed."
+   },
+   {
+    "from": "P004",
+    "text": "Completely agree. Discounting a dirty room just gets you more people seeing a dirty room."
+   },
+   {
+    "from": "P008",
+    "text": "Okay, actions. Elena, can you read back?"
+   },
+   {
+    "from": "P043",
+    "text": "Direct share target fifty-two per cent for 2027, into the deck. Patrick: three member-only packages for January. Kirsty: displacement check for groups over twenty rooms, twenty-four-hour turnaround; and check walk compensation with Ciarán. Daniel: reservations posts case in the budget. Me: ChannelBridge points, including the service credit, to Tomasz; YieldPilot renewal numbers to Marcus. Hannah: final strategy deck by the twentieth."
+   },
+   {
+    "from": "P008",
+    "text": "Perfect. Thank you, everyone. Good session."
+   }
+  ],
+  "recap": {
+   "summary": "The workshop agreed a 2027 direct share target of 52% (from {{fact:rev_direct_share_ytd}} year to date, with OTAs at {{fact:rev_ota_share_ytd}}). The Garland member rate stays at 10% off BAR, with member-only packages added from the January campaign. Groups over 20 rooms will get a displacement check with a 24-hour turnaround. ChannelBridge (expires 31/12/2026) will be extended short-term during the re-tender, and YieldPilot (ends 31/01/2027) is recommended for a two-year renewal. The Leeds BAR floor is held: no deep discounting before the re-audit.",
+   "topics": [
+    {
+     "title": "2026 channel mix",
+     "t": "00:01:30",
+     "text": "Direct {{fact:rev_direct_share_ytd}} and OTA {{fact:rev_ota_share_ytd}} of room revenue year to date, with direct up about two points on 2025."
+    },
+    {
+     "title": "Garland member rate",
+     "t": "00:05:10",
+     "text": "A 12% member rate was rejected; the rate stays at 10% behind login, plus member-only packages (breakfast, late checkout) from the January campaign."
+    },
+    {
+     "title": "2027 segmentation",
+     "t": "00:09:20",
+     "text": "Five segments; displacement check for every group over 20 rooms with a 24-hour turnaround for sales."
+    },
+    {
+     "title": "Dublin overbooking",
+     "t": "00:13:00",
+     "text": "22 walks since September; YieldPilot overbooks 4% on peak nights; a lower cap is going to the commercial call. Walk compensation compliance to be checked."
+    },
+    {
+     "title": "Systems",
+     "t": "00:15:40",
+     "text": "ChannelBridge expires 31/12/2026; a three-month extension is being sought during the re-tender, with a service credit for weekend rate-update lags. YieldPilot ends 31/01/2027; two-year renewal recommended, subject to numbers."
+    },
+    {
+     "title": "Leeds pricing",
+     "t": "00:21:30",
+     "text": "Hold the BAR floor; no deep discounting until the re-audit is passed."
+    }
+   ],
+   "decisions": [
+    "2027 direct share target: 52% of room revenue.",
+    "Garland member rate stays at 10% off BAR; member-only packages added.",
+    "Displacement check on all groups over 20 rooms, 24-hour turnaround.",
+    "Leeds City BAR floor held; no deep discounting before the re-audit."
+   ],
+   "actions": [
+    {
+     "action": "Build three member-only packages for the January campaign",
+     "owner": "P030",
+     "due": "2026-12-18"
+    },
+    {
+     "action": "Set up the group displacement check (24-hour turnaround)",
+     "owner": "P023",
+     "due": "2026-11-30"
+    },
+    {
+     "action": "Check walk compensation is being applied at Dublin Docklands",
+     "owner": "P023",
+     "due": "2026-11-13"
+    },
+    {
+     "action": "Put the case for two reservations agent posts into the 2027 budget",
+     "owner": "P024",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Send ChannelBridge extension points (including a service credit) to Technology",
+     "owner": "P043",
+     "due": "2026-11-10"
+    },
+    {
+     "action": "Prepare YieldPilot renewal numbers for the CCO",
+     "owner": "P043",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Finalise the Revenue strategy 2027 deck",
+     "owner": "P008",
+     "due": "2026-11-20"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-glasgow-incident-review",
+  "type": "meeting",
+  "title": "Glasgow Merchant City allergen incident review",
+  "organiser": "P012",
+  "attendees": [
+   "P003",
+   "P010",
+   "P028",
+   "P015",
+   "P031",
+   "P041",
+   "P011",
+   {
+    "name": "Stuart Galbraith",
+    "email": "stuart.galbraith@merchantcityhotel.co.uk"
+   },
+   {
+    "name": "Ewan MacLeod",
+    "email": "ewan.macleod@merchantcityhotel.co.uk"
+   }
+  ],
+  "start": "2026-11-06T11:00",
+  "duration": 75,
+  "location": "Microsoft Teams Meeting",
+  "site": "hss",
+  "classification": "Highly Confidential",
+  "tags": [
+   "Glasgow",
+   "allergen",
+   "anaphylaxis",
+   "PPDS",
+   "Natasha's Law",
+   "INC-26118",
+   "franchise",
+   "media"
+  ],
+  "summary": "Review of incident INC-26118 at Calendula Glasgow Merchant City (17/10/2026): a guest with a sesame allergy had anaphylaxis after eating an unlabelled grab-and-go wrap. Root cause, immediate actions, franchise compliance, the guest claim and media lines.",
+  "description": "Legally privileged where marked. Please do not forward the recap outside this group. Do not discuss liability with the guest or her family; all claim contact goes through Guest Relations and the insurers.",
+  "agenda": [
+   "Timeline of 17/10",
+   "Root cause",
+   "Actions taken and outstanding",
+   "Regulators: RIDDOR and environmental health",
+   "Guest case and insurers",
+   "Media and internal communications",
+   "Franchise compliance"
+  ],
+  "transcript": [
+   {
+    "from": "P012",
+    "text": "Good morning everyone, and thanks to Stuart and Ewan for joining from Glasgow. I know this is a hard one. Can I just check everyone can hear me?",
+    "t": "00:00:05"
+   },
+   {
+    "from": {
+     "name": "Stuart Galbraith",
+     "email": "stuart.galbraith@merchantcityhotel.co.uk"
+    },
+    "text": "Morning, Gavin. Yes, we can hear you. Ewan's here with me."
+   },
+   {
+    "from": "P012",
+    "text": "Thanks. I'll say at the start, this is a learning review, not a blame session. But I'm also going to be very direct, because a guest nearly died. Nadia, can you take us through the timeline?"
+   },
+   {
+    "from": "P028",
+    "text": "Sure. Saturday the seventeenth of October, about ten past one. Mrs Fairlie, who's a Garland Gold member, bought a chicken and pesto wrap from the grab-and-go market in the lobby. She has a sesame allergy. She asked the colleague on the till whether it had sesame in it and was told it should be fine. The wrap had no label. It contained sesame in the pesto.",
+    "t": "00:01:10"
+   },
+   {
+    "from": "P028",
+    "text": "She had a reaction within minutes. She used her own adrenaline auto-injector, the duty manager called 999 and she was taken to hospital by ambulance. She was discharged the next day."
+   },
+   {
+    "from": "P003",
+    "text": "And the 'it should be fine' answer. That's exactly what our policy says never to say."
+   },
+   {
+    "from": {
+     "name": "Ewan MacLeod",
+     "email": "ewan.macleod@merchantcityhotel.co.uk"
+    },
+    "text": "It is. And I want to say, the colleague is devastated. She'd been with us three weeks. She hadn't done the allergen module yet. That's on us, not her."
+   },
+   {
+    "from": "P012",
+    "text": "Thank you, Ewan. That's honest and it's helpful. Nadia, root cause?",
+    "t": "00:04:00"
+   },
+   {
+    "from": "P028",
+    "text": "So there are three layers. First, the wraps weren't from an approved supplier. Fresh Fields had a delivery failure in September, and the kitchen started buying wraps from a local deli, Clydeside Deli Supplies, which isn't on our approved list. Second, because they were bought in and packed on site, they're prepacked for direct sale, PPDS, so under Natasha's Law each one needs a full ingredients label with allergens in bold. They had none. Third, the allergen matrix wasn't updated for the new product, so even if someone had checked, the answer wasn't there."
+   },
+   {
+    "from": {
+     "name": "Stuart Galbraith",
+     "email": "stuart.galbraith@merchantcityhotel.co.uk"
+    },
+    "text": "Can I just come in? The deli was a stopgap. We couldn't leave the market empty for weeks. I accept it should have gone through the approval process."
+   },
+   {
+    "from": "P010",
+    "text": "Stuart, I understand the pressure, but the supplier approval process exists for exactly this. A stopgap without a spec sheet is how this happens. It's in the franchise standards."
+   },
+   {
+    "from": {
+     "name": "Stuart Galbraith",
+     "email": "stuart.galbraith@merchantcityhotel.co.uk"
+    },
+    "text": "I know. I'm not arguing."
+   },
+   {
+    "from": "P028",
+    "text": "There's also context from the brand audit in August. Glasgow scored {{sql:SELECT overall_score FROM brand_audits WHERE audit_id = 'BSA-5030'}}, a conditional pass, and the critical failure was that allergen information for grab-and-go items wasn't available on request. That action was still open on the seventeenth."
+   },
+   {
+    "from": "P012",
+    "text": "Which is going to be the first thing anyone asks. Right. Actions taken.",
+    "t": "00:08:30"
+   },
+   {
+    "from": "P028",
+    "text": "On the day, all PPDS items were withdrawn from sale. They're still withdrawn. I visited on the twentieth and checked every product in the market. We've sent the PPDS labelling SOP again and all front-of-house and kitchen staff are retraining on the allergen module."
+   },
+   {
+    "from": {
+     "name": "Ewan MacLeod",
+     "email": "ewan.macleod@merchantcityhotel.co.uk"
+    },
+    "text": "Thirty-one of forty-four have completed it. The rest by the twentieth of November, I promise."
+   },
+   {
+    "from": "P012",
+    "text": "And I want to see that list, please, Ewan. Every name."
+   },
+   {
+    "from": {
+     "name": "Ewan MacLeod",
+     "email": "ewan.macleod@merchantcityhotel.co.uk"
+    },
+    "text": "Of course."
+   },
+   {
+    "from": "P028",
+    "text": "I'm going to do an unannounced visit before the thirteenth to check labels if anything goes back on sale."
+   },
+   {
+    "from": "P012",
+    "text": "Good. Regulators next. I've had a couple of people ask me if this is RIDDOR.",
+    "t": "00:11:20"
+   },
+   {
+    "from": "P012",
+    "text": "It isn't. HSE's guidance is that illness from food consumed on the premises, including allergic reactions, isn't reportable under RIDDOR as an accident. But we did notify environmental health at Glasgow City Council on the twentieth, voluntarily, and they've been in. They're satisfied with the withdrawal and they'll revisit."
+   },
+   {
+    "from": "P003",
+    "text": "Good. I'd much rather they hear it from us."
+   },
+   {
+    "from": "P012",
+    "text": "Zoe's not here, so Aisling, the guest case.",
+    "t": "00:13:10"
+   },
+   {
+    "from": "P011",
+    "text": "So, the case is with Zoe Adeyemi in Guest Relations. We refunded the full stay straight away, {{sql:SELECT refund_gbp FROM guest_cases WHERE case_id = 'GC-24061'|gbp}}, as a goodwill gesture under the service recovery policy. Mrs Fairlie's family have indicated a claim, so the case is now referred to insurers. Stuart's public liability insurers are handling the claim and we've notified our own broker, Ashdown Risk Partners."
+   },
+   {
+    "from": "P011",
+    "text": "And the most important thing for everyone on this call: nobody admits liability, in writing or on the phone. We can say we're sorry she was unwell and that we're investigating. That's it. Anything from the family goes to Zoe."
+   },
+   {
+    "from": {
+     "name": "Stuart Galbraith",
+     "email": "stuart.galbraith@merchantcityhotel.co.uk"
+    },
+    "text": "Our insurers said exactly the same."
+   },
+   {
+    "from": "P012",
+    "text": "Jonah, media.",
+    "t": "00:15:40"
+   },
+   {
+    "from": "P041",
+    "text": "Thanks. Nothing yet in the press, but a local reporter has been asking around, so I think it's a matter of time. We've got a holding statement approved by Siobhán and legal. It says we're aware a guest was taken unwell, that we're supporting her, that we take allergen safety extremely seriously, that we've withdrawn the products concerned while we investigate, and that we can't comment further while that's ongoing. Every media call, including to the hotel, comes to me. Ewan, please brief your front desk."
+   },
+   {
+    "from": {
+     "name": "Ewan MacLeod",
+     "email": "ewan.macleod@merchantcityhotel.co.uk"
+    },
+    "text": "Will do, today."
+   },
+   {
+    "from": "P031",
+    "text": "Can I pick up the franchise side?",
+    "t": "00:17:50"
+   },
+   {
+    "from": "P012",
+    "text": "Please, Harriet."
+   },
+   {
+    "from": "P031",
+    "text": "Stuart, I'm going to send you a formal compliance letter next week under the franchise agreement. It'll cover the unapproved supplier and the open audit action. It's not a default notice. It sets out what we need and by when: approved suppliers only, PPDS labels on everything, the allergen matrix rebuilt and signed off by Nadia, and the H2 food safety audit actions closed."
+   },
+   {
+    "from": {
+     "name": "Stuart Galbraith",
+     "email": "stuart.galbraith@merchantcityhotel.co.uk"
+    },
+    "text": "Understood. We'd rather have it in writing, honestly. It helps me with my own board."
+   },
+   {
+    "from": "P015",
+    "text": "And from operations, Callum here, I'll do a joint visit with Nadia in December, once things are back on sale. I want to see it working, not just read it."
+   },
+   {
+    "from": "P012",
+    "text": "Good. Anything I've missed? ... Luca?",
+    "t": "00:20:30"
+   },
+   {
+    "from": "P010",
+    "text": "Only that we should check every franchised hotel with a grab-and-go market for the same thing. If Glasgow did it under pressure, someone else might have."
+   },
+   {
+    "from": "P012",
+    "text": "Agreed. Nadia, can you send a PPDS self-check to all franchised hotels with markets?"
+   },
+   {
+    "from": "P028",
+    "text": "Yes, by the twentieth."
+   },
+   {
+    "from": "P012",
+    "text": "Right, let me read back the actions. Nadia, unannounced visit before the thirteenth, and the PPDS self-check to franchised hotels by the twentieth. Ewan, allergen training complete for all forty-four by the twentieth, and the names to me. Harriet, compliance letter next week. Callum and Nadia, joint visit in December. Jonah owns all media; holding statement only. No admission of liability by anyone. Thanks, everyone."
+   },
+   {
+    "from": {
+     "name": "Stuart Galbraith",
+     "email": "stuart.galbraith@merchantcityhotel.co.uk"
+    },
+    "text": "Thanks, Gavin. And for the record, we're sorry. We'll fix it."
+   }
+  ],
+  "recap": {
+   "summary": "The review confirmed the root cause of INC-26118 (17/10/2026): an unlabelled PPDS wrap bought from an unapproved local supplier (Clydeside Deli Supplies) after a Fresh Fields delivery failure, with no ingredients label and an out-of-date allergen matrix, and a new colleague who said it 'should be fine'. All PPDS items remain withdrawn and retraining is under way. The incident is not RIDDOR-reportable, but environmental health was notified voluntarily on 20/10. The guest case is referred to insurers; nobody admits liability. Media enquiries go only to Jonah Abrams, using the approved holding statement. Harriet Lowell will issue a formal franchise compliance letter.",
+   "topics": [
+    {
+     "title": "Timeline",
+     "t": "00:01:10",
+     "text": "Guest with a sesame allergy bought a chicken and pesto wrap at 13:10 on 17/10; told 'it should be fine'; used her auto-injector; ambulance to hospital; discharged next day."
+    },
+    {
+     "title": "Root cause",
+     "t": "00:04:00",
+     "text": "Unapproved supplier after a Fresh Fields delivery failure; PPDS items without Natasha's Law labels; allergen matrix not updated; the colleague had not done allergen training. The August brand audit ({{sql:SELECT overall_score FROM brand_audits WHERE audit_id = 'BSA-5030'}}, conditional pass) had already flagged grab-and-go allergen information."
+    },
+    {
+     "title": "Actions taken",
+     "t": "00:08:30",
+     "text": "PPDS items withdrawn on the day; Nadia Karim visited on 20/10; 31 of 44 staff retrained, the rest by 20/11."
+    },
+    {
+     "title": "Regulators",
+     "t": "00:11:20",
+     "text": "Not RIDDOR-reportable (illness from food is not an accident under HSE guidance). Glasgow City Council environmental health notified voluntarily on 20/10 and satisfied with the withdrawal."
+    },
+    {
+     "title": "Guest case and media",
+     "t": "00:13:10",
+     "text": "Full stay refund ({{sql:SELECT refund_gbp FROM guest_cases WHERE case_id = 'GC-24061'|gbp}}) made; case referred to the franchisee's public liability insurers, and Ashdown Risk Partners notified. No admission of liability. Holding statement only; all media to Jonah Abrams."
+    },
+    {
+     "title": "Franchise compliance",
+     "t": "00:17:50",
+     "text": "Formal compliance letter (not a default notice) covering approved suppliers, PPDS labels, the allergen matrix and open audit actions. Joint ops/food safety visit in December. PPDS self-check for all franchised hotels with markets."
+    }
+   ],
+   "decisions": [
+    "PPDS items stay withdrawn at Glasgow Merchant City until Nadia Karim signs off labels and the allergen matrix.",
+    "No admission of liability; all claim contact via Guest Relations and insurers.",
+    "All media enquiries handled by Jonah Abrams using the approved holding statement.",
+    "Formal franchise compliance letter to Merchant City Hotel Ltd (not a default notice)."
+   ],
+   "actions": [
+    {
+     "action": "Unannounced label check at Glasgow Merchant City",
+     "owner": "P028",
+     "due": "2026-11-13"
+    },
+    {
+     "action": "Send a PPDS self-check to all franchised hotels with grab-and-go markets",
+     "owner": "P028",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Check the named list of Glasgow colleagues who have completed allergen training (all 44 due by 20/11)",
+     "owner": "P012",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Issue a formal franchise compliance letter to Merchant City Hotel Ltd",
+     "owner": "P031",
+     "due": "2026-11-13"
+    },
+    {
+     "action": "Joint operations and food safety visit to Glasgow Merchant City",
+     "owner": "P015",
+     "due": "2026-12-11"
+    },
+    {
+     "action": "Brief the Glasgow front desk on routing media calls",
+     "owner": "P041",
+     "due": "2026-11-06"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-northpoint-owner-call",
+  "type": "meeting",
+  "title": "Northpoint owner call: Marrigold Leeds City",
+  "organiser": "P013",
+  "attendees": [
+   "P006",
+   "P022",
+   "P015",
+   {
+    "name": "Greg Lawson",
+    "email": "greg.lawson@northpoint-re.co.uk"
+   }
+  ],
+  "start": "2026-11-12T14:00",
+  "duration": 60,
+  "location": "Microsoft Teams Meeting",
+  "site": "owners",
+  "classification": "Confidential",
+  "tags": [
+   "Northpoint",
+   "owner relations",
+   "Leeds",
+   "BrightStay",
+   "performance test",
+   "fee credit"
+  ],
+  "summary": "Escalation call with Greg Lawson of Northpoint Real Estate Fund II about Marrigold Leeds City: the failed brand audit, BrightStay, trading since May, the owner's request for a base fee credit and his reference to the performance test.",
+  "description": "Following Greg Lawson's letter of 02/11/2026. Pre-read: Leeds RGI decline analysis and the draft Leeds recovery plan.",
+  "agenda": [
+   "Owner's concerns (letter of 02/11)",
+   "Trading and RGI since May",
+   "Brand audit and re-audit",
+   "BrightStay contract",
+   "Owner requests: fee credit and performance test",
+   "Next steps and reporting"
+  ],
+  "transcript": [
+   {
+    "from": "P013",
+    "text": "Hello, Greg, it's Fiona. Thanks for making the time. I've got Alasdair, Rachel and Callum with me.",
+    "t": "00:00:04"
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "Afternoon. Let's not waste each other's time. You've had my letter."
+   },
+   {
+    "from": "P006",
+    "text": "We have, Greg, and I want to start by saying you're right to be unhappy. Leeds isn't where it should be and that's on us as operator."
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "Well, I appreciate that. But I've had apologies before. Since May, when you brought this BrightStay outfit in, my RevPAR index has gone from comfortably over a hundred to the mid-nineties. My GOP is down by a third. And I'm paying you a base fee on every pound of revenue while it happens."
+   },
+   {
+    "from": "P013",
+    "text": "Rachel, can you give Greg the trading picture?",
+    "t": "00:02:20"
+   },
+   {
+    "from": "P022",
+    "text": "Of course. Greg, January to April this year our RGI was {{fact:rev_leeds_rgi_jan_apr}}. Since May it's averaged {{fact:rev_leeds_rgi_may_nov}}. The fall lines up almost exactly with the housekeeping transfer on the first of May. Occupancy's held up, it's rate and repeat business we've lost, mainly corporate."
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "And the audit."
+   },
+   {
+    "from": "P022",
+    "text": "The brand audit in September was {{sql:SELECT overall_score FROM brand_audits WHERE audit_id = 'BSA-5020'}}. A fail. Cleanliness was the issue. I'm not going to dress that up."
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "And the re-audit was meant to be this week, wasn't it? The fifteenth?"
+   },
+   {
+    "from": "P015",
+    "text": "It was. We've moved it to the eighth of December. Honestly, Greg, we weren't confident of a pass on the fifteenth and a second fail does neither of us any good."
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "So you're late on your own deadline. Brilliant."
+   },
+   {
+    "from": "P015",
+    "text": "I understand how that looks."
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "Let me tell you what I want, then.",
+    "t": "00:05:30"
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "One: BrightStay out. Two: a credit on your base fee from June to now, because I don't see why I pay full whack for a service that's failed its own audit. And three, I've read the agreement. The performance test. If the index stays where it is, I'd be within my rights to look at alternatives."
+   },
+   {
+    "from": "P006",
+    "text": "Let me take those one at a time. On the performance test, the test in your agreement is an RGI below ninety-two for two consecutive full years. Leeds is at {{fact:rev_leeds_rgi_ytd}} for this year. So it isn't triggered, and it isn't close to being triggered. But I take the point, and we're not going to hide behind it."
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "Noted."
+   },
+   {
+    "from": "P006",
+    "text": "On the fee credit, I'm not able to agree that on this call. I'll take it to our executive committee next Wednesday, the eighteenth, and I'll come back to you in writing by the twentieth."
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "Fine. And BrightStay?"
+   },
+   {
+    "from": "P022",
+    "text": "Can I answer that one? We have two options under the contract. We can serve a formal performance notice, which gives them thirty days to cure, and if they don't we can terminate for cause. Or we can terminate for convenience, which costs money, and with TUPE the same people would transfer back or on to whoever's next. My honest view is the notice first. Their weekend staffing is the problem, and the notice puts real pressure on it.",
+    "t": "00:08:40"
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "And if they miss it?"
+   },
+   {
+    "from": "P022",
+    "text": "Then they're out, and we'd already have a plan B ready."
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "I want to see plan B. In writing."
+   },
+   {
+    "from": "P013",
+    "text": "Greg, what we'd propose is a version two of the recovery plan, which includes the BrightStay route, plan B, the re-audit preparation and the KPIs we'll report to you weekly. Rachel and Callum would send that to you by Friday the twenty-seventh.",
+    "t": "00:10:50"
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "The twenty-seventh. Not the week after."
+   },
+   {
+    "from": "P015",
+    "text": "The twenty-seventh. You have my word."
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "What KPIs?"
+   },
+   {
+    "from": "P022",
+    "text": "Room inspection pass rate, which we're now checking a hundred per cent, cleanliness cases and GuestPulse scores, BrightStay staffing against the contracted roster, and RGI. Weekly, every Monday."
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "Fine. And I want a call every month until this is fixed. Not a quarterly."
+   },
+   {
+    "from": "P013",
+    "text": "Agreed. Monthly calls until RGI is back above a hundred. I'll send invitations."
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "One more thing. Fenmoor. My asset manager tells me your biggest corporate account in Leeds is walking."
+   },
+   {
+    "from": "P006",
+    "text": "Fenmoor is at risk, yes. Our account director and Rachel are meeting them tomorrow. Their Christmas party's with us on the eleventh of December and we're treating it as a test.",
+    "t": "00:14:00"
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "Right. Look, I'll be straight with you. I've got a fund that exits in 2028. I need this hotel to look like a good hotel by then, and right now it doesn't. I don't enjoy these calls."
+   },
+   {
+    "from": "P006",
+    "text": "Neither do we, Greg. We'll fix it."
+   },
+   {
+    "from": "P013",
+    "text": "I'll send a note of today's call with the actions this afternoon."
+   },
+   {
+    "from": {
+     "name": "Greg Lawson",
+     "email": "greg.lawson@northpoint-re.co.uk"
+    },
+    "text": "Thanks. Bye."
+   },
+   {
+    "from": "P013",
+    "text": "Thanks, everyone. Stay on for a second, Alasdair, Rachel, Callum.",
+    "t": "00:16:10"
+   },
+   {
+    "from": "P006",
+    "text": "Well. That went about as expected. Rachel, Callum, the twenty-seventh is real. Don't let it slip."
+   },
+   {
+    "from": "P022",
+    "text": "It won't."
+   }
+  ],
+  "recap": {
+   "summary": "Greg Lawson (Northpoint Real Estate Fund II) set out three demands for Marrigold Leeds City: remove BrightStay, credit the base fee from June, and he referred to the performance test. Alasdair Fraser explained the managed performance test (RGI below 92 for two consecutive full years) is not triggered (Leeds {{fact:rev_leeds_rgi_ytd}} this year) and took the fee credit request to the 18/11 executive committee, with a written reply by 20/11. Rachel Whitcombe recommended a formal BrightStay performance notice (30-day cure) before termination. Marrigold will send a recovery plan v2 with plan B and weekly KPIs, and hold monthly owner calls until RGI is back above 100.",
+   "topics": [
+    {
+     "title": "Owner's concerns",
+     "t": "00:00:04",
+     "text": "RGI down from over 100 to the mid-90s since the May housekeeping outsourcing; GOP down by about a third; fees still paid in full."
+    },
+    {
+     "title": "Trading and audit",
+     "t": "00:02:20",
+     "text": "RGI {{fact:rev_leeds_rgi_jan_apr}} in January-April vs {{fact:rev_leeds_rgi_may_nov}} since May. September brand audit {{sql:SELECT overall_score FROM brand_audits WHERE audit_id = 'BSA-5020'}} (fail). Re-audit moved from 15/11 to 08/12."
+    },
+    {
+     "title": "Owner requests",
+     "t": "00:05:30",
+     "text": "BrightStay out; base fee credit from June; performance test raised. Test not triggered; fee credit to the executive committee on 18/11."
+    },
+    {
+     "title": "BrightStay options",
+     "t": "00:08:40",
+     "text": "Formal performance notice with a 30-day cure period, then termination for cause; termination for convenience costs more and TUPE applies either way. Owner wants plan B in writing."
+    },
+    {
+     "title": "Reporting",
+     "t": "00:10:50",
+     "text": "Recovery plan v2 with weekly KPIs (inspection pass rate, cleanliness cases, GuestPulse, BrightStay staffing, RGI) every Monday; monthly owner calls."
+    }
+   ],
+   "decisions": [
+    "Fee credit request referred to the executive committee on 18/11/2026.",
+    "Monthly owner calls until Leeds RGI is back above 100.",
+    "Weekly KPI report to the owner every Monday."
+   ],
+   "actions": [
+    {
+     "action": "Send Leeds recovery plan v2 (including BrightStay plan B and KPIs) to Greg Lawson",
+     "owner": "P022",
+     "due": "2026-12-04"
+    },
+    {
+     "action": "Reply to Greg Lawson in writing on the fee credit request after the executive committee",
+     "owner": "P006",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Send monthly owner call invitations and a note of this call",
+     "owner": "P013",
+     "due": "2026-11-12"
+    },
+    {
+     "action": "Start the weekly Monday KPI report to the owner",
+     "owner": "P015",
+     "due": "2026-11-16"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-exec-committee-2026-11-18",
+  "type": "meeting",
+  "title": "Executive Committee",
+  "organiser": "P001",
+  "attendees": [
+   "P002",
+   "P003",
+   "P004",
+   "P005",
+   "P006",
+   "P007",
+   "P040"
+  ],
+  "start": "2026-11-18T09:30",
+  "duration": 120,
+  "location": "Microsoft Teams Meeting",
+  "site": "hub",
+  "series": "exec-committee",
+  "classification": "Highly Confidential",
+  "tags": [
+   "executive committee",
+   "Leeds",
+   "Northpoint",
+   "BrightStay",
+   "Glasgow",
+   "Copilot pilot",
+   "Full Bloom 2030",
+   "Blackpool",
+   "Bristol"
+  ],
+  "summary": "Monthly Executive Committee: trading to October, Leeds City and the Northpoint fee credit request, the Glasgow allergen incident, the Copilot pilot and a salary file found in the colleague directory, Full Bloom 2030 launch follow-up, Blackpool and Bristol franchise decisions.",
+  "description": "Marrigold House boardroom and Teams. Papers circulated by Lucy Fenwick on 16/11. Minutes and action log kept by Lucy.",
+  "agenda": [
+   "Trading update to October",
+   "Leeds City: owner request and BrightStay",
+   "Glasgow Merchant City incident",
+   "Copilot pilot and data exposure",
+   "Full Bloom 2030: launch follow-up",
+   "Franchise portfolio: Blackpool and Bristol",
+   "AOB"
+  ],
+  "transcript": [
+   {
+    "from": "P001",
+    "text": "Morning, everyone. Those of you on Teams, we can see you. Tomasz, you're frozen, I think. Oh, no, you're back.",
+    "t": "00:00:05"
+   },
+   {
+    "from": "P007",
+    "text": "Sorry, train wifi. I'm here."
+   },
+   {
+    "from": "P001",
+    "text": "Okay. Long agenda, so let's be disciplined. Rajesh, trading."
+   },
+   {
+    "from": "P002",
+    "text": "Thanks. Through October, portfolio RGI is {{sql:SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-10'}}, so we're still outperforming the compsets overall. Fee income January to October is {{sql:SELECT SUM(base_fee_gbp + incentive_fee_gbp + franchise_fee_gbp) FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-10'|gbp}}, against {{sql:SELECT SUM(base_fee_gbp + incentive_fee_gbp + franchise_fee_gbp) FROM hotel_month WHERE month BETWEEN '2025-01' AND '2025-10'|gbp}} for the same months last year. RevPAR is slightly behind budget, a couple of per cent, and nearly all of the gap is three hotels: Leeds, Bristol and Blackpool.",
+    "t": "00:01:00"
+   },
+   {
+    "from": "P001",
+    "text": "Which is most of today's agenda. Siobhán, Leeds.",
+    "t": "00:03:20"
+   },
+   {
+    "from": "P003",
+    "text": "So. Alasdair and Fiona had the Northpoint call last week. Greg Lawson wants three things: BrightStay out, a base fee credit from June, and he's waving the performance test. The test isn't triggered. Leeds is at {{fact:rev_leeds_rgi_ytd}} for the year. But he's angry and he's not wrong to be."
+   },
+   {
+    "from": "P006",
+    "text": "And he's got a fund exiting in 2028. He'll remember this when he sells, and the buyer's the one who decides whether to keep the flag."
+   },
+   {
+    "from": "P001",
+    "text": "What's the fee credit worth?"
+   },
+   {
+    "from": "P002",
+    "text": "Base fee from June to October is {{sql:SELECT SUM(base_fee_gbp) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-06' AND '2026-10'|gbp}}. There's been no incentive fee since May anyway, because GOP's below his priority return."
+   },
+   {
+    "from": "P002",
+    "text": "My view: no fee credit. It sets a precedent for every owner with a bad quarter, and it doesn't fix a single bathroom."
+   },
+   {
+    "from": "P004",
+    "text": "I agree, but we have to give him something that he can see."
+   },
+   {
+    "from": "P003",
+    "text": "So here's my proposal. We fund a full deep clean of all {{sql:SELECT rooms FROM hotels WHERE hotel_id = 'MGH10'}} rooms from the central brand fund. I've had it quoted at thirty-eight thousand five hundred. We pay for the re-audit. And we serve BrightStay a formal performance notice this week. Thirty days to cure. If they miss the January KPIs, we terminate for cause.",
+    "t": "00:06:40"
+   },
+   {
+    "from": "P005",
+    "text": "Nkechi here. On BrightStay, just so we go in with eyes open. If we terminate, the thirty-one colleagues who transferred in May transfer again under TUPE, either back to us or to the next provider. I'm not against it, but Ruth needs to be in the room for plan B, not told afterwards."
+   },
+   {
+    "from": "P003",
+    "text": "Agreed. Ruth's in the plan B working group from today."
+   },
+   {
+    "from": "P001",
+    "text": "Okay. Does anyone disagree with Siobhán's proposal? ... No. So: no base fee credit; thirty-eight and a half thousand deep clean from the brand fund; Marrigold pays for the re-audit; BrightStay performance notice served on Friday the twentieth; recovery plan version two to Greg by the twenty-seventh. Alasdair, you'll write to him?"
+   },
+   {
+    "from": "P006",
+    "text": "I'll write by Friday."
+   },
+   {
+    "from": "P002",
+    "text": "Can I just ask that the deep clean is coded to the brand fund, not to the hotel P&L? Otherwise Greg pays for it through his GOP and the whole gesture is pointless."
+   },
+   {
+    "from": "P003",
+    "text": "Yes. Good point. Brand fund."
+   },
+   {
+    "from": "P001",
+    "text": "Glasgow. Siobhán again, sorry.",
+    "t": "00:11:50"
+   },
+   {
+    "from": "P003",
+    "text": "The review was on the sixth. Root cause is clear: an unapproved local supplier, unlabelled PPDS wraps, an out-of-date allergen matrix. Everything's withdrawn, retraining's nearly done, environmental health are satisfied so far. Harriet's sent the franchise compliance letter. The claim's with the franchisee's insurers and we've notified our broker."
+   },
+   {
+    "from": "P004",
+    "text": "And media?"
+   },
+   {
+    "from": "P003",
+    "text": "A local reporter's been sniffing. Jonah's got a holding statement. Nothing published yet."
+   },
+   {
+    "from": "P001",
+    "text": "I want to see the root cause review before it goes anywhere near the board. And I want to know the same thing can't happen at another franchised hotel."
+   },
+   {
+    "from": "P003",
+    "text": "Nadia's sending a PPDS self-check to every franchised hotel with a market by Friday."
+   },
+   {
+    "from": "P001",
+    "text": "Copilot. Tomasz.",
+    "t": "00:15:30"
+   },
+   {
+    "from": "P007",
+    "text": "So, the pilot's live. Sixty licences, {{fact:ppl_copilot_pilot_flagged}} colleagues flagged in PeopleHive as pilot users. Usage is good. But I have to report something. In the first week, Aditi's oversharing sweep found that the colleague directory workbook on the People site includes a salary column, and the site was shared with everyone in the company. So anyone in the pilot could have asked Copilot what a colleague earns."
+   },
+   {
+    "from": "P005",
+    "text": "That's my team's file. I'm mortified. It was an export someone saved for a benchmarking exercise and it should never have been on that site."
+   },
+   {
+    "from": "P007",
+    "text": "We've restricted the site, removed the 'everyone' link, and Aditi's checking the audit log to see if anyone actually surfaced salary data. So far, nothing. We're also looking at two other things: the Garland campaign extract, and card numbers turning up in the reservations mailbox."
+   },
+   {
+    "from": "P001",
+    "text": "Is this a reportable breach?"
+   },
+   {
+    "from": "P007",
+    "text": "Aditi's view is no, it was an access control failure within the company with no evidence of access, but she's logging it on the breach log with the reasoning."
+   },
+   {
+    "from": "P001",
+    "text": "Okay. I want a short paper at the Copilot review on the tenth of December. What we found, what we fixed, what labels we're applying. I'm not stopping the pilot."
+   },
+   {
+    "from": "P007",
+    "text": "Understood. The review's in the diary."
+   },
+   {
+    "from": "P001",
+    "text": "Full Bloom. Marcus.",
+    "t": "00:21:10"
+   },
+   {
+    "from": "P004",
+    "text": "Briefly. Launch went well. Jonah's got the GM conference in January to cascade it. Forty-five hotels and an RGI of a hundred and five plus by 2030. The honest point is that Leeds, Blackpool and Bristol are exactly the hotels that make the RGI target harder."
+   },
+   {
+    "from": "P001",
+    "text": "Which brings us to Alasdair.",
+    "t": "00:22:40"
+   },
+   {
+    "from": "P006",
+    "text": "Blackpool. Bloom Blackpool failed the franchise performance test, RGI below ninety-five two years running. {{fact:own_blackpool_rgi_2025}} last year, {{fact:own_blackpool_rgi_2026}} this year. The PIP's been overdue since June 2023. Harriet's drafted a default notice to Pennine Hospitality. Ninety-day cure period."
+   },
+   {
+    "from": "P001",
+    "text": "Pennine also run Sheffield and Nottingham for us, and those are fine."
+   },
+   {
+    "from": "P006",
+    "text": "They are. So the recommendation is: serve the notice, but have Harriet and me meet Diane Merrick first, so it doesn't land cold. I'd like to send it in December."
+   },
+   {
+    "from": "P001",
+    "text": "Agreed. Bristol?"
+   },
+   {
+    "from": "P006",
+    "text": "Bristol's franchise expires at the end of next year. PIP's overdue since February. RGI's {{fact:own_bristol_rgi_2026}} this year, so above the test, just. We're meeting Owain Rees on the twelfth of January with options: renew conditional on the PIP, a short extension, or let it go."
+   },
+   {
+    "from": "P002",
+    "text": "I'd want the renewal conditional on money in escrow for the PIP. We've had promises before."
+   },
+   {
+    "from": "P006",
+    "text": "That's in the paper."
+   },
+   {
+    "from": "P001",
+    "text": "Okay. AOB? ... Lucy, can you read us the actions?",
+    "t": "00:28:10"
+   },
+   {
+    "from": "P040",
+    "text": "Alasdair: write to Greg Lawson by Friday the twentieth, no fee credit, the deep clean and re-audit offer. Siobhán: BrightStay performance notice Friday twentieth; deep clean coded to brand fund; Ruth in the plan B group. Rachel and Callum: recovery plan v2 to Greg by the twenty-seventh. Tomasz: Copilot paper for the tenth of December. Alasdair and Harriet: meet Diane Merrick, Blackpool notice in December. Siobhán: Glasgow root cause review to Imogen before board."
+   },
+   {
+    "from": "P001",
+    "text": "Thanks, Lucy. Next exec is the sixteenth. Thanks, everyone."
+   }
+  ],
+  "recap": {
+   "summary": "The Executive Committee declined Northpoint's request for a base fee credit at Leeds City and instead agreed to fund a £38,500 deep clean of all {{sql:SELECT rooms FROM hotels WHERE hotel_id = 'MGH10'}} rooms from the central brand fund, pay for the re-audit, serve BrightStay a formal performance notice on 20/11 (30-day cure, termination for cause if January KPIs are missed) and send recovery plan v2 to the owner by 27/11. The Glasgow root cause is confirmed and a PPDS self-check is going to all franchised hotels. Copilot pilot: the colleague directory with salaries was found shared company-wide and has been restricted; a paper is due at the 10/12 review. A default notice will be served on Bloom Blackpool in December after a meeting with the franchisee; Bristol options will be discussed with the franchisee on 12/01/2027.",
+   "topics": [
+    {
+     "title": "Trading to October",
+     "t": "00:01:00",
+     "text": "Portfolio RGI {{sql:SELECT ROUND(100.0 * SUM(room_revenue_gbp) / SUM(compset_revpar_gbp * rooms_available), 1) FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-10'}} (Jan-Oct); fee income {{sql:SELECT SUM(base_fee_gbp + incentive_fee_gbp + franchise_fee_gbp) FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-10'|gbp}} vs {{sql:SELECT SUM(base_fee_gbp + incentive_fee_gbp + franchise_fee_gbp) FROM hotel_month WHERE month BETWEEN '2025-01' AND '2025-10'|gbp}} for the same months of 2025. RevPAR slightly behind budget, mainly Leeds, Bristol and Blackpool."
+    },
+    {
+     "title": "Leeds City",
+     "t": "00:03:20",
+     "text": "No base fee credit ({{sql:SELECT SUM(base_fee_gbp) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-06' AND '2026-10'|gbp}} for June-October, and no precedent). £38,500 deep clean from the brand fund, re-audit funded, BrightStay performance notice 20/11, recovery plan v2 by 27/11. TUPE implications for plan B; HR to join the working group."
+    },
+    {
+     "title": "Glasgow incident",
+     "t": "00:11:50",
+     "text": "Root cause confirmed; products withdrawn; compliance letter sent; claim with the franchisee's insurers; holding statement ready. PPDS self-check to all franchised hotels with markets."
+    },
+    {
+     "title": "Copilot pilot",
+     "t": "00:15:30",
+     "text": "60 licences, {{fact:ppl_copilot_pilot_flagged}} flagged users. Colleague directory with salaries was shared company-wide; restricted, no evidence of access so far, logged on the breach log. Garland extract and card data in mailboxes also under review. Paper due at the 10/12 review; pilot continues."
+    },
+    {
+     "title": "Franchise portfolio",
+     "t": "00:22:40",
+     "text": "Bloom Blackpool failed the franchise performance test (RGI {{fact:own_blackpool_rgi_2025}} in 2025, {{fact:own_blackpool_rgi_2026}} in 2026) and its PIP is overdue since 06/2023: default notice (90-day cure) in December after meeting Pennine. Bristol renewal options with Severn Crossing on 12/01/2027; any renewal conditional on PIP money in escrow."
+    }
+   ],
+   "decisions": [
+    "No base fee credit for Northpoint at Leeds City.",
+    "Fund a £38,500 deep clean of all {{sql:SELECT rooms FROM hotels WHERE hotel_id = 'MGH10'}} Leeds rooms from the central brand fund (not the hotel P&L) and pay for the re-audit.",
+    "Serve BrightStay a formal performance notice on 20/11/2026 with a 30-day cure period.",
+    "Copilot pilot continues; findings paper at the 10/12/2026 review.",
+    "Serve a default notice on Bloom Blackpool in December after meeting the franchisee."
+   ],
+   "actions": [
+    {
+     "action": "Write to Greg Lawson: no fee credit; deep clean and re-audit funded",
+     "owner": "P006",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Serve BrightStay the formal performance notice",
+     "owner": "P003",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Send Leeds recovery plan v2 to the owner",
+     "owner": "P015",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Add the HR Business Partner to the BrightStay plan B working group",
+     "owner": "P005",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Copilot pilot findings paper for the 10/12 review",
+     "owner": "P007",
+     "due": "2026-12-10"
+    },
+    {
+     "action": "Meet Diane Merrick (Pennine) before serving the Blackpool default notice",
+     "owner": "P006",
+     "due": "2026-12-11"
+    },
+    {
+     "action": "Share the Glasgow root cause review with the CEO before the board",
+     "owner": "P003",
+     "due": "2026-11-27"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-northvale-account-call",
+  "type": "meeting",
+  "title": "Northvale account call: UK Sales Kick-off 2027",
+  "organiser": "P009",
+  "attendees": [
+   "P025",
+   "P019",
+   {
+    "name": "Helen Marsh",
+    "email": "helen.marsh@northvale-pharma.co.uk"
+   }
+  ],
+  "start": "2026-11-19T15:00",
+  "duration": 45,
+  "location": "Microsoft Teams Meeting",
+  "site": "sales",
+  "classification": "Confidential",
+  "tags": [
+   "Northvale",
+   "SKO",
+   "EV-10001",
+   "attrition",
+   "room block",
+   "cut-off",
+   "Manchester Piccadilly"
+  ],
+  "summary": "Account call with Helen Marsh of Northvale Pharmaceuticals about the UK Sales Kick-off at Marrigold Manchester Piccadilly (EV-10001, 09-11/02/2027): slow registration after a restructure, the 10% attrition clause, the 10/01/2027 cut-off date and catering numbers.",
+  "description": "Monthly account call. Contract EV-10001 signed 18/06/2026 on the 2026 events terms.",
+  "agenda": [
+   "Registration and rooming list",
+   "Contract: attrition and cut-off",
+   "Catering, dietary and accessibility",
+   "Production schedule",
+   "Next steps"
+  ],
+  "transcript": [
+   {
+    "from": "P009",
+    "text": "Hi Helen, it's Charlotte. Can you hear me? I've got Amelia and Jamal with me.",
+    "t": "00:00:05"
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "Hi Charlotte. Yes. Sorry, give me one second, I'm just closing the door... Okay. Hi everyone."
+   },
+   {
+    "from": "P019",
+    "text": "Hi Helen, Jamal, GM at Piccadilly. Good to meet you properly."
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "And you. I've heard good things about the ballroom."
+   },
+   {
+    "from": "P009",
+    "text": "So, Helen, I know you wanted to talk about numbers. Do you want to start?"
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "Yes. I'll be honest. Registration's slower than we'd hoped. We had a restructure in the regional sales team at the start of November. Some roles have gone, some people are in consultation, and the managers are telling me attendance is uncertain. I think we could lose around sixty people a night from the hotel, possibly more.",
+    "t": "00:01:20"
+   },
+   {
+    "from": "P025",
+    "text": "Thanks for flagging it early, Helen, honestly. That really helps."
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "So my question is really, what flexibility do we have?"
+   },
+   {
+    "from": "P009",
+    "text": "Let me take you through the contract, then we can talk options. The block is {{sql:SELECT room_block FROM events WHERE event_id = 'EV-10001'}} rooms a night for the nights of the ninth and tenth, so {{fact:sal_northvale_contracted_rn}} room nights in total, at {{fact:sal_northvale_rate}}. The contract has a ten per cent attrition allowance. So you can reduce to {{fact:sal_northvale_floor}} room nights without any charge.",
+    "t": "00:03:10"
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "Ten per cent. Our old contract with you was twenty, wasn't it?"
+   },
+   {
+    "from": "P009",
+    "text": "It was. The terms changed this year. Everyone moved to ten per cent attrition, with clearer cut-off dates. I did go through that with you at signing in June."
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "You did, I remember now. I just didn't think we'd need it."
+   },
+   {
+    "from": "P025",
+    "text": "So in practice, Helen, you can release up to twenty-six rooms a night with no charge at all. Beyond that, any shortfall below the floor is charged at the group rate."
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "And sixty a night?"
+   },
+   {
+    "from": "P025",
+    "text": "Sixty a night would take you well below the floor. I don't want to give you a number off the top of my head on a call. I'll put it in writing with the options."
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "Please. I'll need it for my finance director anyway."
+   },
+   {
+    "from": "P009",
+    "text": "And the other date that matters is the cut-off. Under the contract the cut-off is thirty days before arrival, so the tenth of January. Until then, the rooms are yours to fill. After that, unassigned rooms come back to the hotel and attrition is calculated on the final rooming list.",
+    "t": "00:06:30"
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "Okay. That's useful. So nothing has to happen right now."
+   },
+   {
+    "from": "P009",
+    "text": "Nothing has to happen today. But the earlier you can tell us, the more we can help, because Jamal can resell released rooms, and that sometimes lets us be flexible."
+   },
+   {
+    "from": "P019",
+    "text": "February's a decent month for us in Manchester. If you released early, I'd have a fair chance of reselling some of them. I can't promise all."
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "That's good to know."
+   },
+   {
+    "from": "P019",
+    "text": "Can I raise catering while we're here? The contract has {{sql:SELECT delegates FROM events WHERE event_id = 'EV-10001'}} delegates for the day delegate package. Are you expecting that to drop too?",
+    "t": "00:08:40"
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "Not yet. Even if people don't stay, a lot of them are local and will come in for the day. Keep catering at {{sql:SELECT delegates FROM events WHERE event_id = 'EV-10001'}} for now please."
+   },
+   {
+    "from": "P019",
+    "text": "Fine. Final numbers for catering are due fourteen days before, so the twenty-sixth of January. And we have the dietary list. Can I just double-check one thing, there's a delegate with a severe nut allergy. Do you know who it is? I'd like our chef to speak to them directly before the event."
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "I'll find out and send you a name. They'll be pleased you asked, actually."
+   },
+   {
+    "from": "P019",
+    "text": "Great. And any accessibility requirements, same, as early as you can. We've got eight accessible rooms."
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "I've got two so far. I'll send them."
+   },
+   {
+    "from": "P025",
+    "text": "Production schedule's on track, by the way. Stagelight have the stage plan, the ballroom's held from the eighth for the build.",
+    "t": "00:11:20"
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "Brilliant. That's the part I'm least worried about."
+   },
+   {
+    "from": "P009",
+    "text": "So, Helen, can I suggest this? You talk to your managers and get a firmer view of drop-outs. We put the options in writing. And we have a proper cut-off review on Thursday the third of December, same people, where we agree what to do with the block."
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "That works. The third. Morning ideally."
+   },
+   {
+    "from": "P009",
+    "text": "Ten o'clock? I'll send an invite."
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "Perfect. And Charlotte, if I need to release, I'll email events formally, yes?"
+   },
+   {
+    "from": "P009",
+    "text": "Yes, please email the events mailbox and copy me and Amelia. That way it's logged against the contract."
+   },
+   {
+    "from": {
+     "name": "Helen Marsh",
+     "email": "helen.marsh@northvale-pharma.co.uk"
+    },
+    "text": "Will do. Thanks, all. Sorry to bring bad news."
+   },
+   {
+    "from": "P009",
+    "text": "Not at all. Thanks, Helen. Speak soon."
+   },
+   {
+    "from": "P009",
+    "text": "Amelia, can you start drafting the options now, so we're ready when her email comes in? Liability at sixty a night, the free release, and something creative with the Customer Forum in January.",
+    "t": "00:14:40"
+   },
+   {
+    "from": "P025",
+    "text": "Yes, I'll start today."
+   }
+  ],
+  "recap": {
+   "summary": "Helen Marsh said SKO registration is slow after Northvale's regional sales restructure and up to 60 rooms a night may not be needed. Charlotte Beaumont explained the 2026 contract terms: {{fact:sal_northvale_contracted_rn}} contracted room nights at {{fact:sal_northvale_rate}}, a 10% attrition allowance (floor {{fact:sal_northvale_floor}}, so 26 rooms a night can be released free) and a cut-off date of 10/01/2027. Catering stays at {{sql:SELECT delegates FROM events WHERE event_id = 'EV-10001'}} delegates, with final numbers due 26/01/2027. Marrigold will send release options in writing and a cut-off review is booked for 03/12/2026 at 10:00.",
+   "topics": [
+    {
+     "title": "Registration",
+     "t": "00:01:20",
+     "text": "Northvale's restructure means around 60 names a night may drop from the hotel."
+    },
+    {
+     "title": "Attrition and cut-off",
+     "t": "00:03:10",
+     "text": "Block of {{sql:SELECT room_block FROM events WHERE event_id = 'EV-10001'}} rooms a night for 9 and 10 February ({{fact:sal_northvale_contracted_rn}} room nights) at {{fact:sal_northvale_rate}}; 10% attrition (the old terms were 20%); floor {{fact:sal_northvale_floor}}; cut-off 30 days before arrival (10/01/2027). Early release improves the hotel's chance to resell."
+    },
+    {
+     "title": "Catering, dietary and accessibility",
+     "t": "00:08:40",
+     "text": "Catering stays at {{sql:SELECT delegates FROM events WHERE event_id = 'EV-10001'}}; final numbers by 26/01/2027. The chef wants to speak to the delegate with a severe nut allergy. Two accessible room requests so far; eight accessible rooms available."
+    },
+    {
+     "title": "Production and next steps",
+     "t": "00:11:20",
+     "text": "Stagelight AV has the stage plan; ballroom held from 08/02 for the build. Formal release requests by email to the events mailbox."
+    }
+   ],
+   "decisions": [
+    "No change to the room block today; options to be put in writing.",
+    "Catering stays at {{sql:SELECT delegates FROM events WHERE event_id = 'EV-10001'}} delegates for now."
+   ],
+   "actions": [
+    {
+     "action": "Send Northvale the release options in writing, including the attrition charge at 60 rooms a night",
+     "owner": "P025",
+     "due": "2026-11-27"
+    },
+    {
+     "action": "Send the invite for the cut-off review on 03/12 at 10:00",
+     "owner": "P009",
+     "due": "2026-11-20"
+    },
+    {
+     "action": "Arrange for the chef to contact the delegate with a severe nut allergy",
+     "owner": "P019",
+     "due": "2026-12-18"
+    },
+    {
+     "action": "Chase Helen Marsh for drop-out numbers, the nut-allergy delegate's name and accessible room needs",
+     "owner": "P025",
+     "due": "2026-12-02"
+    }
+   ]
+  }
+ },
+ {
+  "id": "mtg-northvale-cutoff-review",
+  "type": "meeting",
+  "title": "Northvale SKO: room block cut-off review",
+  "organiser": "P009",
+  "attendees": [
+   "P025",
+   "P019",
+   {
+    "name": "Helen Marsh",
+    "email": "helen.marsh@northvale-pharma.co.uk"
+   }
+  ],
+  "start": "2026-12-03T10:00",
+  "duration": 45,
+  "location": "Microsoft Teams Meeting",
+  "site": "sales",
+  "classification": "Confidential",
+  "tags": [
+   "Northvale",
+   "SKO",
+   "EV-10001",
+   "attrition",
+   "cut-off",
+   "room block"
+  ],
+  "summary": "Agree what happens to the Northvale SKO room block (EV-10001) after Helen Marsh's request of 23/11 to release 60 rooms a night, before the contractual cut-off of 10/01/2027.",
+  "description": "Agreed on the account call of 19/11. Pre-reads: Amelia Chen's options email of 27/11, the Northvale attrition liability workbook and the 2026 events contract terms (clause 7 attrition, clause 9 cancellation). Block: {{sql:SELECT room_block FROM events WHERE event_id = 'EV-10001'}} rooms a night for 9 and 10 February 2027 ({{fact:sal_northvale_contracted_rn}} room nights) at {{fact:sal_northvale_rate}}; floor {{fact:sal_northvale_floor}} room nights; rooming list {{fact:sal_northvale_pickup}}.",
+  "agenda": [
+   "Northvale's latest drop-out numbers after the restructure",
+   "Options: (a) release 26 a night free, (b) release 60 a night with the {{fact:sal_northvale_release_liability}} attrition charge, (c) release 60 a night with the charge waived if 68+ room nights move to the 14/01/2027 Customer Forum at Bankside",
+   "Resale prospects for released rooms (Jamal Haddad)",
+   "Catering numbers (stay at contracted level until 26/01/2027)",
+   "Nut-allergy delegate and accessible rooms",
+   "Confirm in writing and update EventSphere"
+  ]
+ },
+ {
+  "id": "mtg-leeds-reaudit-readiness",
+  "type": "meeting",
+  "title": "Leeds City re-audit readiness huddle",
+  "organiser": "P015",
+  "attendees": [
+   "P022",
+   "P042",
+   "P033",
+   "P003"
+  ],
+  "start": "2026-12-08T08:30",
+  "duration": 45,
+  "location": "Marrigold Leeds City - Boardroom",
+  "site": "ops",
+  "classification": "Confidential",
+  "tags": [
+   "Leeds",
+   "re-audit",
+   "brand audit",
+   "BrightStay",
+   "QualityLens"
+  ],
+  "summary": "Pre-audit huddle on the morning of the QualityLens re-audit of Marrigold Leeds City (originally due 15/11/2026, now 08/12/2026).",
+  "description": "Siobhán Gallagher joins by Teams. QualityLens (lead auditor M. Okonkwo) arrives at 10:00. Bring: the action tracker with evidence uploaded, the deep clean sign-off by floor, BrightStay roster for the day and the room inspection log.",
+  "agenda": [
+   "Status of the {{sql:SELECT actions_raised FROM brand_audits WHERE audit_id = 'BSA-5020'}} audit actions and evidence on the QualityLens portal",
+   "Deep clean completion (all {{sql:SELECT rooms FROM hotels WHERE hotel_id = 'MGH10'}} rooms) and snagging",
+   "BrightStay staffing today and performance notice status",
+   "Room allocation for the auditor's sample and the Fenmoor party rooms (11/12)",
+   "Arrival experience: name use and Garland recognition",
+   "Who meets the auditor; close-out meeting"
+  ]
+ },
+ {
+  "id": "mtg-copilot-pilot-review",
+  "type": "meeting",
+  "title": "Copilot pilot review",
+  "organiser": "P007",
+  "attendees": [
+   "P038",
+   "P035",
+   "P005",
+   "P004",
+   "P002",
+   "P041"
+  ],
+  "optional": [
+   "P001"
+  ],
+  "start": "2026-12-10T14:00",
+  "duration": 90,
+  "location": "Microsoft Teams Meeting",
+  "site": "tech",
+  "classification": "Confidential",
+  "tags": [
+   "Copilot",
+   "pilot",
+   "oversharing",
+   "sensitivity labels",
+   "training"
+  ],
+  "summary": "Six-week review of the Microsoft 365 Copilot pilot: adoption, training, the oversharing findings (salary directory, Garland extract, card data in mailboxes) and the recommendation on wider rollout.",
+  "description": "Requested by the CEO at the Executive Committee on 18/11. Paper from Tomasz Wójcik and Aditi Sharma to be circulated by 08/12. Pilot: 60 licences; {{fact:ppl_copilot_pilot_flagged}} colleagues flagged as pilot users.",
+  "agenda": [
+   "Adoption and usage by team",
+   "Training completion (Liam O'Sullivan)",
+   "Oversharing sweep: colleague directory with salaries, Winter Garland extract without consent filter, card numbers in the reservations mailbox",
+   "Sensitivity labels and site restrictions applied",
+   "Pilot user feedback and best use cases",
+   "Recommendation: extend, pause or roll out (decision for the 16/12 Executive Committee)"
+  ]
+ },
+ {
+  "id": "mtg-exec-committee-2026-12-16",
+  "type": "meeting",
+  "title": "Executive Committee",
+  "organiser": "P001",
+  "attendees": [
+   "P002",
+   "P003",
+   "P004",
+   "P005",
+   "P006",
+   "P007",
+   "P040"
+  ],
+  "start": "2026-12-16T09:30",
+  "duration": 120,
+  "location": "Microsoft Teams Meeting",
+  "site": "hub",
+  "series": "exec-committee",
+  "classification": "Highly Confidential",
+  "tags": [
+   "executive committee",
+   "Leeds",
+   "Copilot",
+   "budget 2027",
+   "Blackpool",
+   "Glasgow"
+  ],
+  "summary": "December Executive Committee: Leeds re-audit result and BrightStay cure period, Copilot pilot recommendation, 2027 budget sign-off, Blackpool default notice and Glasgow incident close-out.",
+  "description": "Papers from Lucy Fenwick by 14/12. Actions carried from 18/11: Leeds recovery plan v2, BrightStay notice (cure period ends 20/12), Copilot findings paper, Blackpool meeting with Pennine, Glasgow root cause review.",
+  "agenda": [
+   "Action log from 18/11",
+   "Trading: November close and December pace",
+   "Leeds City: re-audit result (08/12), BrightStay cure period (ends 20/12), owner position",
+   "Copilot pilot: recommendation from the 10/12 review",
+   "2027 budget and fee income forecast",
+   "Bloom Blackpool default notice; Bristol renewal meeting 12/01/2027",
+   "Glasgow Merchant City: root cause review and claim status",
+   "AOB"
+  ]
+ },
+ {
+  "id": "mtg-bristol-renewal",
+  "type": "meeting",
+  "title": "Bristol Harbourside franchise renewal meeting",
+  "organiser": "P031",
+  "attendees": [
+   "P013",
+   "P006",
+   "P016",
+   {
+    "name": "Owain Rees",
+    "email": "owain.rees@severncrossinghotels.co.uk"
+   }
+  ],
+  "start": "2027-01-12T11:00",
+  "duration": 90,
+  "location": "Marrigold Bristol Harbourside - Meeting Room 1",
+  "site": "owners",
+  "classification": "Confidential",
+  "tags": [
+   "Bristol",
+   "franchise",
+   "renewal",
+   "PIP",
+   "Severn Crossing"
+  ],
+  "summary": "Meeting with Owain Rees (Severn Crossing Hotels) on the future of the Bristol Harbourside franchise, which expires on 31/12/2027, with the PIP overdue since 02/2026.",
+  "description": "Pre-read: Bristol renewal options paper. Our position (agreed at the Executive Committee on 18/11): any renewal is conditional on the PIP being funded, with money in escrow. Bristol RGI {{fact:own_bristol_rgi_2025}} in 2025 and {{fact:own_bristol_rgi_2026}} in 2026 (franchise test threshold 95).",
+  "agenda": [
+   "Trading and guest scores 2026",
+   "PIP: bedrooms and bathrooms, overdue since 02/2026 - revised programme and funding",
+   "Options: 10-year renewal conditional on PIP and escrow; short extension; non-renewal",
+   "Royalty and system fee terms",
+   "Timetable to a decision (by 30/06/2027)",
+   "Next steps"
+  ]
+ }
+]

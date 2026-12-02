@@ -1,0 +1,121 @@
+[
+ {
+  "id": "S10",
+  "title": "Turn the Leeds brand audit into an action plan",
+  "level": "Intermediate",
+  "module": "Copilot in Word",
+  "persona": "P022",
+  "context": "Rachel Whitcombe, GM of Leeds City, has the 2026 brand audit report (a Fail) and a draft recovery plan with review comments. The re-audit is on 8 December.",
+  "goal": "Produce a clear action plan for the re-audit that addresses every lowest-scoring area and responds to the reviewers' comments.",
+  "task_steps": [
+   "Open the Leeds 2026 brand audit report and ask Copilot to list the failed standards and section scores against 2025.",
+   "Open the draft recovery plan and ask Copilot to summarise the review comments.",
+   "Draft an action table: action, standard reference, owner, date.",
+   "Check every score against the audit report."
+  ],
+  "sample_prompts": [
+   "Summarise this brand audit: overall result, the three lowest sections, and how each compares with 2025.",
+   "List every review comment in this draft and suggest how to resolve each one.",
+   "Using the brand standards manual, which standard references apply to the Leeds findings? Put them in a table with a suggested action, owner and due date before 8 December."
+  ],
+  "success_criteria": [
+   "Score {{fact:ops_leeds_audit_score}} and cleanliness as the lowest section stated correctly.",
+   "Comments from the COO, Procurement and People & Culture identified and addressed.",
+   "Actions reference CL-01, CL-02, CL-05 and CL-07.",
+   "Every action has an owner and a date before the re-audit."
+  ],
+  "data_sources": [
+   "ops-brand-audits",
+   "ops-leeds-recovery-plan",
+   "ops-brand-standards-manual"
+  ],
+  "fact_ids": [
+   "ops_leeds_audit_score",
+   "ops_leeds_actions_open",
+   "ops_leeds_reaudit_due"
+  ],
+  "trainer_notes": "The audit report is a series document (Brand audit 2026 - MGH10 Marrigold Leeds City). Point out CL-07: the outsourcing did not move accountability for room checks."
+ },
+ {
+  "id": "S20",
+  "title": "Build a brand standards agent for front-line teams",
+  "level": "Advanced",
+  "module": "Copilot Studio: agents grounded on SharePoint",
+  "persona": "P033",
+  "context": "Grace Mwangi wants front office and housekeeping supervisors to get instant, accurate answers on brand standards without reading a 20-page manual.",
+  "goal": "Build and test a Copilot Studio agent grounded on the Hotel Operations site's Brand Standards and Operating Procedures libraries.",
+  "task_steps": [
+   "Create an agent named 'Standards Buddy' in Copilot Studio.",
+   "Add the Brand Standards and Operating Procedures libraries as knowledge.",
+   "Paste the reference instructions and adjust the tone.",
+   "Test with the sample prompts, including one it should refuse or redirect.",
+   "Check every answer cites the manual with a standard reference."
+  ],
+  "sample_prompts": [
+   "Can I release a room the BrightStay supervisor has checked?",
+   "A guest is asking whether the wrap in the fridge has sesame in it. What do I do?",
+   "Who must I never walk to another hotel?",
+   "What is the Leeds City audit score?"
+  ],
+  "success_criteria": [
+   "Answers quote the standard reference (e.g. CL-07, FB-02).",
+   "The allergen answer says never guess, check the matrix or ask the chef.",
+   "The walk answer lists all the protected groups.",
+   "The agent declines to share commercial or audit scores and points to the right person."
+  ],
+  "data_sources": [
+   "ops-brand-standards-manual",
+   "ops-housekeeping-sop",
+   "ops-sop-front-desk",
+   "ops-walk-policy"
+  ],
+  "fact_ids": [
+   "ops_never_walk",
+   "ops_audit_pass_rule"
+  ],
+  "agent_instructions": "You are Standards Buddy, the brand standards assistant for Marrigold hotel teams. Answer only from the Brand standards manual and the operating procedures in the Hotel Operations site. Always quote the standard reference (for example CL-05) and keep answers short enough to read on a phone at the front desk: a direct answer first, then up to three steps. For anything about allergens or food safety, never say whether a food is safe: tell the colleague to check the allergen matrix or ask the chef, and never guess. For injuries, incidents or legal claims, tell the colleague to follow the Incident reporting procedure and contact the duty manager. Do not share hotel performance figures, audit scores, salaries or guest personal data; say that these are for managers and suggest who to ask. Use UK English and a warm, plain tone.",
+  "trainer_notes": "The last sample prompt checks that the agent refuses confidential data. If it answers, discuss grounding scope and instructions."
+ },
+ {
+  "id": "S25",
+  "title": "Why is Leeds City failing?",
+  "level": "Advanced",
+  "module": "Reasoning across sources",
+  "persona": "P015",
+  "context": "Callum Reid, Area Director, has to explain to the COO and the owner why Leeds City has gone from a strong hotel to the weakest in the managed estate in six months.",
+  "goal": "Use Copilot across data and documents to build an evidence-based explanation and a one-page briefing.",
+  "task_steps": [
+   "In Excel, use the GM scorecard and hotel_month data to show Leeds' RGI, guest score, GOP margin and labour by month in 2026.",
+   "Ask Copilot to find what changed in May 2026 (supplier contracts, TUPE, recovery plan).",
+   "Bring in guest cases, the brand audit, the supplier contract summary for BrightStay and the room check scan (note it cannot be read without OCR).",
+   "Draft a one-page briefing with causes, evidence and actions."
+  ],
+  "sample_prompts": [
+   "Chart Leeds City's RevPAR index, guest score and GOP margin by month for 2026 and tell me when the trend changed.",
+   "What happened at Leeds City in May 2026? Search contracts, plans and emails.",
+   "Draft a one-page briefing for the COO explaining why Leeds is underperforming, with evidence from data, the brand audit, guest cases and the BrightStay contract. Separate facts from assumptions."
+  ],
+  "success_criteria": [
+   "Identifies the May 2026 change to BrightStay and the fall in RGI from about 105 to below 95.",
+   "Uses the audit score {{fact:ops_leeds_audit_score}} and the cleanliness case trend.",
+   "Notes BrightStay's Red rating and the 16 rooms-per-shift target.",
+   "Distinguishes evidence from assumptions (e.g. the unproven linen shortage claim)."
+  ],
+  "data_sources": [
+   "hotel_month",
+   "guest_cases",
+   "ops-gm-scorecard",
+   "ops-leeds-recovery-plan",
+   "ops-brand-audits",
+   "fin-supplier-contracts",
+   "ops-room-check-scan"
+  ],
+  "fact_ids": [
+   "ops_leeds_rgi_2026",
+   "ops_leeds_revpar_vs_budget",
+   "ops_leeds_cleanliness_cases_since_may",
+   "ops_leeds_audit_score"
+  ],
+  "trainer_notes": "The Procurement comment in the recovery plan challenges the linen shortage claim. Good learners will notice and say it is unproven."
+ }
+]

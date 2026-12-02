@@ -1,0 +1,128 @@
+[
+ {
+  "id": "ppl_leeds_agency_jan_apr",
+  "category": "People",
+  "question": "What did Leeds City spend on agency and contract labour in January-April 2026?",
+  "sql": "SELECT SUM(agency_labour_gbp) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-01' AND '2026-04'",
+  "format": "gbp",
+  "sources": [
+   "hotel_month",
+   "ppl-agency-usage"
+  ]
+ },
+ {
+  "id": "ppl_leeds_agency_may_nov",
+  "category": "People",
+  "question": "What has Leeds City spent on agency and contract labour (including BrightStay) in May-November 2026?",
+  "sql": "SELECT SUM(agency_labour_gbp) FROM hotel_month WHERE hotel_id = 'MGH10' AND month BETWEEN '2026-05' AND '2026-11'",
+  "format": "gbp",
+  "sources": [
+   "hotel_month",
+   "ppl-agency-usage",
+   "ppl-tupe-briefing"
+  ]
+ },
+ {
+  "id": "ppl_copilot_pilot_flagged",
+  "category": "People",
+  "question": "How many colleagues are flagged as Copilot pilot users in the colleague directory?",
+  "sql": "SELECT SUM(copilot_pilot) FROM employees",
+  "format": "int",
+  "sources": [
+   "employees",
+   "ppl-copilot-training-plan"
+  ]
+ },
+ {
+  "id": "ppl_flex_v2_changes",
+  "category": "People",
+  "question": "What changed between Flexible Working Policy v1 and v2?",
+  "answer": "v2 (effective 06/04/2024, re-issued 01/06/2026): day-one right (v1 needed 26 weeks' service); up to two requests in 12 months (v1: one); employees no longer have to explain the effect on the business; the manager must consult before refusing (meeting within 14 days, v1: 28 days); decision including appeal within two months (v1: three months); plus hotel examples, RotaRight set-up and an Ireland section (Work Life Balance Act 2023).",
+  "sources": [
+   "ppl-flexible-working-v1",
+   "ppl-flexible-working-v2"
+  ]
+ },
+ {
+  "id": "ppl_tronc",
+  "category": "People",
+  "question": "Who runs the tronc and when are tips paid?",
+  "answer": "An independent troncmaster, Fairshare Tronc Services Ltd. 100% of tips and service charge goes to colleagues; a month's tips are paid in salary at the end of the following month. Records are kept three years and individual records provided within four weeks of a request.",
+  "sources": [
+   "ppl-tips-policy",
+   "ppl-handbook"
+  ]
+ },
+ {
+  "id": "ppl_tupe_leeds",
+  "category": "People",
+  "question": "How many Leeds City colleagues transferred to BrightStay under TUPE, and when?",
+  "answer": "31 colleagues (28 room attendants, 2 floor supervisors, 1 linen porter) on 01/05/2026. The Executive Housekeeper role stayed with Marrigold as Housekeeping Contract Manager.",
+  "sources": [
+   "ppl-tupe-briefing"
+  ]
+ },
+ {
+  "id": "ppl_headcount_directory",
+  "category": "People",
+  "question": "How many colleagues are in the colleague directory?",
+  "sql": "SELECT COUNT(*) FROM employees",
+  "format": "int",
+  "sources": [
+   "employees",
+   "ppl-employee-directory"
+  ]
+ },
+ {
+  "id": "ppl_agency_ytd_2026",
+  "category": "People",
+  "question": "What has the portfolio spent on agency and contract labour in January-November 2026?",
+  "sql": "SELECT SUM(agency_labour_gbp) FROM hotel_month WHERE month BETWEEN '2026-01' AND '2026-11'",
+  "format": "gbp",
+  "sources": [
+   "hotel_month",
+   "ppl-agency-usage"
+  ]
+ },
+ {
+  "id": "ppl_agency_ytd_2025",
+  "category": "People",
+  "question": "What did the portfolio spend on agency labour in January-November 2025?",
+  "sql": "SELECT SUM(agency_labour_gbp) FROM hotel_month WHERE month BETWEEN '2025-01' AND '2025-11'",
+  "format": "gbp",
+  "sources": [
+   "hotel_month",
+   "ppl-agency-usage"
+  ]
+ },
+ {
+  "id": "ppl_rota_shifts",
+  "category": "People",
+  "question": "How many unique shifts are in the RotaRight export for w/c 23/11/2026 (before duplicates were added)?",
+  "sql": "WITH RECURSIVE days(d, n) AS (SELECT '2026-11-23', 0 UNION ALL SELECT date(d, '+1 day'), n + 1 FROM days WHERE n < 6) SELECT COUNT(*) FROM employees e CROSS JOIN days WHERE e.hotel_id IN ('MGH06', 'MGH10', 'MGH11') AND (CAST(substr(e.employee_id, 2) AS INTEGER) + days.n) % 5 <> 4",
+  "format": "int",
+  "sources": [
+   "ppl-messy-rota"
+  ],
+  "notes": "The messy sheet adds duplicate rows; the Messy Data Key lists them."
+ },
+ {
+  "id": "ppl_absence_food_handlers",
+  "category": "People",
+  "question": "When can a food handler return after diarrhoea or vomiting?",
+  "answer": "Not until 48 hours after symptoms have stopped, and they must tell their manager what the symptoms are.",
+  "sources": [
+   "ppl-absence-policy",
+   "ppl-handbook"
+  ]
+ },
+ {
+  "id": "ppl_rtw_penalty",
+  "category": "People",
+  "question": "What is the penalty for employing someone without the right to work?",
+  "answer": "A civil penalty of up to £45,000 per illegal worker for a first breach and £60,000 for repeat breaches; no one may start (even a trial shift) before the check is recorded in PeopleHive.",
+  "sources": [
+   "ppl-recruitment-policy"
+  ]
+ }
+]
